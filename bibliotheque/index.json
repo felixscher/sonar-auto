@@ -1,0 +1,814 @@
+[
+ {
+  "id": "seq-but",
+  "ville": "commun",
+  "seq": {
+   "n": 51,
+   "fps": 30
+  },
+  "themes": [
+   "sport"
+  ],
+  "credit": "Illustration · Photo vidéo Mārtiņš Bruņenieks · CC0"
+ },
+ {
+  "id": "seq-feu",
+  "ville": "commun",
+  "seq": {
+   "n": 37,
+   "fps": 30
+  },
+  "themes": [
+   "incendie"
+  ],
+  "credit": "Illustration · Go-fast détruit · US Coast Guard · Domaine public"
+ },
+ {
+  "id": "seq-feunuit",
+  "ville": "commun",
+  "seq": {
+   "n": 90,
+   "fps": 30
+  },
+  "themes": [
+   "incendie",
+   "police"
+  ],
+  "credit": "Illustration · Feu de forêt, Inde · Vidéo RachnaChaudhary1 · CC BY-SA 4.0"
+ },
+ {
+  "id": "seq-gaz",
+  "ville": "commun",
+  "seq": {
+   "n": 45,
+   "fps": 30
+  },
+  "themes": [
+   "manif"
+  ],
+  "credit": "Illustration · Gilets jaunes, Paris, avril 2019 · Vidéo Léonard Porché · CC BY 3.0"
+ },
+ {
+  "id": "seq-gyro",
+  "ville": "commun",
+  "seq": {
+   "n": 37,
+   "fps": 30
+  },
+  "themes": [
+   "police"
+  ],
+  "credit": "Illustration · Police nationale, Paris · Vidéo Kevin.B · CC BY-SA 3.0"
+ },
+ {
+  "id": "apple-int",
+  "ville": "dijon",
+  "themes": [
+   "commerce"
+  ],
+  "credit": "Illustration · Apple Store · Photo Kgbo · CC BY-SA 4.0"
+ },
+ {
+  "id": "ballots",
+  "ville": "dijon",
+  "themes": [
+   "drogue"
+  ],
+  "credit": "Illustration · Saisie de cannabis · US Coast Guard · Domaine public"
+ },
+ {
+  "id": "bioreacteur",
+  "ville": "dijon",
+  "themes": [
+   "divers"
+  ],
+  "credit": "Illustration · Photo Habin Zhang · CC BY-SA 4.0"
+ },
+ {
+  "id": "bus-1",
+  "ville": "dijon",
+  "themes": [
+   "bus"
+  ],
+  "credit": "Bus Divia, place de la République · Photo Florian Fèvre · CC BY-SA 4.0"
+ },
+ {
+  "id": "bus-2",
+  "ville": "dijon",
+  "themes": [
+   "bus"
+  ],
+  "credit": "Bus Divia · Photo Florian Fèvre · CC BY-SA 4.0"
+ },
+ {
+  "id": "champ-1",
+  "ville": "dijon",
+  "themes": [
+   "divers"
+  ],
+  "credit": "Arrêt Champmaillot, rue de Mirande · Photo Chabe01 · CC BY-SA 4.0"
+ },
+ {
+  "id": "champ-2",
+  "ville": "dijon",
+  "themes": [
+   "divers"
+  ],
+  "credit": "Arrêt Champmaillot, rue de Mirande · Photo Chabe01 · CC BY-SA 4.0"
+ },
+ {
+  "id": "chenove",
+  "ville": "dijon",
+  "themes": [
+   "divers"
+  ],
+  "credit": "Hôtel de ville de Chenôve · Photo Bildoj · CC BY-SA 3.0"
+ },
+ {
+  "id": "coke-sac",
+  "ville": "dijon",
+  "themes": [
+   "drogue"
+  ],
+  "credit": "Illustration · Saisie de cocaïne, port de Savannah · CBP · Domaine public"
+ },
+ {
+  "id": "coke-sac2",
+  "ville": "dijon",
+  "themes": [
+   "drogue"
+  ],
+  "credit": "Illustration · Saisie de cocaïne, port de Savannah · CBP · Domaine public"
+ },
+ {
+  "id": "couchey-1",
+  "ville": "dijon",
+  "themes": [
+   "divers"
+  ],
+  "credit": "Couchey · Photo Elliott Brown · CC BY-SA 2.0"
+ },
+ {
+  "id": "creche-1",
+  "ville": "dijon",
+  "themes": [
+   "ecole"
+  ],
+  "credit": "Illustration · Photo Max Braun · CC BY-SA 2.0"
+ },
+ {
+  "id": "creche-blocs",
+  "ville": "dijon",
+  "themes": [
+   "ecole"
+  ],
+  "credit": "Illustration · Photo Shixart1985 · CC BY 2.0"
+ },
+ {
+  "id": "creche-jouets",
+  "ville": "dijon",
+  "themes": [
+   "ecole"
+  ],
+  "credit": "Illustration · Photo Shixart1985 · CC BY 2.0"
+ },
+ {
+  "id": "creche-salle",
+  "ville": "dijon",
+  "themes": [
+   "ecole"
+  ],
+  "credit": "Illustration · Crèche · Photo NinaZhang3 · CC BY-SA 4.0"
+ },
+ {
+  "id": "cuillere",
+  "ville": "dijon",
+  "themes": [
+   "divers"
+  ],
+  "credit": "Photo Rainer Zenz · CC BY-SA 3.0"
+ },
+ {
+  "id": "depot",
+  "ville": "dijon",
+  "themes": [
+   "divers"
+  ],
+  "credit": "Illustration · Dépôt sauvage · Photo Moinats · CC BY-SA 4.0"
+ },
+ {
+  "id": "drone-1",
+  "ville": "dijon",
+  "themes": [
+   "divers"
+  ],
+  "credit": "Illustration · Photo Suyash Dwivedi · CC BY-SA 4.0"
+ },
+ {
+  "id": "fallot",
+  "ville": "dijon",
+  "themes": [
+   "divers"
+  ],
+  "credit": "Moutarderie Fallot, Beaune · Photo Florian Hoffmann · CC BY-SA 4.0"
+ },
+ {
+  "id": "gare-lacrymo",
+  "ville": "dijon",
+  "themes": [
+   "manif"
+  ],
+  "credit": "Archives · 17 octobre, gare de Dijon · Photo Sonar"
+ },
+ {
+  "id": "gl-noel",
+  "ville": "dijon",
+  "themes": [
+   "noel"
+  ],
+  "credit": "Archives · Dijon à Noël · Photo Twibo2 · CC0"
+ },
+ {
+  "id": "graines",
+  "ville": "dijon",
+  "themes": [
+   "divers"
+  ],
+  "credit": "Illustration · Photo Veganbaking.net · CC BY-SA 2.0"
+ },
+ {
+  "id": "graines-bourgogne",
+  "ville": "dijon",
+  "themes": [
+   "divers"
+  ],
+  "credit": "Graines de moutarde de Bourgogne · Photo Arnaud 25 · CC BY-SA 4.0"
+ },
+ {
+  "id": "greffe-anim",
+  "ville": "dijon",
+  "themes": [
+   "divers"
+  ],
+  "credit": "Illustration · Scientific Animations · CC BY-SA 4.0"
+ },
+ {
+  "id": "huitres-1",
+  "ville": "dijon",
+  "themes": [
+   "divers"
+  ],
+  "credit": "Illustration · Photo TCY · CC BY-SA 4.0"
+ },
+ {
+  "id": "huitres-2",
+  "ville": "dijon",
+  "themes": [
+   "divers"
+  ],
+  "credit": "Illustration · Photo Benoît Prieur · CC0"
+ },
+ {
+  "id": "jda-1",
+  "ville": "dijon",
+  "themes": [
+   "sport"
+  ],
+  "credit": "Illustration · JDA Dijon au palais des sports · Photo Mickael Denet · CC BY-SA 3.0"
+ },
+ {
+  "id": "jda-2",
+  "ville": "dijon",
+  "themes": [
+   "sport"
+  ],
+  "credit": "Illustration · JDA Dijon · Photo Mickael Denet · CC BY-SA 3.0"
+ },
+ {
+  "id": "jda-3",
+  "ville": "dijon",
+  "themes": [
+   "sport"
+  ],
+  "credit": "Illustration · JDA Dijon · Photo Mickael Denet · CC BY-SA 3.0"
+ },
+ {
+  "id": "justice",
+  "ville": "dijon",
+  "themes": [
+   "justice"
+  ],
+  "credit": "Illustration · Palais de justice de Dijon · Photo GO69 · CC BY-SA 4.0"
+ },
+ {
+  "id": "koenders",
+  "ville": "dijon",
+  "themes": [
+   "mairie"
+  ],
+  "credit": "Nathalie Koenders · Photo Nicolas Salin · CC BY-SA 4.0"
+ },
+ {
+  "id": "liberation",
+  "ville": "dijon",
+  "themes": [
+   "mairie",
+   "ville"
+  ],
+  "credit": "Place de la Libération, Dijon · Photo Benjamin Smith · CC BY-SA 4.0"
+ },
+ {
+  "id": "liberte",
+  "ville": "dijon",
+  "themes": [
+   "divers"
+  ],
+  "credit": "Rue de la Liberté, Dijon · Photo Benjamin Smith · CC BY-SA 4.0"
+ },
+ {
+  "id": "manif-9220",
+  "ville": "dijon",
+  "themes": [
+   "manif"
+  ],
+  "credit": "Archives · 6 octobre, Dijon · Photo Sonar"
+ },
+ {
+  "id": "marsannay",
+  "ville": "dijon",
+  "themes": [
+   "divers"
+  ],
+  "credit": "Marsannay-la-Côte · Photo Pline · CC BY-SA 3.0"
+ },
+ {
+  "id": "metropole",
+  "ville": "dijon",
+  "themes": [
+   "bus",
+   "mairie",
+   "sport",
+   "ville"
+  ],
+  "credit": "Illustration · Dijon Métropole · Photo Benoît Prieur · CC0"
+ },
+ {
+  "id": "molenbeek-panneau",
+  "ville": "dijon",
+  "themes": [
+   "sport"
+  ],
+  "credit": "Molenbeek, Bruxelles · Photo Edison McCullen · CC BY-SA 4.0"
+ },
+ {
+  "id": "palais-1",
+  "ville": "dijon",
+  "themes": [
+   "justice"
+  ],
+  "credit": "Palais des sports Jean-Michel-Geoffroy · Photo François de Dijon · CC BY-SA 3.0"
+ },
+ {
+  "id": "palais-2",
+  "ville": "dijon",
+  "themes": [
+   "divers"
+  ],
+  "credit": "Palais des sports Jean-Michel-Geoffroy · Photo François de Dijon · CC BY-SA 3.0"
+ },
+ {
+  "id": "petri-main",
+  "ville": "dijon",
+  "themes": [
+   "divers"
+  ],
+  "credit": "Illustration · Photo Darja.Lavogina · CC BY-SA 4.0"
+ },
+ {
+  "id": "pigeon-dijon",
+  "ville": "dijon",
+  "themes": [
+   "divers"
+  ],
+  "credit": "Pigeon à Dijon · Photo Kokiriglade · CC BY 4.0"
+ },
+ {
+  "id": "pigeon-trust",
+  "ville": "dijon",
+  "themes": [
+   "divers"
+  ],
+  "credit": "Illustration · Photo Shiv's fotografia · CC BY-SA 4.0"
+ },
+ {
+  "id": "plaque-24",
+  "ville": "dijon",
+  "themes": [
+   "divers"
+  ],
+  "credit": "Illustration · Photo Gannu03 · CC BY-SA 4.0"
+ },
+ {
+  "id": "plaques-pd",
+  "ville": "dijon",
+  "themes": [
+   "divers"
+  ],
+  "credit": "Illustration · Photo Diane A. Reid · Domaine public"
+ },
+ {
+  "id": "plombieres-1",
+  "ville": "dijon",
+  "themes": [
+   "divers"
+  ],
+  "credit": "Plombières-lès-Dijon · Photo GO69 · CC BY-SA 4.0"
+ },
+ {
+  "id": "pm-1",
+  "ville": "dijon",
+  "themes": [
+   "police"
+  ],
+  "credit": "Police municipale de Dijon · Photo Kevin.B · CC BY-SA 4.0"
+ },
+ {
+  "id": "pm-2",
+  "ville": "dijon",
+  "themes": [
+   "police"
+  ],
+  "credit": "Police municipale de Dijon · Photo Kevin.B · CC BY-SA 4.0"
+ },
+ {
+  "id": "pot-bourgogne",
+  "ville": "dijon",
+  "themes": [
+   "divers"
+  ],
+  "credit": "Moutarde de Bourgogne · Photo Arnaud 25 · CC0"
+ },
+ {
+  "id": "prison-1",
+  "ville": "dijon",
+  "themes": [
+   "justice"
+  ],
+  "credit": "Maison d'arrêt de Dijon · Photo Chabe01 · CC BY-SA 4.0"
+ },
+ {
+  "id": "prison-2",
+  "ville": "dijon",
+  "themes": [
+   "justice"
+  ],
+  "credit": "Maison d'arrêt de Dijon · Photo Chabe01 · CC BY-SA 4.0"
+ },
+ {
+  "id": "rep-jets",
+  "ville": "dijon",
+  "themes": [
+   "ville"
+  ],
+  "credit": "Place de la République, Dijon · Photo François de Dijon · CC BY-SA 3.0"
+ },
+ {
+  "id": "roue-1",
+  "ville": "dijon",
+  "themes": [
+   "noel"
+  ],
+  "credit": "Place de la République, Dijon · Photo Twibo2 · CC BY-SA 3.0"
+ },
+ {
+  "id": "saisie-table",
+  "ville": "dijon",
+  "themes": [
+   "drogue"
+  ],
+  "credit": "Illustration · Saisie de cocaïne, port de Savannah · CBP · Domaine public"
+ },
+ {
+  "id": "stade-1",
+  "ville": "dijon",
+  "themes": [
+   "sport"
+  ],
+  "credit": "Stade Gaston-Gérard · Photo Greenock125 · CC0"
+ },
+ {
+  "id": "stade-3",
+  "ville": "dijon",
+  "themes": [
+   "sport"
+  ],
+  "credit": "Archives · Photo Arnaud 25 · CC BY-SA 3.0"
+ },
+ {
+  "id": "stade-4",
+  "ville": "dijon",
+  "themes": [
+   "sport"
+  ],
+  "credit": "Stade Gaston-Gérard · Photo Spiroued · CC BY-SA 4.0"
+ },
+ {
+  "id": "taz-jaune",
+  "ville": "dijon",
+  "themes": [
+   "drogue"
+  ],
+  "credit": "Illustration · Saisie d'ecstasy · CBP · Domaine public"
+ },
+ {
+  "id": "taz-vert",
+  "ville": "dijon",
+  "themes": [
+   "drogue"
+  ],
+  "credit": "Illustration · Saisie d'ecstasy · CBP · Domaine public"
+ },
+ {
+  "id": "ter-interieur",
+  "ville": "dijon",
+  "themes": [
+   "bus"
+  ],
+  "credit": "Illustration · TER Bourgogne · Photo Chabe01 · CC BY-SA 4.0"
+ },
+ {
+  "id": "ter-rame",
+  "ville": "dijon",
+  "themes": [
+   "bus"
+  ],
+  "credit": "Illustration · TER Bourgogne · Photo Chabe01 · CC BY-SA 4.0"
+ },
+ {
+  "id": "toison-cc",
+  "ville": "dijon",
+  "themes": [
+   "commerce"
+  ],
+  "credit": "Toison d'Or · Photo Benoît Prieur · CC0"
+ },
+ {
+  "id": "toison-cc2",
+  "ville": "dijon",
+  "themes": [
+   "commerce"
+  ],
+  "credit": "Toison d'Or · Photo Toison d'Or Dijon · CC BY-SA 3.0"
+ },
+ {
+  "id": "toison-place",
+  "ville": "dijon",
+  "themes": [
+   "commerce",
+   "ville"
+  ],
+  "credit": "Toison d'Or · Photo Toison d'Or Dijon · CC BY-SA 3.0"
+ },
+ {
+  "id": "toison-sapin",
+  "ville": "dijon",
+  "themes": [
+   "commerce",
+   "noel"
+  ],
+  "credit": "Toison d'Or · Archives · Photo Toison d'Or Dijon · CC BY-SA 3.0"
+ },
+ {
+  "id": "toison-vege",
+  "ville": "dijon",
+  "themes": [
+   "commerce"
+  ],
+  "credit": "Toison d'Or · Photo Toison d'Or Dijon · CC BY-SA 3.0"
+ },
+ {
+  "id": "tram-darcy",
+  "ville": "dijon",
+  "themes": [
+   "bus",
+   "ville"
+  ],
+  "credit": "Station Darcy · Photo Chabe01 · CC BY-SA 4.0"
+ },
+ {
+  "id": "tram-gare",
+  "ville": "dijon",
+  "themes": [
+   "bus"
+  ],
+  "credit": "Gare de Dijon · Photo Benjamin Smith · CC BY-SA 4.0"
+ },
+ {
+  "id": "bus-croix",
+  "ville": "lyon",
+  "themes": [
+   "bus",
+   "ville"
+  ],
+  "credit": "Bus TCL · Photo Benoît Prieur · CC0"
+ },
+ {
+  "id": "bus-grande-rue",
+  "ville": "lyon",
+  "themes": [
+   "bus"
+  ],
+  "credit": "Bus TCL · Photo Benoît Prieur · CC0"
+ },
+ {
+  "id": "bus-pasteur",
+  "ville": "lyon",
+  "themes": [
+   "bus"
+  ],
+  "credit": "Bus TCL · Photo Benoît Prieur · CC0"
+ },
+ {
+  "id": "chambre",
+  "ville": "lyon",
+  "themes": [
+   "hopital"
+  ],
+  "credit": "Illustration · Photo Diane A. Reid · Domaine public"
+ },
+ {
+  "id": "croix-immeuble",
+  "ville": "lyon",
+  "themes": [
+   "ville"
+  ],
+  "credit": "Illustration · Immeuble de la Croix-Rousse · Photo Sdegroisse · CC BY-SA 4.0"
+ },
+ {
+  "id": "croix-rousse",
+  "ville": "lyon",
+  "themes": [
+   "ville"
+  ],
+  "credit": "Illustration · Croix-Rousse · Photo Olivier Aumage · CC BY-SA 2.0 fr"
+ },
+ {
+  "id": "fete-1",
+  "ville": "lyon",
+  "themes": [
+   "fete"
+  ],
+  "credit": "Archives · Fête des Lumières 2025 · Photo Corentin Eustacchi · CC BY-SA 4.0"
+ },
+ {
+  "id": "fete-3",
+  "ville": "lyon",
+  "themes": [
+   "fete"
+  ],
+  "credit": "Archives · Fête des Lumières 2025 · Photo Corentin Eustacchi · CC BY-SA 4.0"
+ },
+ {
+  "id": "fete-6",
+  "ville": "lyon",
+  "themes": [
+   "fete"
+  ],
+  "credit": "Archives · Fête des Lumières 2025 · Photo Corentin Eustacchi · CC BY-SA 4.0"
+ },
+ {
+  "id": "fete-bellecour",
+  "ville": "lyon",
+  "themes": [
+   "fete"
+  ],
+  "credit": "Archives · Fête des Lumières 2024 · Photo Corentin Eustacchi · CC BY-SA 4.0"
+ },
+ {
+  "id": "hop-ascenseurs",
+  "ville": "lyon",
+  "themes": [
+   "hopital"
+  ],
+  "credit": "Hôpital Saint-Joseph Saint-Luc, Lyon 7e · Photo Sebleouf · CC BY-SA 4.0"
+ },
+ {
+  "id": "hop-plaque",
+  "ville": "lyon",
+  "themes": [
+   "hopital"
+  ],
+  "credit": "Hôpital Saint-Joseph Saint-Luc, Lyon 7e · Photo Sebleouf · CC BY-SA 4.0"
+ },
+ {
+  "id": "hop-urgences",
+  "ville": "lyon",
+  "themes": [
+   "hopital"
+  ],
+  "credit": "Hôpital Saint-Joseph Saint-Luc, Lyon 7e · Photo Sebleouf · CC BY-SA 4.0"
+ },
+ {
+  "id": "marathon-arrivee",
+  "ville": "lyon",
+  "themes": [
+   "sport"
+  ],
+  "credit": "Archives · Marathon du Beaujolais 2021 · Photo Romainbehar · CC0"
+ },
+ {
+  "id": "marathon-rue",
+  "ville": "lyon",
+  "themes": [
+   "sport"
+  ],
+  "credit": "Archives · Marathon du Beaujolais 2021 · Photo Romainbehar · CC0"
+ },
+ {
+  "id": "marathon-rue2",
+  "ville": "lyon",
+  "themes": [
+   "sport"
+  ],
+  "credit": "Archives · Marathon du Beaujolais 2021 · Photo Romainbehar · CC0"
+ },
+ {
+  "id": "metro-partdieu",
+  "ville": "lyon",
+  "themes": [
+   "bus"
+  ],
+  "credit": "Métro de Lyon · Photo Occitandu34 · Domaine public"
+ },
+ {
+  "id": "metro-vieuxlyon",
+  "ville": "lyon",
+  "themes": [
+   "bus"
+  ],
+  "credit": "Métro de Lyon · Photo MathiasTCL · CC BY-SA 4.0"
+ },
+ {
+  "id": "metropole",
+  "ville": "lyon",
+  "themes": [
+   "bus",
+   "mairie",
+   "sport",
+   "ville"
+  ],
+  "credit": "Hôtel de la Métropole de Lyon · Photo Romainbehar · CC0"
+ },
+ {
+  "id": "ninkasi-stpaul",
+  "ville": "lyon",
+  "themes": [
+   "divers"
+  ],
+  "credit": "Illustration · Ninkasi Saint-Paul · Photo Xavier Caré · CC BY-SA 4.0"
+ },
+ {
+  "id": "oullins-hdv",
+  "ville": "lyon",
+  "themes": [
+   "mairie",
+   "ville"
+  ],
+  "credit": "Illustration · Oullins-Pierre-Bénite · Photo MairieOullins · CC BY-SA 3.0"
+ },
+ {
+  "id": "police-lyon",
+  "ville": "lyon",
+  "themes": [
+   "police",
+   "sport"
+  ],
+  "credit": "Illustration · Police à Lyon · Photo Benoît Prieur · CC0"
+ },
+ {
+  "id": "police-motards",
+  "ville": "lyon",
+  "themes": [
+   "police",
+   "sport"
+  ],
+  "credit": "Illustration · Police à Lyon · Photo Benoît Prieur · CC0"
+ },
+ {
+  "id": "stade-ol",
+  "ville": "lyon",
+  "themes": [
+   "sport"
+  ],
+  "credit": "Illustration · Groupama Stadium · Photo Zakarie Faibis · CC BY-SA 4.0"
+ },
+ {
+  "id": "supporters-ol",
+  "ville": "lyon",
+  "themes": [
+   "bus",
+   "sport"
+  ],
+  "credit": "Illustration · Supporters de l'OL · Photo Mickael Denet · CC BY-SA 3.0"
+ }
+]

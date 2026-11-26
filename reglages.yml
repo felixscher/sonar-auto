@@ -1,0 +1,95 @@
+# ─────────────────────────────────────────────────────────────────────────
+#  SONAR AUTOMATIQUE · RÉGLAGES
+#  Tout ce qui est ici peut être modifié (même depuis le téléphone, sur GitHub).
+#  La vidéo suivante en tient compte. Garde juste les « : » et les retraits.
+# ─────────────────────────────────────────────────────────────────────────
+
+# Heures de publication (heure de Paris). La vidéo arrive sur Telegram ~1 h avant.
+horaires:
+  midi: "12:00"
+  soir: "18:00"
+
+# Longueur : nombre de caractères lus par la voix (300 ≈ 20 secondes).
+# Attention : 4 vidéos/jour × 30 jours × 300 = 36 000 caractères ElevenLabs/mois (forfait : 40 000).
+caracteres_max: 300
+
+voix:
+  elevenlabs_id: tTHvdv1xtI0T85ZZzVWr   # elias
+  stability: 0.1
+  style: 0.9
+  speed: 1.12
+  quota_mensuel: 40000      # forfait ElevenLabs Starter
+  marge: 2000               # sous ce reste, on passe sur la voix gratuite (jamais de dépassement payant)
+  secours: fr-FR-HenriNeural   # voix gratuite Microsoft, utilisée seulement si le quota est atteint
+
+claude:
+  modele: sonnet            # sonnet = économe sur ton quota ; opus = meilleure plume, plus gourmand
+
+format:
+  logo: "On vous explique tout !"   # phrase criée avant le logo SONAR (mettre "" pour la retirer)
+  nb_infos: 2
+  etiquette_midi: "Flash de midi"
+  etiquette_soir: "Récap du soir"
+
+# Types de hooks : Claude en choisit un différent des 3 derniers de la ville,
+# celui qui colle le mieux à l'info la plus forte. Ajoute, retire ou réécris librement.
+hooks:
+  - nom: choc
+    regle: "Interjection criée (« Stop ! », « Attention ! », « Incroyable ! »…) puis l'info la plus forte en une phrase."
+  - nom: chiffre
+    regle: "Ouvre sur un chiffre qui frappe (« Soixante-dix-neuf enfants sans école. »), le contexte vient juste après."
+  - nom: toi
+    regle: "Parle directement au spectateur concerné (« Si tu prends le bus le 5 décembre… », « Tu habites à la Croix-Rousse ? »)."
+  - nom: question
+    regle: "Une question à laquelle le spectateur veut la réponse (« Pourquoi deux crèches vont fermer ? »)."
+  - nom: contraste
+    regle: "Ce qu'on croit contre ce qui se passe vraiment (« Elle présente son plan… et vote contre. »)."
+  - nom: insolite
+    regle: "Annonce l'info la plus folle de la journée comme une histoire (« La présidente vote contre son propre plan. Par erreur. »)."
+  - nom: alerte
+    regle: "Info pratique urgente qui change la journée des gens (« Pas de bus pendant la Fête des Lumières. »)."
+
+# Règles d'écriture données à Claude à chaque vidéo.
+ton: |
+  - Parler simple : un ado de 15 ans comprend tout à la première écoute.
+  - Chaque info = le fait + sa conséquence pour le spectateur. Phrases courtes, mots du quotidien.
+  - Pas de jargon (« conseil municipal », « délibération », « desservi »…).
+  - Hook sans virgule (les virgules font des pauses dans la voix).
+  - Nombres écrits en lettres dans le texte lu (« vingt-six janvier »).
+  - Ne jamais écrire « demain », « ce soir » ou « aujourd'hui » : dire le jour (« jeudi »).
+  - Question finale binaire, puis « Dis-le en commentaire. »
+
+interdits: |
+  - Jamais le nom d'un suspect, d'une victime ou d'un mineur. Toujours « présumé innocent » si quelqu'un est mis en cause.
+  - N'utiliser QUE les faits écrits dans les articles fournis. Si un détail manque, rester général. Ne rien inventer.
+  - Pas d'info sur un drame avec victime identifiable racontée sur un ton léger.
+  - Pas de rumeur, pas de « selon les réseaux sociaux ».
+
+villes:
+  dijon:
+    nom: Dijon
+    compte: "@sonar.dijon"
+    couleur: "#F2C230"
+    hashtags: "#Dijon #actuDijon #Bourgogne #CoteDor"
+    sources:
+      - nom: France 3 Bourgogne
+        rss: https://france3-regions.franceinfo.fr/bourgogne-franche-comte/cote-d-or/dijon/rss
+      - nom: Le Bien Public
+        rss: https://www.bienpublic.com/edition-dijon-ville/rss
+      - nom: ICI Bourgogne
+        rss: https://www.ici.fr/rss/bourgogne/a-la-une.xml
+        filtre: [Dijon, Côte-d'Or, Chenôve, Talant, Longvic, Quetigny, Fontaine-lès-Dijon, Chevigny, DFCO, JDA, Divia]
+  lyon:
+    nom: Lyon
+    compte: "@sonar.lyon"
+    couleur: "#E2336B"
+    hashtags: "#Lyon #actuLyon #Rhone"
+    sources:
+      - nom: LyonMag
+        rss: https://www.lyonmag.com/rss
+      - nom: France 3 Rhône
+        rss: https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/rhone/lyon/rss
+      - nom: Lyon Capitale
+        rss: https://www.lyoncapitale.fr/feed/
+      - nom: Le Progrès
+        rss: https://www.leprogres.fr/edition-lyon-villeurbanne/rss

@@ -1,0 +1,68 @@
+name: Sonar automatique
+
+on:
+  schedule:
+    - cron: "30 8 * * *"    # ≈ 9 h 30 (hiver) / 10 h 30 (été) → publication de midi
+    - cron: "30 14 * * *"   # ≈ 15 h 30 (hiver) / 16 h 30 (été) → publication de 18 h
+  workflow_dispatch:
+    inputs:
+      creneau: { description: "midi ou soir (vide = selon l'heure)", required: false, default: "" }
+      ville: { description: "dijon, lyon (vide = toutes)", required: false, default: "" }
+      essai: { description: "essai = fabrique sans publier", type: boolean, default: false }
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sonar
+  cancel-in-progress: false
+
+jobs:
+  recap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Outils
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji > /dev/null
+          npm install --silent
+          npm install -g --silent @anthropic-ai/claude-code
+          pip install -q -r requirements.txt
+      - name: Fabrication et envoi
+        env:
+          CHROME_PATH: /usr/bin/google-chrome
+          TZ: Europe/Paris
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          FELMA_SAAS_TOKEN: ${{ secrets.FELMA_SAAS_TOKEN }}
+          SONAR_TELEGRAM_TOKEN: ${{ secrets.SONAR_TELEGRAM_TOKEN }}
+          SONAR_TELEGRAM_CHAT: ${{ secrets.SONAR_TELEGRAM_CHAT }}
+        run: |
+          ARGS=""
+          [ -n "${{ inputs.creneau }}" ] && ARGS="$ARGS --creneau ${{ inputs.creneau }}"
+          [ -n "${{ inputs.ville }}" ] && ARGS="$ARGS --ville ${{ inputs.ville }}"
+          [ "${{ inputs.essai }}" = "true" ] && ARGS="$ARGS --essai"
+          python -m sonar.run $ARGS
+      - name: Garder les vidéos (7 jours)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: videos
+          path: |
+            travail/*/*.mp4
+            travail/*/legende.txt
+            travail/*/plan-claude.json
+          retention-days: 7
+          if-no-files-found: ignore
+      - name: Mémoire (sujets et hooks déjà utilisés)
+        if: always()
+        run: |
+          git config user.name "sonar-auto"
+          git config user.email "sonar-auto@users.noreply.github.com"
+          git add etat/historique.json
+          git diff --cached --quiet || (git commit -q -m "Historique $(date +%F) $(date +%H:%M)" && git push -q)

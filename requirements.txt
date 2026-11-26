@@ -1,0 +1,2 @@
+pyyaml
+edge-tts>=7
