@@ -2,11 +2,10 @@ name: Sonar automatique
 
 on:
   schedule:
-    - cron: "30 8 * * *"    # ≈ 9 h 30 (hiver) / 10 h 30 (été) → publication de midi
     - cron: "30 14 * * *"   # ≈ 15 h 30 (hiver) / 16 h 30 (été) → publication de 18 h
   workflow_dispatch:
     inputs:
-      creneau: { description: "midi ou soir (vide = selon l'heure)", required: false, default: "" }
+      creneau: { description: "créneau de reglages.yml (vide = soir)", required: false, default: "" }
       ville: { description: "dijon, lyon (vide = toutes)", required: false, default: "" }
       essai: { description: "essai = fabrique sans publier", type: boolean, default: false }
 

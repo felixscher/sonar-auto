@@ -1,6 +1,6 @@
 # Sonar automatique
 
-Fabrique et publie seul les Reels de **Sonar Dijon** et **Sonar Lyon**, à midi et 18 h, sans ordinateur allumé.
+Fabrique et publie seul les Reels de **Sonar Dijon** et **Sonar Lyon**, un récap par jour à 18 h, sans ordinateur allumé.
 
 1. **GitHub Actions** (gratuit, dépôt public) se lance ~2 h 30 avant chaque publication.
 2. Collecte des actus (RSS des médias locaux, sans IA).

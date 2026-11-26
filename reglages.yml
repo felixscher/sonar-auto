@@ -4,14 +4,14 @@
 #  La vidéo suivante en tient compte. Garde juste les « : » et les retraits.
 # ─────────────────────────────────────────────────────────────────────────
 
-# Heures de publication (heure de Paris). La vidéo arrive sur Telegram ~1 h avant.
+# Heure de publication (heure de Paris) : un récap par jour et par ville. La vidéo arrive sur Telegram ~2 h avant.
 horaires:
-  midi: "12:00"
   soir: "18:00"
 
-# Longueur : nombre de caractères lus par la voix (300 ≈ 20 secondes).
-# Attention : 4 vidéos/jour × 30 jours × 300 = 36 000 caractères ElevenLabs/mois (forfait : 40 000).
-caracteres_max: 300
+# Longueur : nombre de caractères lus par la voix (elias à 1.12 ≈ 20 caractères par seconde, 560 ≈ 28 s).
+# Budget : 2 vidéos/jour × 31 jours × 560 = 34 700 caractères ElevenLabs/mois (forfait : 40 000).
+# 40 s = 800 caractères = 49 600/mois : dépasse le forfait Starter (il faudrait le forfait supérieur).
+caracteres_max: 560
 
 voix:
   elevenlabs_id: tTHvdv1xtI0T85ZZzVWr   # elias
@@ -27,7 +27,7 @@ claude:
 
 format:
   logo: "On vous explique tout !"   # phrase criée avant le logo SONAR (mettre "" pour la retirer)
-  nb_infos: 2
+  nb_infos: 3
   etiquette_midi: "Flash de midi"
   etiquette_soir: "Récap du soir"
 

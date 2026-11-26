@@ -1,6 +1,6 @@
 """Orchestrateur : pour chaque ville, Claude (agent) choisit, écrit, monte et vérifie la vidéo dans travail/<id>/,
 puis le système fait le rendu 60 i/s et l'envoie au SaaS (Telegram + publication à l'heure).
-Usage : python -m sonar.run [--creneau midi|soir] [--ville dijon] [--essai]   (--essai = tout sauf l'envoi au SaaS)"""
+Usage : python -m sonar.run [--creneau soir] [--ville dijon] [--essai]   (--essai = tout sauf l'envoi au SaaS)"""
 import argparse, json, os, shutil, subprocess, sys, traceback, urllib.request, urllib.error
 from datetime import timedelta
 from .commun import RACINE, reglages, maintenant, lire_json, ecrire_json, telegram
@@ -39,9 +39,9 @@ def agent(cfg, rel):
 
 def une_ville(cfg, vid, creneau, heure_pub, histo, essai):
     ville = cfg["villes"][vid]
-    etiquette = cfg["format"]["etiquette_midi" if creneau == "midi" else "etiquette_soir"]
+    etiquette = cfg["format"].get(f"etiquette_{creneau}", "Récap du jour")
     articles, erreurs = collecter(ville, {l for h in histo for l in h.get("liens", [])})
-    if len(articles) < cfg["format"]["nb_infos"]:
+    if len(articles) < 2:
         raise RuntimeError(f"pas assez d'actus fraîches ({len(articles)}) ; sources en panne : {erreurs or 'aucune'}")
     n = maintenant()
     rel = f"travail/{n:%Y-%m-%d}-{creneau}-{vid}"
@@ -89,13 +89,13 @@ def une_ville(cfg, vid, creneau, heure_pub, histo, essai):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--creneau", choices=["midi", "soir"])
+    ap.add_argument("--creneau")
     ap.add_argument("--ville")
     ap.add_argument("--essai", action="store_true")
     a = ap.parse_args()
     cfg = reglages()
     n = maintenant()
-    creneau = a.creneau or ("midi" if n.hour < 14 else "soir")
+    creneau = a.creneau or ("midi" if n.hour < 14 and "midi" in cfg["horaires"] else list(cfg["horaires"])[-1])
     hh, mm = map(int, cfg["horaires"][creneau].split(":"))
     heure_pub = n.replace(hour=hh, minute=mm, second=0, microsecond=0)
     if heure_pub < n + timedelta(minutes=15):
