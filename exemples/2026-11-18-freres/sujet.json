@@ -1,0 +1,662 @@
+{
+ "titre": "Deux frères du narcotrafic dijonnais arrêtés à 48 h d'écart",
+ "gabarit": "gabarit-v4.html",
+ "prise": "son/prise9",
+ "texte": "texte.txt",
+ "blanc_max": 0.2,
+ "blancs": {
+  "2": 0.06,
+  "8": 0.36,
+  "9": 0.12,
+  "13": 0.15,
+  "23": 0.15,
+  "0": 0.25,
+  "27": 0.12
+ },
+ "affiche": [
+  [
+   11,
+   12,
+   "48 h"
+  ],
+  [
+   28,
+   29,
+   "11 novembre :"
+  ]
+ ],
+ "lit": [
+  "sirene",
+  0.32
+ ],
+ "sfx": [
+  [
+   "tir",
+   22,
+   0.05,
+   0.22
+  ],
+  [
+   "whoosh",
+   24,
+   -0.2,
+   0.25
+  ],
+  [
+   "bam",
+   24,
+   0.0,
+   0.5
+  ],
+  [
+   "bam",
+   28,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   33,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   53,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   55,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   68,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   80,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   90,
+   0.0,
+   0.4
+  ]
+ ],
+ "fondu_boucle": 0.5,
+ "plans": [
+  {
+   "des": 0,
+   "seq": {
+    "dossier": "seq-gyro1",
+    "n": 37,
+    "fps": 30
+   },
+   "z": [
+    1.0,
+    1.08
+   ],
+   "credit": "Illustration · Police nationale, Paris · Vidéo Kevin.B · CC BY-SA 3.0"
+  },
+  {
+   "des": 1,
+   "photo": "saisie-table",
+   "z": [
+    1.35,
+    1.5
+   ],
+   "pos": "50% 50%",
+   "origine": "50% 60%",
+   "credit": "Illustration · Saisie de cocaïne, port de Savannah · CBP · Domaine public"
+  },
+  {
+   "des": 3,
+   "photo": "coke-sac",
+   "z": [
+    1.05,
+    1.2
+   ],
+   "pos": "60% 50%",
+   "credit": "Illustration · Saisie de cocaïne, port de Savannah · CBP · Domaine public"
+  },
+  {
+   "des": 5,
+   "photo": "taz-jaune",
+   "z": [
+    1.1,
+    1.25
+   ],
+   "pos": "35% 50%",
+   "credit": "Illustration · Saisie d'ecstasy · CBP · Domaine public"
+  },
+  {
+   "des": 7,
+   "photo": "ballots",
+   "z": [
+    1.05,
+    1.18
+   ],
+   "pos": "45% 50%",
+   "credit": "Illustration · Saisie de cannabis · US Coast Guard · Domaine public",
+   "decal": 0.1
+  },
+  {
+   "des": 8,
+   "photo": "coke-sac2",
+   "z": [
+    1.0,
+    1.12
+   ],
+   "pos": "55% 50%",
+   "credit": "Illustration · Saisie de cocaïne, port de Savannah · CBP · Domaine public"
+  },
+  {
+   "des": 8,
+   "decal": 0.4,
+   "photo": "taz-vert",
+   "z": [
+    1.1,
+    1.25
+   ],
+   "credit": "Illustration · Saisie d'ecstasy · CBP · Domaine public"
+  },
+  {
+   "des": 9,
+   "seq": {
+    "dossier": "seq-feu",
+    "n": 37,
+    "fps": 30,
+    "boucle": true
+   },
+   "assombrir": 0.3,
+   "flou": 3,
+   "z": [
+    1.1,
+    1.2
+   ],
+   "sans_flash": true,
+   "credit": "Illustration · Go-fast détruit · US Coast Guard · Domaine public"
+  },
+  {
+   "des": 14
+  },
+  {
+   "des": 24
+  },
+  {
+   "des": 28,
+   "photo": "molenbeek-panneau",
+   "z": [
+    1.22,
+    1.26
+   ],
+   "origine": "50% 50%",
+   "assombrir": 0.85,
+   "credit": "Molenbeek, Bruxelles · Photo Edison McCullen · CC BY-SA 4.0",
+   "ty": [
+    190,
+    150
+   ]
+  },
+  {
+   "des": 42
+  },
+  {
+   "des": 54,
+   "seq": {
+    "dossier": "seq-madrid",
+    "n": 66,
+    "fps": 30
+   },
+   "z": [
+    1.0,
+    1.05
+   ],
+   "credit": "Illustration · Atterrissage à Madrid · Vidéo Quahadi · CC BY-SA 3.0"
+  },
+  {
+   "des": 59
+  },
+  {
+   "des": 70,
+   "photo": "marsannay",
+   "z": [
+    1.25,
+    1.4
+   ],
+   "pos": "40% 50%",
+   "assombrir": 0.7,
+   "credit": "Marsannay-la-Côte · Photo Pline · CC BY-SA 3.0"
+  },
+  {
+   "des": 84,
+   "photo": "rep-jets",
+   "pos": "52% 50%",
+   "z": [
+    1.0,
+    1.12
+   ],
+   "assombrir": 0.75,
+   "credit": "Place de la République, Dijon · Photo François de Dijon · CC BY-SA 3.0"
+  },
+  {
+   "des": 90,
+   "photo": "rep-jets",
+   "pos": "50% 50%",
+   "z": [
+    1.6,
+    1.75
+   ],
+   "assombrir": 0.7,
+   "credit": "Place de la République, Dijon · Photo François de Dijon · CC BY-SA 3.0",
+   "origine": "52% 62%"
+  },
+  {
+   "des": 95,
+   "photo": "coke-sac",
+   "z": [
+    1.05,
+    1.15
+   ],
+   "assombrir": 0.6,
+   "credit": "Illustration · Saisie de cocaïne · CBP · Domaine public"
+  },
+  {
+   "des": 99,
+   "photo": "taz-jaune",
+   "z": [
+    1.1,
+    1.2
+   ],
+   "assombrir": 0.6,
+   "credit": "Illustration · Saisie d'ecstasy · CBP · Domaine public"
+  },
+  {
+   "des": 102,
+   "photo": "ballots",
+   "z": [
+    1.05,
+    1.15
+   ],
+   "assombrir": 0.6,
+   "credit": "Illustration · Saisie de cannabis · US Coast Guard · Domaine public"
+  },
+  {
+   "des": 104,
+   "photo": "saisie-table",
+   "z": [
+    1.3,
+    1.4
+   ],
+   "origine": "50% 60%",
+   "assombrir": 0.6,
+   "credit": "Illustration · Saisie de cocaïne · CBP · Domaine public"
+  },
+  {
+   "des": 106,
+   "photo": "taz-vert",
+   "z": [
+    1.1,
+    1.2
+   ],
+   "assombrir": 0.6,
+   "credit": "Illustration · Saisie d'ecstasy · CBP · Domaine public"
+  }
+ ],
+ "motions": [
+  {
+   "type": "duo",
+   "de": 9,
+   "a": 14,
+   "mot": "ARRÊTÉS",
+   "mot_duo": 10,
+   "mot_h": 11,
+   "g": [
+    "Bruxelles",
+    "11 nov."
+   ],
+   "d": [
+    "Madrid",
+    "13 nov."
+   ]
+  },
+  {
+   "type": "lieu",
+   "de": 28,
+   "a": 42,
+   "y": 760,
+   "date": "11 NOV.",
+   "lieu": "Bruxelles · Molenbeek",
+   "lignes": [
+    [
+     34,
+     "Recherché depuis 2021"
+    ],
+    [
+     36,
+     "Condamné à 7 ans à Dijon en 2022"
+    ]
+   ]
+  },
+  {
+   "type": "vol",
+   "de": 42,
+   "a": 54,
+   "mot_go": 46,
+   "mot_stop": 53,
+   "A": [
+    "Cancún",
+    [
+     -86.85,
+     21.16
+    ]
+   ],
+   "B": [
+    "Madrid",
+    [
+     -3.57,
+     40.49
+    ]
+   ],
+   "date": "13 NOV.",
+   "pays": [
+    "Mexico",
+    "Spain"
+   ]
+  },
+  {
+   "type": "lieu",
+   "de": 54,
+   "a": 59,
+   "y": 380,
+   "date": "13 NOV.",
+   "lieu": "Aéroport de Madrid"
+  },
+  {
+   "type": "tampon",
+   "de": 58,
+   "a": 59,
+   "texte": "Interpellé",
+   "y": 1000,
+   "rot": -6
+  },
+  {
+   "type": "cavale",
+   "de": 59,
+   "a": 70,
+   "titre": "2 ANS",
+   "sous": "de cavale",
+   "debut": "MARS 2024",
+   "fin": "NOV. 2026",
+   "mot_sortie": 63,
+   "porte": "Sorti en permission",
+   "mot_tampon": 68,
+   "tampon": "Jamais revenu"
+  },
+  {
+   "type": "lieu",
+   "de": 70,
+   "a": 81,
+   "y": 380,
+   "date": "4 SEPT. 2025",
+   "lieu": "Marsannay-la-Côte",
+   "lignes": [
+    [
+     75,
+     "Un père de famille abattu devant chez lui"
+    ]
+   ]
+  },
+  {
+   "type": "lieu",
+   "de": 81,
+   "a": 95,
+   "y": 380,
+   "date": "7 SEPT. 2025",
+   "lieu": "Place de la République, Dijon",
+   "lignes": [
+    [
+     84,
+     "Deux hommes visés en buggy, un tué"
+    ]
+   ]
+  },
+  {
+   "type": "badge",
+   "de": 91,
+   "a": 95,
+   "y": 1020,
+   "texte": "Présumé innocent",
+   "petit": "pas mis en examen à ce stade"
+  },
+  {
+   "type": "finder",
+   "de": 14,
+   "a": 28,
+   "mot_clic": 18,
+   "mot_photo": 20,
+   "mot_tampon": 22,
+   "nom": "Parquet de Dijon",
+   "photo": "armes-ak",
+   "flou": 2.5,
+   "tampon": "2 FUSILLADES",
+   "sous": "mortelles"
+  },
+  {
+   "type": "logo",
+   "de": 24,
+   "a": 28,
+   "texte": "On vous explique <em>tout.</em>",
+   "mot_t": 25
+  },
+  {
+   "type": "sondage",
+   "de": 95,
+   "a": null,
+   "q": "Et pour vous ?",
+   "A": "Ça va changer quelque chose",
+   "B": "Rien ne va changer",
+   "cta": "Dis-le en commentaire",
+   "mot_a": 99,
+   "mot_b": 104,
+   "mot_c": 105
+  }
+ ],
+ "hook": {
+  "l1": "",
+  "l2": "",
+  "fin": 13
+ },
+ "chip": "Narcotrafic · Dijon",
+ "chip_de": 14,
+ "source": "Parquet de Dijon · France 3",
+ "source_de": 14,
+ "source_a": 24,
+ "kine": [
+  {
+   "de": 0,
+   "a": 9,
+   "top": 300,
+   "lignes": [
+    [
+     0,
+     "<b>STOP.</b>",
+     230
+    ],
+    [
+     1,
+     "Deux frères.",
+     140
+    ],
+    [
+     3,
+     "Les plus <em>recherchés</em>",
+     100
+    ],
+    [
+     6,
+     "du narcotrafic",
+     100
+    ],
+    [
+     8,
+     "<em>dijonnais.</em>",
+     100
+    ]
+   ]
+  }
+ ],
+ "sans_st": [
+  [
+   0,
+   14
+  ],
+  [
+   22,
+   28
+  ],
+  [
+   95,
+   null
+  ]
+ ],
+ "gyro": [
+  [
+   0,
+   9,
+   1
+  ],
+  [
+   9,
+   14,
+   0.9
+  ],
+  [
+   24,
+   28,
+   1
+  ],
+  [
+   54,
+   59,
+   0.8
+  ],
+  [
+   95,
+   null,
+   0.5
+  ]
+ ],
+ "flashs": [
+  [
+   0,
+   0.0
+  ],
+  [
+   9,
+   0.9
+  ],
+  [
+   11,
+   0.5
+  ],
+  [
+   22,
+   1
+  ],
+  [
+   24,
+   0.9
+  ],
+  [
+   28,
+   0.45
+  ],
+  [
+   33,
+   0.45
+  ],
+  [
+   53,
+   0.45
+  ],
+  [
+   55,
+   0.45
+  ],
+  [
+   68,
+   0.45
+  ],
+  [
+   80,
+   0.45
+  ],
+  [
+   90,
+   0.45
+  ]
+ ],
+ "secousses": [
+  [
+   0,
+   22
+  ],
+  [
+   1,
+   10
+  ],
+  [
+   9,
+   26
+  ],
+  [
+   11,
+   14
+  ],
+  [
+   22,
+   34
+  ],
+  [
+   24,
+   24
+  ],
+  [
+   28,
+   14
+  ],
+  [
+   33,
+   14
+  ],
+  [
+   53,
+   14
+  ],
+  [
+   55,
+   14
+  ],
+  [
+   68,
+   14
+  ],
+  [
+   80,
+   14
+  ],
+  [
+   90,
+   14
+  ]
+ ]
+}

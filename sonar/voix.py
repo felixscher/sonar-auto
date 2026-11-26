@@ -57,14 +57,13 @@ def _edge(cfg, texte, dossier):
 
 
 def generer(cfg, texte, dossier):
+    """Toujours elias (ElevenLabs). Quota insuffisant → pas de vidéo (jamais de voix au rabais, jamais de dépassement payant)."""
     os.makedirs(f"{dossier}/son", exist_ok=True)
     cle = os.environ.get("ELEVENLABS_API_KEY")
-    if cle:
-        try:
-            if _eleven_restant(cle) - len(texte) > cfg["voix"]["marge"]:
-                _eleven(cfg, cle, texte, dossier)
-                return "elias"
-        except Exception as e:  # noqa: BLE001
-            print("ElevenLabs indisponible :", e)
-    _edge(cfg, texte, dossier)
-    return "secours"
+    if not cle:
+        raise RuntimeError("clé ElevenLabs absente")
+    reste = _eleven_restant(cle)
+    if reste - len(texte) <= cfg["voix"]["marge"]:
+        raise RuntimeError(f"quota ElevenLabs presque épuisé ({reste} caractères restants) : vidéo non fabriquée")
+    _eleven(cfg, cle, texte, dossier)
+    return "elias"

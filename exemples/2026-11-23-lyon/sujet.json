@@ -1,0 +1,938 @@
+{
+ "titre": "Sonar Lyon · Récap du week-end (23/11) : élève infirmière à la chaise, marathon du Beaujolais, OL, Ninkasi, grève métro",
+ "gabarit": "gabarit-v4.html",
+ "couleur": "#E2336B",
+ "prise": "son/prise1",
+ "texte": "texte.txt",
+ "blanc_max": 0.2,
+ "blancs": {
+  "0": 0.08,
+  "12": 0.1,
+  "16": 0.12,
+  "20": 0.15,
+  "24": 0.15
+ },
+ "affiche": [
+  [
+   27,
+   29,
+   "6h40,"
+  ],
+  [
+   70,
+   71,
+   "35 000"
+  ],
+  [
+   85,
+   87,
+   "1-0."
+  ],
+  [
+   106,
+   107,
+   "13 ans."
+  ],
+  [
+   114,
+   115,
+   "5 décembre."
+  ]
+ ],
+ "sfx": [
+  [
+   "bam",
+   0,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   4,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   9,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   12,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   17,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   26,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   30,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   46,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   52,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   59,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   66,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   70,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   77,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   80,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   87,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   95,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   101,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   108,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   114,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   116,
+   0.0,
+   0.4
+  ],
+  [
+   "whoosh",
+   21,
+   -0.2,
+   0.25
+  ],
+  [
+   "bam",
+   21,
+   0.0,
+   0.5
+  ]
+ ],
+ "fondu_boucle": 0.5,
+ "chip": "Récap du week-end · Lyon",
+ "chip_de": 25,
+ "source": "Hôpital Saint-Joseph Saint-Luc · mLyon · LyonMag",
+ "source_de": 25,
+ "source_a": 33,
+ "sans_st": [
+  [
+   0,
+   21
+  ],
+  [
+   124,
+   null
+  ]
+ ],
+ "gyro": [
+  [
+   0,
+   4,
+   0.8
+  ],
+  [
+   17,
+   21,
+   0.8
+  ],
+  [
+   59,
+   66,
+   0.6
+  ]
+ ],
+ "flashs": [
+  [
+   0,
+   0.5
+  ],
+  [
+   4,
+   0.5
+  ],
+  [
+   9,
+   0.5
+  ],
+  [
+   12,
+   0.5
+  ],
+  [
+   17,
+   0.5
+  ],
+  [
+   26,
+   0.5
+  ],
+  [
+   30,
+   0.5
+  ],
+  [
+   46,
+   0.5
+  ],
+  [
+   52,
+   0.5
+  ],
+  [
+   59,
+   0.5
+  ],
+  [
+   66,
+   0.5
+  ],
+  [
+   70,
+   0.5
+  ],
+  [
+   77,
+   0.5
+  ],
+  [
+   80,
+   0.5
+  ],
+  [
+   87,
+   0.5
+  ],
+  [
+   95,
+   0.5
+  ],
+  [
+   101,
+   0.5
+  ],
+  [
+   108,
+   0.5
+  ],
+  [
+   114,
+   0.5
+  ],
+  [
+   116,
+   0.5
+  ],
+  [
+   21,
+   0.9
+  ]
+ ],
+ "secousses": [
+  [
+   0,
+   10
+  ],
+  [
+   12,
+   10
+  ],
+  [
+   21,
+   10
+  ],
+  [
+   59,
+   8
+  ],
+  [
+   77,
+   7
+  ],
+  [
+   101,
+   7
+  ],
+  [
+   114,
+   7
+  ]
+ ],
+ "kine": [
+  {
+   "de": 0,
+   "a": 4,
+   "top": 300,
+   "lignes": [
+    [
+     0,
+     "<em>LYON.</em>",
+     240
+    ],
+    [
+     1,
+     "Une élève",
+     120
+    ],
+    [
+     3,
+     "<em>infirmière</em>",
+     130
+    ]
+   ]
+  },
+  {
+   "de": 4,
+   "a": 10,
+   "top": 330,
+   "lignes": [
+    [
+     4,
+     "arrête un homme",
+     108
+    ],
+    [
+     7,
+     "armé d'un <b>couteau…</b>",
+     100
+    ]
+   ]
+  },
+  {
+   "de": 10,
+   "a": 13,
+   "top": 330,
+   "lignes": [
+    [
+     10,
+     "avec une",
+     130
+    ],
+    [
+     12,
+     "<em>chaise !</em>",
+     210
+    ]
+   ]
+  },
+  {
+   "de": 13,
+   "a": 17,
+   "top": 340,
+   "lignes": [
+    [
+     13,
+     "En pleine chambre",
+     100
+    ],
+    [
+     15,
+     "d'hôpital.",
+     140
+    ]
+   ]
+  },
+  {
+   "de": 17,
+   "a": 21,
+   "top": 340,
+   "lignes": [
+    [
+     17,
+     "Et l'homme",
+     120
+    ],
+    [
+     19,
+     "court <b>toujours.</b>",
+     120
+    ]
+   ]
+  }
+ ],
+ "plans": [
+  {
+   "des": 0,
+   "z": [
+    1,
+    1.1
+   ],
+   "assombrir": 0.8,
+   "seq": {
+    "dossier": "seq-gyro",
+    "n": 37,
+    "fps": 30,
+    "boucle": true
+   },
+   "credit": "Illustration · Police nationale · Vidéo Kevin.B · CC BY-SA 3.0"
+  },
+  {
+   "des": 1,
+   "z": [
+    1.05,
+    1.15
+   ],
+   "assombrir": 0.8,
+   "photo": "hop-urgences",
+   "credit": "Hôpital Saint-Joseph Saint-Luc, Lyon 7e · Photo Sebleouf · CC BY-SA 4.0"
+  },
+  {
+   "des": 3,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "assombrir": 0.8,
+   "photo": "hop-ascenseurs",
+   "credit": "Hôpital Saint-Joseph Saint-Luc, Lyon 7e · Photo Sebleouf · CC BY-SA 4.0"
+  },
+  {
+   "des": 5,
+   "z": [
+    1,
+    1.1
+   ],
+   "assombrir": 0.8,
+   "photo": "chambre",
+   "credit": "Illustration · Photo Diane A. Reid · Domaine public"
+  },
+  {
+   "des": 7,
+   "z": [
+    1.3,
+    1.5
+   ],
+   "assombrir": 0.8,
+   "photo": "hop-urgences",
+   "credit": "Hôpital Saint-Joseph Saint-Luc, Lyon 7e · Photo Sebleouf · CC BY-SA 4.0",
+   "pos": "85% 30%"
+  },
+  {
+   "des": 10,
+   "z": [
+    1.1,
+    1.25
+   ],
+   "assombrir": 0.8,
+   "photo": "chaise",
+   "credit": "Illustration · Photo Shixart1985 · CC BY 2.0",
+   "pos": "30% 55%"
+  },
+  {
+   "des": 13,
+   "z": [
+    1.15,
+    1.3
+   ],
+   "assombrir": 0.8,
+   "photo": "chambre",
+   "credit": "Illustration · Photo Diane A. Reid · Domaine public"
+  },
+  {
+   "des": 17,
+   "z": [
+    1,
+    1.1
+   ],
+   "assombrir": 0.8,
+   "seq": {
+    "dossier": "seq-gyro2",
+    "n": 31,
+    "fps": 30,
+    "boucle": true
+   },
+   "credit": "Illustration · Police nationale · Vidéo Kevin.B · CC BY-SA 3.0"
+  },
+  {
+   "des": 21,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "assombrir": 0.62
+  },
+  {
+   "des": 25,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "assombrir": 0.62,
+   "photo": "hop-urgences",
+   "credit": "Hôpital Saint-Joseph Saint-Luc, Lyon 7e · Photo Sebleouf · CC BY-SA 4.0"
+  },
+  {
+   "des": 30,
+   "z": [
+    1,
+    1.12
+   ],
+   "assombrir": 0.62,
+   "photo": "hop-plaque",
+   "credit": "Hôpital Saint-Joseph Saint-Luc, Lyon 7e · Photo Sebleouf · CC BY-SA 4.0"
+  },
+  {
+   "des": 33,
+   "z": [
+    1.2,
+    1.35
+   ],
+   "assombrir": 0.62,
+   "photo": "hop-urgences",
+   "credit": "Hôpital Saint-Joseph Saint-Luc, Lyon 7e · Photo Sebleouf · CC BY-SA 4.0",
+   "pos": "85% 30%"
+  },
+  {
+   "des": 39,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "assombrir": 0.62,
+   "photo": "chambre",
+   "credit": "Illustration · Photo Diane A. Reid · Domaine public"
+  },
+  {
+   "des": 44,
+   "z": [
+    1.1,
+    1.2
+   ],
+   "assombrir": 0.62,
+   "photo": "chaise",
+   "credit": "Illustration · Photo Shixart1985 · CC BY 2.0",
+   "pos": "30% 55%"
+  },
+  {
+   "des": 52,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "assombrir": 0.62,
+   "photo": "hop-ascenseurs",
+   "credit": "Hôpital Saint-Joseph Saint-Luc, Lyon 7e · Photo Sebleouf · CC BY-SA 4.0"
+  },
+  {
+   "des": 56,
+   "z": [
+    1.15,
+    1.25
+   ],
+   "assombrir": 0.62,
+   "photo": "chambre",
+   "credit": "Illustration · Photo Diane A. Reid · Domaine public"
+  },
+  {
+   "des": 59,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "assombrir": 0.62,
+   "seq": {
+    "dossier": "seq-gyro",
+    "n": 37,
+    "fps": 30,
+    "boucle": true
+   },
+   "credit": "Illustration · Police nationale · Vidéo Kevin.B · CC BY-SA 3.0"
+  },
+  {
+   "des": 61,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "assombrir": 0.62,
+   "photo": "police-motards",
+   "credit": "Illustration · Police à Lyon · Photo Benoît Prieur · CC0"
+  },
+  {
+   "des": 66,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "assombrir": 0.62,
+   "photo": "marathon-arrivee",
+   "credit": "Archives · Marathon du Beaujolais 2021 · Photo Romainbehar · CC0"
+  },
+  {
+   "des": 70,
+   "z": [
+    1,
+    1.1
+   ],
+   "assombrir": 0.62,
+   "photo": "marathon-rue",
+   "credit": "Archives · Marathon du Beaujolais 2021 · Photo Romainbehar · CC0"
+  },
+  {
+   "des": 73,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "assombrir": 0.62,
+   "photo": "marathon-rue2",
+   "credit": "Archives · Marathon du Beaujolais 2021 · Photo Romainbehar · CC0"
+  },
+  {
+   "des": 77,
+   "z": [
+    1.15,
+    1.3
+   ],
+   "assombrir": 0.62,
+   "photo": "marathon-arrivee",
+   "credit": "Archives · Marathon du Beaujolais 2021 · Photo Romainbehar · CC0"
+  },
+  {
+   "des": 80,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "assombrir": 0.62,
+   "photo": "stade-ol",
+   "credit": "Illustration · Groupama Stadium · Photo Zakarie Faibis · CC BY-SA 4.0"
+  },
+  {
+   "des": 85,
+   "z": [
+    1,
+    1.1
+   ],
+   "assombrir": 0.62,
+   "photo": "supporters-ol",
+   "credit": "Illustration · Supporters de l'OL · Photo Mickael Denet · CC BY-SA 3.0"
+  },
+  {
+   "des": 88,
+   "z": [
+    1.15,
+    1.25
+   ],
+   "assombrir": 0.62,
+   "photo": "stade-ol",
+   "credit": "Illustration · Groupama Stadium · Photo Zakarie Faibis · CC BY-SA 4.0"
+  },
+  {
+   "des": 95,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "assombrir": 0.62,
+   "photo": "ninkasi-stpaul",
+   "credit": "Illustration · Ninkasi Saint-Paul · Photo Xavier Caré · CC BY-SA 4.0"
+  },
+  {
+   "des": 102,
+   "z": [
+    1.2,
+    1.35
+   ],
+   "assombrir": 0.62,
+   "photo": "ninkasi-stpaul",
+   "credit": "Illustration · Ninkasi Saint-Paul · Photo Xavier Caré · CC BY-SA 4.0",
+   "pos": "50% 80%"
+  },
+  {
+   "des": 108,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "assombrir": 0.62,
+   "photo": "metro-partdieu",
+   "credit": "Métro de Lyon · Photo Occitandu34 · Domaine public"
+  },
+  {
+   "des": 113,
+   "z": [
+    1,
+    1.1
+   ],
+   "assombrir": 0.62,
+   "photo": "metro-vieuxlyon",
+   "credit": "Métro de Lyon · Photo MathiasTCL · CC BY-SA 4.0"
+  },
+  {
+   "des": 116,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "assombrir": 0.62,
+   "photo": "fete-1",
+   "credit": "Archives · Fête des Lumières 2025 · Photo Corentin Eustacchi · CC BY-SA 4.0"
+  },
+  {
+   "des": 121,
+   "z": [
+    1,
+    1.1
+   ],
+   "assombrir": 0.62,
+   "photo": "fete-bellecour",
+   "credit": "Archives · Fête des Lumières 2024 · Photo Corentin Eustacchi · CC BY-SA 4.0"
+  },
+  {
+   "des": 124,
+   "z": [
+    1.1,
+    1.2
+   ],
+   "assombrir": 0.62,
+   "photo": "fete-1",
+   "credit": "Archives · Fête des Lumières 2025 · Photo Corentin Eustacchi · CC BY-SA 4.0"
+  },
+  {
+   "des": 131,
+   "z": [
+    1.1,
+    1.2
+   ],
+   "assombrir": 0.62,
+   "photo": "metro-partdieu",
+   "credit": "Métro de Lyon · Photo Occitandu34 · Domaine public"
+  }
+ ],
+ "motions": [
+  {
+   "type": "logo",
+   "de": 21,
+   "a": 25,
+   "texte": "On vous explique <em>tout.</em>",
+   "mot_t": 22
+  },
+  {
+   "type": "lieu",
+   "de": 25,
+   "a": 33,
+   "y": 430,
+   "date": "1/5",
+   "lieu": "Vendredi 6h40 · Hôpital Saint-Joseph Saint-Luc"
+  },
+  {
+   "type": "tampon",
+   "de": 46,
+   "a": 52,
+   "texte": "Une chaise",
+   "y": 1000,
+   "rot": -6,
+   "taille": 150,
+   "style": "jaune"
+  },
+  {
+   "type": "tampon",
+   "de": 52,
+   "a": 56,
+   "texte": "2 soignantes blessées",
+   "y": 1000,
+   "rot": -6,
+   "taille": 100
+  },
+  {
+   "type": "tampon",
+   "de": 56,
+   "a": 59,
+   "texte": "Aucun patient touché",
+   "y": 1000,
+   "rot": -4,
+   "taille": 100,
+   "style": "jaune"
+  },
+  {
+   "type": "tampon",
+   "de": 59,
+   "a": 66,
+   "texte": "En fuite",
+   "y": 1000,
+   "rot": -6,
+   "taille": 180
+  },
+  {
+   "type": "lieu",
+   "de": 66,
+   "a": 70,
+   "y": 430,
+   "date": "2/5",
+   "lieu": "Samedi · Marathon du Beaujolais"
+  },
+  {
+   "type": "compteur",
+   "de": 70,
+   "a": 73,
+   "y": 820,
+   "n": 35000,
+   "label": "coureurs"
+  },
+  {
+   "type": "tampon",
+   "de": 77,
+   "a": 80,
+   "texte": "Record pulvérisé",
+   "y": 1000,
+   "rot": -6,
+   "taille": 110,
+   "style": "jaune"
+  },
+  {
+   "type": "lieu",
+   "de": 80,
+   "a": 85,
+   "y": 430,
+   "date": "3/5",
+   "lieu": "Samedi · Lille – OL"
+  },
+  {
+   "type": "score",
+   "de": 85,
+   "a": 95,
+   "y": 900,
+   "g": [
+    "Lille",
+    0
+   ],
+   "d": [
+    "OL",
+    1
+   ],
+   "mot_fin": 87,
+   "verdict": "Victoire"
+  },
+  {
+   "type": "lieu",
+   "de": 95,
+   "a": 101,
+   "y": 430,
+   "date": "4/5",
+   "lieu": "Ninkasi Guillotière"
+  },
+  {
+   "type": "tampon",
+   "de": 101,
+   "a": 104,
+   "texte": "Fermé",
+   "y": 1000,
+   "rot": -6,
+   "taille": 180
+  },
+  {
+   "type": "tampon",
+   "de": 104,
+   "a": 108,
+   "texte": "Mercredi : dernière soirée",
+   "y": 1000,
+   "rot": -4,
+   "taille": 86,
+   "style": "jaune"
+  },
+  {
+   "type": "lieu",
+   "de": 108,
+   "a": 113,
+   "y": 430,
+   "date": "5/5",
+   "lieu": "Grève dans le métro ?"
+  },
+  {
+   "type": "tampon",
+   "de": 113,
+   "a": 116,
+   "texte": "5 décembre",
+   "y": 1000,
+   "rot": -6,
+   "taille": 150
+  },
+  {
+   "type": "tampon",
+   "de": 116,
+   "a": 124,
+   "texte": "Fête des Lumières",
+   "y": 1000,
+   "rot": -6,
+   "taille": 110,
+   "style": "jaune"
+  },
+  {
+   "type": "sondage",
+   "de": 124,
+   "a": null,
+   "q": "Grève le 5 décembre ?",
+   "A": "Je comprends",
+   "B": "Ça m'énerve",
+   "cta": "Dis-le en commentaire",
+   "mot_a": 132,
+   "mot_b": 136,
+   "mot_c": 137
+  }
+ ]
+}

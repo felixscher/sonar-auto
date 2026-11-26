@@ -1,0 +1,752 @@
+{
+ "titre": "Sonar Dijon · Récap (26/11) : crèches Maison Bleue, menaces maire, 350 M€, illuminations",
+ "gabarit": "gabarit-v4.html",
+ "prise": "son/prise1",
+ "texte": "texte.txt",
+ "blanc_max": 0.2,
+ "blancs": {
+  "0": 0.08,
+  "6": 0.1,
+  "12": 0.15,
+  "16": 0.15
+ },
+ "affiche": [
+  [
+   7,
+   7,
+   "95"
+  ],
+  [
+   47,
+   47,
+   "25"
+  ],
+  [
+   62,
+   62,
+   "53"
+  ],
+  [
+   67,
+   67,
+   "26"
+  ],
+  [
+   74,
+   77,
+   "350 millions"
+  ],
+  [
+   80,
+   82,
+   "2032."
+  ],
+  [
+   95,
+   96,
+   "18h,"
+  ]
+ ],
+ "sfx": [
+  [
+   "bam",
+   0,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   1,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   6,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   7,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   12,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   17,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   29,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   40,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   47,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   50,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   55,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   67,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   69,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   74,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   91,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   93,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   95,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   101,
+   0.0,
+   0.4
+  ],
+  [
+   "whoosh",
+   13,
+   -0.2,
+   0.25
+  ],
+  [
+   "bam",
+   13,
+   0.0,
+   0.5
+  ]
+ ],
+ "flashs": [
+  [
+   0,
+   0.5
+  ],
+  [
+   1,
+   0.5
+  ],
+  [
+   6,
+   0.5
+  ],
+  [
+   7,
+   0.5
+  ],
+  [
+   12,
+   0.5
+  ],
+  [
+   17,
+   0.5
+  ],
+  [
+   29,
+   0.5
+  ],
+  [
+   40,
+   0.5
+  ],
+  [
+   47,
+   0.5
+  ],
+  [
+   50,
+   0.5
+  ],
+  [
+   55,
+   0.5
+  ],
+  [
+   67,
+   0.5
+  ],
+  [
+   69,
+   0.5
+  ],
+  [
+   74,
+   0.5
+  ],
+  [
+   91,
+   0.5
+  ],
+  [
+   93,
+   0.5
+  ],
+  [
+   95,
+   0.5
+  ],
+  [
+   101,
+   0.5
+  ],
+  [
+   13,
+   0.9
+  ]
+ ],
+ "secousses": [
+  [
+   0,
+   8
+  ],
+  [
+   6,
+   8
+  ],
+  [
+   12,
+   8
+  ],
+  [
+   29,
+   8
+  ],
+  [
+   55,
+   8
+  ],
+  [
+   74,
+   8
+  ],
+  [
+   101,
+   8
+  ]
+ ],
+ "fondu_boucle": 0.5,
+ "chip": "Récap · Dijon",
+ "chip_de": 17,
+ "source": "Dijon Actualités · ICI Bourgogne",
+ "source_de": 17,
+ "source_a": 29,
+ "sans_st": [
+  [
+   0,
+   17
+  ],
+  [
+   106,
+   null
+  ]
+ ],
+ "gyro": [],
+ "kine": [
+  {
+   "de": 0,
+   "a": 5,
+   "top": 300,
+   "lignes": [
+    [
+     0,
+     "<em>STOP !</em>",
+     240
+    ],
+    [
+     1,
+     "Deux <b>crèches</b>",
+     130
+    ],
+    [
+     3,
+     "de Dijon",
+     120
+    ]
+   ]
+  },
+  {
+   "de": 5,
+   "a": 7,
+   "top": 380,
+   "lignes": [
+    [
+     5,
+     "en",
+     120
+    ],
+    [
+     6,
+     "<em>faillite !</em>",
+     190
+    ]
+   ]
+  },
+  {
+   "de": 7,
+   "a": 13,
+   "top": 330,
+   "lignes": [
+    [
+     7,
+     "<em>95</em> enfants",
+     150
+    ],
+    [
+     9,
+     "pourraient perdre",
+     100
+    ],
+    [
+     11,
+     "leur <b>place !</b>",
+     130
+    ]
+   ]
+  }
+ ],
+ "plans": [
+  {
+   "des": 0,
+   "z": [
+    1,
+    1.15
+   ],
+   "assombrir": 0.8,
+   "photo": "creche-salle",
+   "credit": "Illustration · Crèche · Photo NinaZhang3 · CC BY-SA 4.0"
+  },
+  {
+   "des": 2,
+   "z": [
+    1.05,
+    1.2
+   ],
+   "assombrir": 0.8,
+   "photo": "creche-blocs",
+   "credit": "Illustration · Photo Shixart1985 · CC BY 2.0"
+  },
+  {
+   "des": 5,
+   "z": [
+    1.1,
+    1.25
+   ],
+   "assombrir": 0.8,
+   "photo": "creche-jouets",
+   "credit": "Illustration · Photo Shixart1985 · CC BY 2.0"
+  },
+  {
+   "des": 7,
+   "z": [
+    1,
+    1.12
+   ],
+   "assombrir": 0.8,
+   "photo": "creche-1",
+   "credit": "Illustration · Photo Max Braun · CC BY-SA 2.0"
+  },
+  {
+   "des": 9,
+   "z": [
+    1.25,
+    1.4
+   ],
+   "assombrir": 0.8,
+   "photo": "creche-salle",
+   "credit": "Illustration · Crèche · Photo NinaZhang3 · CC BY-SA 4.0",
+   "pos": "50% 70%"
+  },
+  {
+   "des": 13,
+   "z": [
+    1,
+    1.06
+   ],
+   "assombrir": 0.62
+  },
+  {
+   "des": 17,
+   "z": [
+    1,
+    1.08
+   ],
+   "assombrir": 0.62,
+   "photo": "creche-salle",
+   "credit": "Illustration · Crèche · Photo NinaZhang3 · CC BY-SA 4.0"
+  },
+  {
+   "des": 24,
+   "z": [
+    1,
+    1.12
+   ],
+   "assombrir": 0.62,
+   "photo": "creche-blocs",
+   "credit": "Illustration · Photo Shixart1985 · CC BY 2.0"
+  },
+  {
+   "des": 29,
+   "z": [
+    1.1,
+    1.2
+   ],
+   "assombrir": 0.62,
+   "photo": "creche-jouets",
+   "credit": "Illustration · Photo Shixart1985 · CC BY 2.0"
+  },
+  {
+   "des": 32,
+   "z": [
+    1,
+    1.1
+   ],
+   "assombrir": 0.62,
+   "photo": "creche-1",
+   "credit": "Illustration · Photo Max Braun · CC BY-SA 2.0"
+  },
+  {
+   "des": 36,
+   "z": [
+    1.15,
+    1.3
+   ],
+   "assombrir": 0.62,
+   "photo": "creche-salle",
+   "credit": "Illustration · Crèche · Photo NinaZhang3 · CC BY-SA 4.0",
+   "pos": "30% 60%"
+  },
+  {
+   "des": 41,
+   "z": [
+    1.15,
+    1.3
+   ],
+   "assombrir": 0.62,
+   "photo": "creche-blocs",
+   "credit": "Illustration · Photo Shixart1985 · CC BY 2.0"
+  },
+  {
+   "des": 46,
+   "z": [
+    1,
+    1.08
+   ],
+   "assombrir": 0.62,
+   "photo": "creche-jouets",
+   "credit": "Illustration · Photo Shixart1985 · CC BY 2.0"
+  },
+  {
+   "des": 50,
+   "z": [
+    1,
+    1.1
+   ],
+   "assombrir": 0.62,
+   "photo": "koenders",
+   "credit": "Nathalie Koenders · Photo Nicolas Salin · CC BY-SA 4.0",
+   "pos": "50% 30%"
+  },
+  {
+   "des": 55,
+   "z": [
+    1,
+    1.1
+   ],
+   "assombrir": 0.62,
+   "photo": "liberation",
+   "credit": "Place de la Libération, Dijon · Photo Benjamin Smith · CC BY-SA 4.0"
+  },
+  {
+   "des": 59,
+   "z": [
+    1,
+    1.1
+   ],
+   "assombrir": 0.62,
+   "photo": "justice",
+   "credit": "Illustration · Palais de justice de Dijon · Photo GO69 · CC BY-SA 4.0"
+  },
+  {
+   "des": 64,
+   "z": [
+    1.15,
+    1.3
+   ],
+   "assombrir": 0.62,
+   "photo": "justice",
+   "credit": "Illustration · Palais de justice de Dijon · Photo GO69 · CC BY-SA 4.0"
+  },
+  {
+   "des": 69,
+   "z": [
+    1.05,
+    1.15
+   ],
+   "assombrir": 0.62,
+   "photo": "liberation",
+   "credit": "Place de la Libération, Dijon · Photo Benjamin Smith · CC BY-SA 4.0"
+  },
+  {
+   "des": 74,
+   "z": [
+    1,
+    1.1
+   ],
+   "assombrir": 0.62,
+   "photo": "metropole",
+   "credit": "Illustration · Dijon Métropole · Photo Benoît Prieur · CC0"
+  },
+  {
+   "des": 83,
+   "z": [
+    1.2,
+    1.35
+   ],
+   "assombrir": 0.62,
+   "photo": "liberation",
+   "credit": "Place de la Libération, Dijon · Photo Benjamin Smith · CC BY-SA 4.0"
+  },
+  {
+   "des": 93,
+   "z": [
+    1.1,
+    1.2
+   ],
+   "assombrir": 0.62,
+   "photo": "liberation",
+   "credit": "Place de la Libération, Dijon · Photo Benjamin Smith · CC BY-SA 4.0",
+   "pos": "50% 60%"
+  },
+  {
+   "des": 97,
+   "z": [
+    1,
+    1.08
+   ],
+   "assombrir": 0.62,
+   "photo": "liberation",
+   "credit": "Place de la Libération, Dijon · Photo Benjamin Smith · CC BY-SA 4.0"
+  },
+  {
+   "des": 101,
+   "z": [
+    1.15,
+    1.3
+   ],
+   "assombrir": 0.62,
+   "photo": "gl-noel",
+   "credit": "Archives · Dijon à Noël · Photo Twibo2 · CC0"
+  },
+  {
+   "des": 106,
+   "z": [
+    1,
+    1.1
+   ],
+   "assombrir": 0.62,
+   "photo": "creche-salle",
+   "credit": "Illustration · Crèche · Photo NinaZhang3 · CC BY-SA 4.0"
+  },
+  {
+   "des": 112,
+   "z": [
+    1,
+    1.1
+   ],
+   "assombrir": 0.62,
+   "photo": "creche-blocs",
+   "credit": "Illustration · Photo Shixart1985 · CC BY 2.0"
+  },
+  {
+   "des": 117,
+   "z": [
+    1,
+    1.1
+   ],
+   "assombrir": 0.62,
+   "photo": "creche-jouets",
+   "credit": "Illustration · Photo Shixart1985 · CC BY 2.0"
+  }
+ ],
+ "motions": [
+  {
+   "type": "logo",
+   "de": 13,
+   "a": 17,
+   "texte": "On vous explique <em>tout.</em>",
+   "mot_t": 14
+  },
+  {
+   "type": "lieu",
+   "de": 17,
+   "a": 29,
+   "y": 430,
+   "date": "1/4",
+   "lieu": "Crèches La Maison Bleue"
+  },
+  {
+   "type": "tampon",
+   "de": 29,
+   "a": 36,
+   "texte": "Plus d'argent",
+   "y": 1000,
+   "rot": -6,
+   "taille": 160
+  },
+  {
+   "type": "tampon",
+   "de": 36,
+   "a": 46,
+   "texte": "Ouvertes jusqu'en février",
+   "y": 1000,
+   "rot": -4,
+   "taille": 86,
+   "style": "jaune"
+  },
+  {
+   "type": "tampon",
+   "de": 46,
+   "a": 50,
+   "texte": "25 salariés menacés",
+   "y": 1000,
+   "rot": -6,
+   "taille": 100
+  },
+  {
+   "type": "lieu",
+   "de": 50,
+   "a": 59,
+   "y": 430,
+   "date": "2/4",
+   "lieu": "La maire menacée"
+  },
+  {
+   "type": "tampon",
+   "de": 59,
+   "a": 64,
+   "texte": "Présumé innocent",
+   "y": 1000,
+   "rot": -4,
+   "taille": 100,
+   "style": "jaune"
+  },
+  {
+   "type": "tampon",
+   "de": 64,
+   "a": 69,
+   "texte": "Jugé le 26 janvier",
+   "y": 1000,
+   "rot": -6,
+   "taille": 110
+  },
+  {
+   "type": "lieu",
+   "de": 69,
+   "a": 74,
+   "y": 430,
+   "date": "3/4",
+   "lieu": "Ville de Dijon"
+  },
+  {
+   "type": "compteur",
+   "de": 74,
+   "a": 83,
+   "y": 820,
+   "n": 350,
+   "label": "millions d'euros"
+  },
+  {
+   "type": "tampon",
+   "de": 83,
+   "a": 93,
+   "texte": "Taxe foncière : taux inchangé",
+   "y": 1000,
+   "rot": -4,
+   "taille": 80,
+   "style": "jaune"
+  },
+  {
+   "type": "lieu",
+   "de": 93,
+   "a": 101,
+   "y": 430,
+   "date": "4/4",
+   "lieu": "Samedi 18h · Libération"
+  },
+  {
+   "type": "tampon",
+   "de": 101,
+   "a": 106,
+   "texte": "Noël s'allume",
+   "y": 1000,
+   "rot": -6,
+   "taille": 110,
+   "style": "jaune"
+  },
+  {
+   "type": "sondage",
+   "de": 106,
+   "a": null,
+   "q": "Sauver ces crèches ?",
+   "A": "Oui, la ville doit aider",
+   "B": "Non, pas son rôle",
+   "cta": "Dis-le en commentaire",
+   "mot_a": 112,
+   "mot_b": 116,
+   "mot_c": 117
+  }
+ ]
+}

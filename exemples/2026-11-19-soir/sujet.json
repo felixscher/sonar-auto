@@ -1,0 +1,1037 @@
+{
+ "titre": "Récap du soir jeu. 19/11 : pyromane présumé des 20 feux arrêté, drones à la prison, Noël (huîtres place Darcy) + pass bus Noël",
+ "gabarit": "gabarit-v4.html",
+ "prise": "son/prise1",
+ "texte": "texte.txt",
+ "blanc_max": 0.2,
+ "blancs": {
+  "0": 0.05,
+  "9": 0.08,
+  "13": 0.08,
+  "22": 0.08,
+  "29": 0.15,
+  "33": 0.15
+ },
+ "affiche": [
+  [
+   1,
+   1,
+   "20"
+  ],
+  [
+   40,
+   40,
+   "Couchey,"
+  ],
+  [
+   42,
+   42,
+   "Marsannay,"
+  ],
+  [
+   43,
+   43,
+   "Velars."
+  ],
+  [
+   48,
+   49,
+   "140"
+  ],
+  [
+   70,
+   71,
+   "13 janvier."
+  ],
+  [
+   93,
+   93,
+   "20"
+  ],
+  [
+   108,
+   109,
+   "28 novembre."
+  ],
+  [
+   137,
+   139,
+   "3,75 €."
+  ]
+ ],
+ "sfx": [
+  [
+   "bam",
+   1,
+   0.0,
+   0.45
+  ],
+  [
+   "bam",
+   10,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   14,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   23,
+   0.0,
+   0.35
+  ],
+  [
+   "whoosh",
+   30,
+   -0.2,
+   0.25
+  ],
+  [
+   "bam",
+   30,
+   0.0,
+   0.5
+  ],
+  [
+   "bam",
+   34,
+   0.0,
+   0.4
+  ],
+  [
+   "tap",
+   40,
+   0.0,
+   0.5
+  ],
+  [
+   "tap",
+   41,
+   0.0,
+   0.5
+  ],
+  [
+   "tap",
+   42,
+   0.0,
+   0.5
+  ],
+  [
+   "tap",
+   43,
+   0.0,
+   0.5
+  ],
+  [
+   "bam",
+   48,
+   0.0,
+   0.45
+  ],
+  [
+   "bam",
+   59,
+   0.0,
+   0.5
+  ],
+  [
+   "bam",
+   70,
+   0.0,
+   0.4
+  ],
+  [
+   "whoosh",
+   72,
+   -0.2,
+   0.25
+  ],
+  [
+   "bam",
+   72,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   81,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   89,
+   0.0,
+   0.45
+  ],
+  [
+   "whoosh",
+   101,
+   -0.2,
+   0.25
+  ],
+  [
+   "bam",
+   101,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   108,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   117,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   122,
+   0.0,
+   0.4
+  ],
+  [
+   "bam",
+   137,
+   0.0,
+   0.45
+  ]
+ ],
+ "fondu_boucle": 0.5,
+ "chip": "Récap · jeudi 19 nov.",
+ "chip_de": 34,
+ "source": "Parquet de Dijon · Police nationale · Ville de Dijon · Divia",
+ "source_de": 34,
+ "source_a": 44,
+ "sans_st": [
+  [
+   0,
+   34
+  ],
+  [
+   140,
+   null
+  ]
+ ],
+ "gyro": [
+  [
+   56,
+   62,
+   0.8
+  ],
+  [
+   87,
+   92,
+   0.8
+  ]
+ ],
+ "flashs": [
+  [
+   0,
+   0.0
+  ],
+  [
+   1,
+   0.7
+  ],
+  [
+   10,
+   0.6
+  ],
+  [
+   14,
+   0.6
+  ],
+  [
+   23,
+   0.5
+  ],
+  [
+   30,
+   0.9
+  ],
+  [
+   34,
+   0.45
+  ],
+  [
+   48,
+   0.5
+  ],
+  [
+   59,
+   0.7
+  ],
+  [
+   70,
+   0.45
+  ],
+  [
+   72,
+   0.45
+  ],
+  [
+   81,
+   0.5
+  ],
+  [
+   89,
+   0.6
+  ],
+  [
+   101,
+   0.45
+  ],
+  [
+   108,
+   0.45
+  ],
+  [
+   117,
+   0.5
+  ],
+  [
+   122,
+   0.45
+  ],
+  [
+   137,
+   0.5
+  ]
+ ],
+ "secousses": [
+  [
+   0,
+   22
+  ],
+  [
+   1,
+   14
+  ],
+  [
+   10,
+   16
+  ],
+  [
+   12,
+   20
+  ],
+  [
+   14,
+   14
+  ],
+  [
+   23,
+   12
+  ],
+  [
+   30,
+   24
+  ],
+  [
+   34,
+   14
+  ],
+  [
+   48,
+   16
+  ],
+  [
+   59,
+   22
+  ],
+  [
+   70,
+   14
+  ],
+  [
+   72,
+   14
+  ],
+  [
+   81,
+   14
+  ],
+  [
+   89,
+   18
+  ],
+  [
+   101,
+   14
+  ],
+  [
+   108,
+   14
+  ],
+  [
+   117,
+   14
+  ],
+  [
+   122,
+   14
+  ],
+  [
+   137,
+   16
+  ]
+ ],
+ "kine": [
+  {
+   "de": 0,
+   "a": 10,
+   "top": 300,
+   "lignes": [
+    [
+     0,
+     "<b>STOP.</b>",
+     230
+    ],
+    [
+     1,
+     "<em>20</em> feux de forêt",
+     130
+    ],
+    [
+     5,
+     "autour de Dijon.",
+     100
+    ]
+   ]
+  },
+  {
+   "de": 10,
+   "a": 14,
+   "top": 330,
+   "lignes": [
+    [
+     10,
+     "Un seul",
+     150
+    ],
+    [
+     12,
+     "<b>homme</b>",
+     210
+    ],
+    [
+     13,
+     "soupçonné.",
+     110
+    ]
+   ]
+  },
+  {
+   "de": 14,
+   "a": 23,
+   "top": 340,
+   "lignes": [
+    [
+     14,
+     "De la <em>drogue</em>",
+     130
+    ],
+    [
+     17,
+     "livrée par drone",
+     110
+    ],
+    [
+     20,
+     "à la prison.",
+     110
+    ]
+   ]
+  },
+  {
+   "de": 23,
+   "a": 30,
+   "top": 360,
+   "lignes": [
+    [
+     23,
+     "Et des <em>huîtres</em>",
+     130
+    ],
+    [
+     26,
+     "au marché de Noël.",
+     96
+    ]
+   ]
+  }
+ ],
+ "plans": [
+  {
+   "des": 0,
+   "seq": {
+    "dossier": "seq-feunuit",
+    "n": 90,
+    "fps": 30
+   },
+   "z": [
+    1.1,
+    1.0
+   ],
+   "credit": "Illustration · Feu de forêt, Inde · Vidéo RachnaChaudhary1 · CC BY-SA 4.0"
+  },
+  {
+   "des": 5,
+   "seq": {
+    "dossier": "seq-feunuit",
+    "n": 90,
+    "fps": 30,
+    "boucle": true
+   },
+   "z": [
+    1.4,
+    1.55
+   ],
+   "credit": "Illustration · Feu de forêt, Inde · Vidéo RachnaChaudhary1 · CC BY-SA 4.0"
+  },
+  {
+   "des": 10,
+   "photo": "couchey-1",
+   "z": [
+    1.2,
+    1.35
+   ],
+   "assombrir": 0.55,
+   "credit": "Couchey · Photo Elliott Brown · CC BY-SA 2.0"
+  },
+  {
+   "des": 12,
+   "seq": {
+    "dossier": "seq-feunuit",
+    "n": 90,
+    "fps": 30,
+    "boucle": true
+   },
+   "z": [
+    1.25,
+    1.35
+   ],
+   "credit": "Illustration · Feu de forêt, Inde · Vidéo RachnaChaudhary1 · CC BY-SA 4.0"
+  },
+  {
+   "des": 14,
+   "photo": "prison-1",
+   "z": [
+    1.15,
+    1.3
+   ],
+   "assombrir": 0.55,
+   "credit": "Maison d'arrêt de Dijon · Photo Chabe01 · CC BY-SA 4.0"
+  },
+  {
+   "des": 17,
+   "photo": "drone-1",
+   "z": [
+    1.2,
+    1.45
+   ],
+   "assombrir": 0.2,
+   "credit": "Illustration · Photo Suyash Dwivedi · CC BY-SA 4.0"
+  },
+  {
+   "des": 20,
+   "photo": "prison-2",
+   "z": [
+    1.2,
+    1.35
+   ],
+   "assombrir": 0.55,
+   "credit": "Maison d'arrêt de Dijon · Photo Chabe01 · CC BY-SA 4.0"
+  },
+  {
+   "des": 23,
+   "photo": "huitres-2",
+   "z": [
+    1.15,
+    1.3
+   ],
+   "assombrir": 0.5,
+   "credit": "Illustration · Photo Benoît Prieur · CC0"
+  },
+  {
+   "des": 26,
+   "photo": "roue-1",
+   "z": [
+    1.2,
+    1.35
+   ],
+   "assombrir": 0.5,
+   "credit": "Place de la République, Dijon · Photo Twibo2 · CC BY-SA 3.0"
+  },
+  {
+   "des": 30
+  },
+  {
+   "des": 34,
+   "seq": {
+    "dossier": "seq-feujour",
+    "n": 90,
+    "fps": 30,
+    "boucle": true
+   },
+   "z": [
+    1.0,
+    1.1
+   ],
+   "assombrir": 0.5,
+   "credit": "Illustration · Feu de forêt, Madère · Vidéo Strinder · CC BY 3.0"
+  },
+  {
+   "des": 40,
+   "photo": "couchey-1",
+   "z": [
+    1.0,
+    1.12
+   ],
+   "assombrir": 0.6,
+   "credit": "Couchey · Photo Elliott Brown · CC BY-SA 2.0"
+  },
+  {
+   "des": 41,
+   "photo": "plombieres-1",
+   "z": [
+    1.1,
+    1.2
+   ],
+   "assombrir": 0.6,
+   "credit": "Plombières-lès-Dijon · Photo GO69 · CC BY-SA 4.0"
+  },
+  {
+   "des": 42,
+   "seq": {
+    "dossier": "seq-feunuit",
+    "n": 90,
+    "fps": 30,
+    "boucle": true
+   },
+   "z": [
+    1.0,
+    1.1
+   ],
+   "assombrir": 0.35,
+   "credit": "Illustration · Feu de forêt, Inde · Vidéo RachnaChaudhary1 · CC BY-SA 4.0"
+  },
+  {
+   "des": 48,
+   "photo": "plombieres-1",
+   "z": [
+    1.2,
+    1.35
+   ],
+   "assombrir": 0.6,
+   "credit": "Plombières-lès-Dijon · Photo GO69 · CC BY-SA 4.0"
+  },
+  {
+   "des": 53,
+   "seq": {
+    "dossier": "seq-feujour",
+    "n": 90,
+    "fps": 30,
+    "boucle": true
+   },
+   "z": [
+    1.2,
+    1.3
+   ],
+   "assombrir": 0.5,
+   "credit": "Illustration · Feu de forêt, Madère · Vidéo Strinder · CC BY 3.0"
+  },
+  {
+   "des": 56,
+   "seq": {
+    "dossier": "seq-feunuit",
+    "n": 90,
+    "fps": 30,
+    "boucle": true
+   },
+   "z": [
+    1.2,
+    1.3
+   ],
+   "assombrir": 0.55,
+   "credit": "Illustration · Feu de forêt, Inde · Vidéo RachnaChaudhary1 · CC BY-SA 4.0"
+  },
+  {
+   "des": 66,
+   "photo": "couchey-1",
+   "z": [
+    1.3,
+    1.45
+   ],
+   "assombrir": 0.7,
+   "sat": 0.3,
+   "credit": "Couchey · Photo Elliott Brown · CC BY-SA 2.0"
+  },
+  {
+   "des": 72,
+   "photo": "prison-1",
+   "z": [
+    1.0,
+    1.12
+   ],
+   "assombrir": 0.55,
+   "credit": "Maison d'arrêt de Dijon · Photo Chabe01 · CC BY-SA 4.0"
+  },
+  {
+   "des": 75,
+   "photo": "drone-1",
+   "z": [
+    1.0,
+    1.3
+   ],
+   "assombrir": 0.15,
+   "credit": "Illustration · Photo Suyash Dwivedi · CC BY-SA 4.0"
+  },
+  {
+   "des": 81,
+   "photo": "prison-2",
+   "z": [
+    1.05,
+    1.15
+   ],
+   "assombrir": 0.55,
+   "credit": "Maison d'arrêt de Dijon · Photo Chabe01 · CC BY-SA 4.0"
+  },
+  {
+   "des": 87,
+   "photo": "prison-1",
+   "z": [
+    1.25,
+    1.4
+   ],
+   "assombrir": 0.75,
+   "credit": "Maison d'arrêt de Dijon · Photo Chabe01 · CC BY-SA 4.0"
+  },
+  {
+   "des": 101,
+   "photo": "liberation",
+   "z": [
+    1.0,
+    1.12
+   ],
+   "assombrir": 0.45,
+   "credit": "Place de la Libération, Dijon · Photo Benjamin Smith · CC BY-SA 4.0"
+  },
+  {
+   "des": 110,
+   "photo": "roue-1",
+   "z": [
+    1.0,
+    1.15
+   ],
+   "assombrir": 0.45,
+   "credit": "Place de la République, Dijon · Photo Twibo2 · CC BY-SA 3.0"
+  },
+  {
+   "des": 113,
+   "photo": "gl-noel",
+   "z": [
+    1.05,
+    1.2
+   ],
+   "assombrir": 0.45,
+   "credit": "Dijon à Noël · Photo Twibo2 · CC0"
+  },
+  {
+   "des": 118,
+   "photo": "huitres-1",
+   "z": [
+    1.0,
+    1.15
+   ],
+   "assombrir": 0.4,
+   "credit": "Illustration · Photo TCY · CC BY-SA 4.0"
+  },
+  {
+   "des": 122,
+   "photo": "tram-darcy",
+   "z": [
+    1.0,
+    1.12
+   ],
+   "assombrir": 0.55,
+   "credit": "Station Darcy · Photo Chabe01 · CC BY-SA 4.0"
+  },
+  {
+   "des": 127,
+   "photo": "bus-2",
+   "z": [
+    1.0,
+    1.12
+   ],
+   "assombrir": 0.55,
+   "credit": "Bus Divia · Photo Florian Fèvre · CC BY-SA 4.0"
+  },
+  {
+   "des": 134,
+   "photo": "bus-1",
+   "z": [
+    1.05,
+    1.15
+   ],
+   "assombrir": 0.6,
+   "credit": "Bus Divia, place de la République · Photo Florian Fèvre · CC BY-SA 4.0"
+  },
+  {
+   "des": 140,
+   "photo": "liberation",
+   "z": [
+    1.0,
+    1.1
+   ],
+   "assombrir": 0.45,
+   "credit": "Place de la Libération, Dijon · Photo Benjamin Smith · CC BY-SA 4.0"
+  },
+  {
+   "des": 144,
+   "photo": "huitres-2",
+   "z": [
+    1.1,
+    1.2
+   ],
+   "assombrir": 0.45,
+   "credit": "Illustration · Photo Benoît Prieur · CC0"
+  },
+  {
+   "des": 147,
+   "photo": "roue-1",
+   "z": [
+    1.1,
+    1.2
+   ],
+   "assombrir": 0.45,
+   "credit": "Place de la République, Dijon · Photo Twibo2 · CC BY-SA 3.0"
+  },
+  {
+   "des": 151,
+   "photo": "gl-noel",
+   "z": [
+    1.1,
+    1.2
+   ],
+   "assombrir": 0.45,
+   "credit": "Dijon à Noël · Photo Twibo2 · CC0"
+  }
+ ],
+ "motions": [
+  {
+   "type": "logo",
+   "de": 30,
+   "a": 34,
+   "texte": "On vous explique <em>tout.</em>",
+   "mot_t": 31
+  },
+  {
+   "type": "lieu",
+   "de": 34,
+   "a": 40,
+   "y": 430,
+   "date": "1/3",
+   "lieu": "Les feux de cet été"
+  },
+  {
+   "type": "compteur",
+   "de": 40,
+   "a": 48,
+   "y": 560,
+   "n": 20,
+   "label": "feux en un été",
+   "chips": [
+    [
+     40,
+     "Couchey"
+    ],
+    [
+     41,
+     "Plombières"
+    ],
+    [
+     42,
+     "Marsannay"
+    ],
+    [
+     43,
+     "Velars"
+    ]
+   ]
+  },
+  {
+   "type": "compteur",
+   "de": 48,
+   "a": 56,
+   "y": 640,
+   "n": 140,
+   "label": "terrains de foot brûlés",
+   "chips": [
+    [
+     53,
+     "Des maisons menacées"
+    ]
+   ]
+  },
+  {
+   "type": "lieu",
+   "de": 56,
+   "a": 59,
+   "y": 430,
+   "date": "LUNDI",
+   "lieu": "Les gendarmes arrêtent un homme"
+  },
+  {
+   "type": "tampon",
+   "de": 59,
+   "a": 62,
+   "texte": "Arrêté",
+   "y": 1000,
+   "rot": -6,
+   "taille": 150
+  },
+  {
+   "type": "badge",
+   "de": 62,
+   "a": 66,
+   "y": 1000,
+   "texte": "Il avoue en partie",
+   "petit": "selon le parquet de Dijon"
+  },
+  {
+   "type": "lieu",
+   "de": 66,
+   "a": 72,
+   "y": 430,
+   "date": "13 JANVIER",
+   "lieu": "Jugé à Dijon"
+  },
+  {
+   "type": "lieu",
+   "de": 72,
+   "a": 75,
+   "y": 430,
+   "date": "2/3",
+   "lieu": "Mercredi soir · Prison de Dijon"
+  },
+  {
+   "type": "tampon",
+   "de": 81,
+   "a": 87,
+   "texte": "Cannabis",
+   "y": 1000,
+   "rot": -6,
+   "taille": 140
+  },
+  {
+   "type": "duo",
+   "de": 87,
+   "a": 101,
+   "mot": "ARRÊTÉS",
+   "mot_duo": 90,
+   "mot_h": null,
+   "g": [
+    "Toulon",
+    "20 ans"
+   ],
+   "d": [
+    "Lyon",
+    "20 ans"
+   ]
+  },
+  {
+   "type": "lieu",
+   "de": 101,
+   "a": 104,
+   "y": 430,
+   "date": "3/3",
+   "lieu": "Noël arrive"
+  },
+  {
+   "type": "lieu",
+   "de": 104,
+   "a": 110,
+   "y": 430,
+   "date": "28 NOV.",
+   "lieu": "Les lumières s'allument"
+  },
+  {
+   "type": "lieu",
+   "de": 110,
+   "a": 117,
+   "y": 430,
+   "date": "NOËL 2026",
+   "lieu": "Au programme",
+   "lignes": [
+    [
+     110,
+     "Patinoire"
+    ],
+    [
+     111,
+     "Grande roue"
+    ]
+   ]
+  },
+  {
+   "type": "tampon",
+   "de": 117,
+   "a": 122,
+   "texte": "Une première",
+   "y": 1000,
+   "rot": -5,
+   "style": "jaune",
+   "taille": 130
+  },
+  {
+   "type": "tampon",
+   "de": 122,
+   "a": 127,
+   "texte": "Bon plan bus",
+   "y": 900,
+   "rot": -5,
+   "style": "jaune",
+   "taille": 140
+  },
+  {
+   "type": "badge",
+   "de": 127,
+   "a": 137,
+   "y": 1000,
+   "texte": "1 ticket pour 5",
+   "petit": "toute la journée · pendant les fêtes"
+  },
+  {
+   "type": "tampon",
+   "de": 137,
+   "a": 140,
+   "texte": "3,75 €",
+   "y": 1000,
+   "rot": -6,
+   "style": "jaune",
+   "taille": 190
+  },
+  {
+   "type": "sondage",
+   "de": 140,
+   "a": null,
+   "q": "Le marché de Noël ?",
+   "A": "J'y vais",
+   "B": "Pas cette année",
+   "cta": "Dis-le en commentaire",
+   "mot_a": 147,
+   "mot_b": 150,
+   "mot_c": 152
+  }
+ ]
+}

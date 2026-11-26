@@ -19,11 +19,11 @@ voix:
   style: 0.9
   speed: 1.12
   quota_mensuel: 40000      # forfait ElevenLabs Starter
-  marge: 2000               # sous ce reste, on passe sur la voix gratuite (jamais de dépassement payant)
-  secours: fr-FR-HenriNeural   # voix gratuite Microsoft, utilisée seulement si le quota est atteint
+  marge: 2000               # sous ce reste, la vidéo n'est pas fabriquée (message Telegram) : jamais de dépassement payant
 
 claude:
-  modele: sonnet            # sonnet = économe sur ton quota ; opus = meilleure plume, plus gourmand
+  modele: opus              # opus = qualité max (choix de Felix) ; sonnet = plus économe
+  tours_max: 120            # nombre max d'actions de Claude par vidéo
 
 format:
   logo: "On vous explique tout !"   # phrase criée avant le logo SONAR (mettre "" pour la retirer)
