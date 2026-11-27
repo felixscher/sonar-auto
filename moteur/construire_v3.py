@@ -25,9 +25,22 @@ for tok in TXT:
 # 2. resserrer les blancs (le blanc tue la rétention) : on retire le milieu des pauses trop longues
 ff("-i", S["prise"] + ".mp3", "-ar", str(SR), "-ac", "1", "son/_brut.wav")
 w = wave.open("son/_brut.wav"); a = array.array("h", w.readframes(w.getnframes())); w.close()
+PIC = max(1, max(abs(x) for x in a)); FEN = int(0.01 * SR)
+def fort(t):  # le son est-il encore audible autour de t ? (fenêtre 10 ms, seuil -38 dB sous le pic)
+    i0 = int(t * SR); seg = a[i0:i0 + FEN]
+    return bool(seg) and (sum(x * x for x in seg) / len(seg)) ** 0.5 > PIC * 0.0126
+def fin_reelle(e, s):  # l'alignement ElevenLabs finit souvent trop tôt (mots criés, « ! ») : on suit le son
+    t = e
+    while t < s - 0.02 and (fort(t) or fort(t + 0.01) or fort(t + 0.02)): t += 0.01
+    return min(t + 0.03, s)
+def debut_reel(e, s):  # idem pour l'attaque du mot suivant
+    t = s
+    while t > e + 0.02 and (fort(t - 0.01) or fort(t - 0.02)): t -= 0.01
+    return max(t - 0.02, e)
 garde, debut = [], max(0, mots[0][1] - 0.03)
 for k in range(len(mots) - 1):
     e, s = mots[k][2], mots[k + 1][1]; cible = S["blancs"].get(str(k), S["blanc_max"])
+    e, s = fin_reelle(e, s), debut_reel(e, s)
     if s - e > cible + 0.02:
         garde.append((debut, e + cible / 2)); debut = s - cible / 2
 garde.append((debut, mots[-1][2] + 0.15))
