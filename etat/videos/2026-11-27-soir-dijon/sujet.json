@@ -1,0 +1,724 @@
+{
+  "titre": "Sonar Dijon · Récap du 27/11 · Recharge, policiers, Le Déclic",
+  "gabarit": "gabarit-v4.html",
+  "couleur": "#F2C230",
+  "prise": "son/prise1",
+  "texte": "texte.txt",
+  "blanc_max": 0.2,
+  "blancs": {
+    "0": 0.08,
+    "1": 0.08,
+    "2": 0.08,
+    "3": 0.08,
+    "4": 0.08,
+    "5": 0.1,
+    "9": 0.15,
+    "10": 0.12,
+    "30": 0.12,
+    "47": 0.12,
+    "73": 0.13
+  },
+  "fondu_boucle": 0.5,
+  "blocs": {
+    "hook": 0,
+    "logo": 6,
+    "info_1": 10,
+    "info_2": 30,
+    "info_3": 47,
+    "question": 65
+  },
+  "chip": "Récap du soir · Dijon",
+  "chip_de": 10,
+  "source": "Le Bien Public · ICI Bourgogne",
+  "source_de": 10,
+  "source_a": 19,
+  "sans_st": [
+    [
+      0,
+      10
+    ],
+    [
+      31,
+      35
+    ],
+    [
+      56,
+      60
+    ],
+    [
+      65,
+      null
+    ]
+  ],
+  "affiche": [
+    [
+      31,
+      32,
+      "≈ 100"
+    ],
+    [
+      56,
+      56,
+      "7"
+    ]
+  ],
+  "kine": [
+    {
+      "de": 0,
+      "a": 3,
+      "top": 405,
+      "lignes": [
+        [
+          0,
+          "<em>CÂBLES</em>",
+          224
+        ],
+        [
+          1,
+          "VOLÉS",
+          204
+        ]
+      ]
+    },
+    {
+      "de": 3,
+      "a": 6,
+      "top": 395,
+      "lignes": [
+        [
+          3,
+          "AUX BORNES",
+          123
+        ],
+        [
+          5,
+          "DE <em>RECHARGE !</em>",
+          112
+        ]
+      ]
+    }
+  ],
+  "plans": [
+    {
+      "des": 0,
+      "z": [
+        1,
+        1.07
+      ],
+      "assombrir": 0.8,
+      "seq": {
+        "dossier": "seq-voiture",
+        "n": 48,
+        "fps": 24,
+        "boucle": false
+      },
+      "credit": "Illustration · Kindel Media · Pexels"
+    },
+    {
+      "des": 1,
+      "z": [
+        1,
+        1.08
+      ],
+      "assombrir": 0.8,
+      "seq": {
+        "dossier": "seq-prise",
+        "n": 24,
+        "fps": 24,
+        "boucle": false
+      },
+      "credit": "Illustration · Kindel Media · Pexels"
+    },
+    {
+      "des": 3,
+      "z": [
+        1,
+        1.07
+      ],
+      "assombrir": 0.8,
+      "seq": {
+        "dossier": "seq-borne",
+        "n": 45,
+        "fps": 24,
+        "boucle": false
+      },
+      "credit": "Illustration · Kindel Media · Pexels"
+    },
+    {
+      "des": 5,
+      "z": [
+        1.19,
+        1.27
+      ],
+      "assombrir": 0.8,
+      "seq": {
+        "dossier": "seq-voiture",
+        "n": 48,
+        "fps": 24,
+        "boucle": false
+      },
+      "credit": "Illustration · Kindel Media · Pexels"
+    },
+    {
+      "des": 6,
+      "z": [
+        1,
+        1.1
+      ],
+      "assombrir": 0.62
+    },
+    {
+      "des": 10,
+      "z": [
+        1,
+        1.08
+      ],
+      "assombrir": 0.62,
+      "seq": {
+        "dossier": "seq-borne",
+        "n": 45,
+        "fps": 24,
+        "boucle": false
+      },
+      "credit": "Illustration · Kindel Media · Pexels"
+    },
+    {
+      "des": 15,
+      "z": [
+        1,
+        1.14
+      ],
+      "assombrir": 0.62,
+      "photo": "recharge-borne",
+      "credit": "Illustration · Ivan Radic · CC BY 2.0",
+      "pos": "73% 50%"
+    },
+    {
+      "des": 19,
+      "z": [
+        1,
+        1.09
+      ],
+      "assombrir": 0.62,
+      "photo": "toison-cc",
+      "credit": "Illustration · Toison d’Or · Benoît Prieur · CC0",
+      "pos": "45% 50%"
+    },
+    {
+      "des": 22,
+      "z": [
+        1.04,
+        1.11
+      ],
+      "assombrir": 0.62,
+      "seq": {
+        "dossier": "seq-prise",
+        "n": 24,
+        "fps": 24,
+        "boucle": false
+      },
+      "credit": "Illustration · Kindel Media · Pexels"
+    },
+    {
+      "des": 24,
+      "z": [
+        1,
+        1.13
+      ],
+      "assombrir": 0.62,
+      "photo": "recharge-cable",
+      "credit": "Illustration · Ivan Radic · CC BY 2.0",
+      "pos": "53% 51%"
+    },
+    {
+      "des": 30,
+      "z": [
+        1,
+        1.13
+      ],
+      "assombrir": 0.62,
+      "photo": "police-2",
+      "credit": "Illustration · Chris93 · CC BY 4.0",
+      "pos": "17% 50%"
+    },
+    {
+      "des": 34,
+      "z": [
+        1,
+        1.11
+      ],
+      "assombrir": 0.62,
+      "photo": "bastion",
+      "credit": "Illustration · Bastion de Guise · Erkethan · CC BY-SA 3.0",
+      "pos": "38% 49%"
+    },
+    {
+      "des": 38,
+      "z": [
+        1,
+        1.12
+      ],
+      "assombrir": 0.62,
+      "photo": "police-1",
+      "credit": "Illustration · Kevin.B · CC BY-SA 4.0",
+      "pos": "66% 50%"
+    },
+    {
+      "des": 43,
+      "z": [
+        1.12,
+        1.24
+      ],
+      "assombrir": 0.62,
+      "photo": "police-2",
+      "credit": "Illustration · Chris93 · CC BY 4.0",
+      "pos": "30% 44%"
+    },
+    {
+      "des": 47,
+      "z": [
+        1.02,
+        1.12
+      ],
+      "assombrir": 0.62,
+      "photo": "cordeliers-2",
+      "credit": "Archives · Place des Cordeliers · Twibo2 · CC BY-SA 4.0",
+      "pos": "81% 54%"
+    },
+    {
+      "des": 51,
+      "z": [
+        1,
+        1.12
+      ],
+      "assombrir": 0.62,
+      "photo": "cordeliers-1",
+      "credit": "Archives · Place des Cordeliers · Twibo2 · CC BY-SA 4.0",
+      "pos": "42% 46%"
+    },
+    {
+      "des": 55,
+      "z": [
+        1,
+        1.13
+      ],
+      "assombrir": 0.62,
+      "photo": "cordeliers-4",
+      "credit": "Archives · Place des Cordeliers · François de Dijon · CC BY-SA 3.0",
+      "pos": "92% 50%"
+    },
+    {
+      "des": 59,
+      "z": [
+        1.12,
+        1.24
+      ],
+      "assombrir": 0.62,
+      "photo": "cordeliers-2",
+      "credit": "Archives · Place des Cordeliers · Twibo2 · CC BY-SA 4.0",
+      "pos": "61% 45%"
+    },
+    {
+      "des": 62,
+      "z": [
+        1,
+        1.11
+      ],
+      "assombrir": 0.62,
+      "photo": "cordeliers-3",
+      "credit": "Archives · Place des Cordeliers · Angelo Brathot · Domaine public",
+      "pos": "62% 50%"
+    },
+    {
+      "des": 65,
+      "z": [
+        1,
+        1.09
+      ],
+      "assombrir": 0.62,
+      "seq": {
+        "dossier": "seq-borne",
+        "n": 45,
+        "fps": 24,
+        "boucle": false
+      },
+      "credit": "Illustration · Kindel Media · Pexels"
+    },
+    {
+      "des": 69,
+      "z": [
+        1.06,
+        1.15
+      ],
+      "assombrir": 0.62,
+      "seq": {
+        "dossier": "seq-voiture",
+        "n": 48,
+        "fps": 24,
+        "boucle": false
+      },
+      "credit": "Illustration · Kindel Media · Pexels"
+    },
+    {
+      "des": 74,
+      "z": [
+        1.05,
+        1.18
+      ],
+      "assombrir": 0.62,
+      "photo": "recharge-borne",
+      "credit": "Illustration · Ivan Radic · CC BY 2.0",
+      "pos": "73% 47%"
+    }
+  ],
+  "motions": [
+    {
+      "type": "logo",
+      "de": 6,
+      "a": 10,
+      "texte": "On vous explique <em>tout !</em>",
+      "mot_t": 7
+    },
+    {
+      "type": "lieu",
+      "de": 10,
+      "a": 19,
+      "y": 430,
+      "date": "1/3",
+      "lieu": "Côte-d’Or"
+    },
+    {
+      "type": "lieu",
+      "de": 19,
+      "a": 22,
+      "y": 430,
+      "date": "1/3",
+      "lieu": "Toison d’Or"
+    },
+    {
+      "type": "tampon",
+      "de": 22,
+      "a": 30,
+      "texte": "Recharge impossible",
+      "y": 1000,
+      "rot": -5,
+      "taille": 83,
+      "style": "jaune"
+    },
+    {
+      "type": "lieu",
+      "de": 30,
+      "a": 34,
+      "y": 430,
+      "date": "2/3",
+      "lieu": "Place Suquet"
+    },
+    {
+      "type": "compteur",
+      "de": 31,
+      "a": 35,
+      "n": 100,
+      "label": "policiers environ",
+      "y": 850
+    },
+    {
+      "type": "tampon",
+      "de": 41,
+      "a": 47,
+      "texte": "Prime de risque",
+      "y": 1000,
+      "rot": -5,
+      "taille": 100
+    },
+    {
+      "type": "lieu",
+      "de": 47,
+      "a": 55,
+      "y": 430,
+      "date": "3/3",
+      "lieu": "Place des Cordeliers"
+    },
+    {
+      "type": "tampon",
+      "de": 50,
+      "a": 55,
+      "texte": "Le Déclic rouvre",
+      "y": 1000,
+      "rot": -5,
+      "taille": 95,
+      "style": "jaune"
+    },
+    {
+      "type": "compteur",
+      "de": 56,
+      "a": 60,
+      "n": 7,
+      "label": "mois de fermeture",
+      "y": 850
+    },
+    {
+      "type": "tampon",
+      "de": 62,
+      "a": 65,
+      "texte": "Dîner sur place",
+      "y": 1000,
+      "rot": -5,
+      "taille": 92
+    },
+    {
+      "type": "sondage",
+      "de": 65,
+      "a": null,
+      "q": "Câbles renforcés ?",
+      "A": "Oui, on renforce",
+      "B": "Non, pas prioritaire",
+      "cta": "Dis-le en commentaire",
+      "mot_a": 68,
+      "mot_b": 72,
+      "mot_c": 74
+    }
+  ],
+  "gyro": [],
+  "sfx": [
+    [
+      "bam",
+      0,
+      0,
+      0.4
+    ],
+    [
+      "bam",
+      1,
+      0,
+      0.25
+    ],
+    [
+      "bam",
+      3,
+      0,
+      0.25
+    ],
+    [
+      "bam",
+      5,
+      0,
+      0.25
+    ],
+    [
+      "bam",
+      6,
+      0,
+      0.4
+    ],
+    [
+      "bam",
+      10,
+      0,
+      0.4
+    ],
+    [
+      "bam",
+      16,
+      0,
+      0.25
+    ],
+    [
+      "bam",
+      19,
+      0,
+      0.25
+    ],
+    [
+      "bam",
+      22,
+      0,
+      0.25
+    ],
+    [
+      "bam",
+      30,
+      0,
+      0.4
+    ],
+    [
+      "bam",
+      31,
+      0,
+      0.25
+    ],
+    [
+      "bam",
+      37,
+      0,
+      0.25
+    ],
+    [
+      "bam",
+      41,
+      0,
+      0.25
+    ],
+    [
+      "bam",
+      47,
+      0,
+      0.4
+    ],
+    [
+      "bam",
+      50,
+      0,
+      0.25
+    ],
+    [
+      "bam",
+      54,
+      0,
+      0.25
+    ],
+    [
+      "bam",
+      56,
+      0,
+      0.25
+    ],
+    [
+      "bam",
+      62,
+      0,
+      0.25
+    ],
+    [
+      "bam",
+      65,
+      0,
+      0.4
+    ],
+    [
+      "whoosh",
+      6,
+      -0.18,
+      0.25
+    ]
+  ],
+  "flashs": [
+    [
+      0,
+      0.27
+    ],
+    [
+      1,
+      0.27
+    ],
+    [
+      3,
+      0.27
+    ],
+    [
+      5,
+      0.27
+    ],
+    [
+      6,
+      0.56
+    ],
+    [
+      10,
+      0.56
+    ],
+    [
+      16,
+      0.27
+    ],
+    [
+      19,
+      0.27
+    ],
+    [
+      22,
+      0.27
+    ],
+    [
+      30,
+      0.56
+    ],
+    [
+      31,
+      0.27
+    ],
+    [
+      37,
+      0.27
+    ],
+    [
+      41,
+      0.27
+    ],
+    [
+      47,
+      0.56
+    ],
+    [
+      50,
+      0.27
+    ],
+    [
+      54,
+      0.27
+    ],
+    [
+      56,
+      0.27
+    ],
+    [
+      62,
+      0.27
+    ],
+    [
+      65,
+      0.56
+    ]
+  ],
+  "secousses": [
+    [
+      0,
+      8
+    ],
+    [
+      1,
+      8
+    ],
+    [
+      3,
+      8
+    ],
+    [
+      5,
+      8
+    ],
+    [
+      10,
+      8
+    ],
+    [
+      22,
+      8
+    ],
+    [
+      30,
+      8
+    ],
+    [
+      47,
+      8
+    ],
+    [
+      56,
+      8
+    ],
+    [
+      65,
+      8
+    ]
+  ]
+}

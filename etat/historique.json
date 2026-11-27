@@ -54,5 +54,25 @@
    "bus-grande-rue"
   ],
   "post": 6
+ },
+ {
+  "date": "2026-11-27",
+  "creneau": "soir",
+  "ville": "Dijon",
+  "hook_type": "insolite",
+  "sujets": [
+   "Vols de câbles de recharge en Côte-d’Or",
+   "Rassemblement des policiers place Suquet",
+   "Réouverture du Déclic place des Cordeliers"
+  ],
+  "liens": [
+   "https://www.bienpublic.com/faits-divers-justice/2026/11/27/vol-de-cables-des-bornes-de-recharge-plusieurs-stations-du-departement-victimes",
+   "https://www.ici.fr/bourgogne-franche-comte/cote-d-or-21/dijon/une-centaine-de-policiers-manifestent-devant-le-commissariat-a-dijon-pour-demander-la-hausse-d-une-prime-de-risque-7995646?at_medium=lien_RSS&at_locale=19",
+   "https://www.ici.fr/bourgogne-franche-comte/cote-d-or-21/dijon/un-petit-marathon-sur-les-15-derniers-jours-ce-restaurant-de-dijon-s-apprete-a-rouvrir-apres-7-mois-de-fermeture-9601928?at_medium=lien_RSS&at_locale=19"
+  ],
+  "photos": [
+   "toison-cc"
+  ],
+  "post": 7
  }
 ]
