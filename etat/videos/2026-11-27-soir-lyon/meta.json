@@ -1,0 +1,30 @@
+{
+ "hook_type": "alerte",
+ "sujets": [
+  "Interdiction partielle des manifestations à Lyon le 28 novembre",
+  "Bus relais du métro C entre Cuire et Hôtel de Ville",
+  "Cérémonie des étoiles Michelin 2027 à Lyon"
+ ],
+ "liens": [
+  "https://www.lyonmag.com/article/155156/manifestations-a-lyon-de-nouveaux-debordements-redoutes-ce-samedi-voici-ce-qu-il-faut-savoir",
+  "https://www.lyonmag.com/article/155144/metro-c-interrompu-un-bus-relais-entre-cuire-et-hotel-de-ville-des-samedi",
+  "https://www.lyonmag.com/article/155148/lyon-accueillera-la-prestigieuse-ceremonie-du-guide-michelin-en-2027"
+ ],
+ "photos": [
+  "seq-gyro",
+  "police-motards",
+  "bus-croix",
+  "bus-grande-rue"
+ ],
+ "resume": "Manifs interdites dans une partie de Lyon samedi, avec un cortège autorisé au départ de Bellecour.\nUn bus relais relie Cuire à Hôtel de Ville à partir de samedi.\nLes étoiles Michelin 2027 seront dévoilées à Lyon en direct sur France 3.",
+ "commentaire": "Pour ou contre l’interdiction partielle des manifs samedi à Lyon ? A = pour, B = contre. Dis-nous pourquoi.",
+ "types_info": [
+  "mobilisation",
+  "info pratique",
+  "vie locale"
+ ],
+ "ville": "lyon",
+ "date": "2026-11-27",
+ "experience": null,
+ "post_id": 6
+}

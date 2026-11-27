@@ -1,0 +1,28 @@
+{
+ "hook_type": "contraste",
+ "sujets": [
+  "Les policiers manifestent pour leur prime de risque à Dijon",
+  "Près de 700 foyers privés de courant à Dijon",
+  "Le critérium cycliste de Dijon revient en 2027"
+ ],
+ "liens": [
+  "https://www.ici.fr/bourgogne-franche-comte/cote-d-or-21/dijon/une-centaine-de-policiers-manifestent-devant-le-commissariat-a-dijon-pour-demander-la-hausse-d-une-prime-de-risque-7995646?at_medium=lien_RSS&at_locale=19",
+  "https://www.bienpublic.com/economie/2026/11/27/pres-de-700-foyers-impactes-par-une-coupure-d-electricite",
+  "https://www.bienpublic.com/sport/2026/11/27/le-criterium-d-apres-tour-de-france-de-dijon-fera-son-retour-en-2027"
+ ],
+ "photos": [
+  "seq-gyro",
+  "liberation"
+ ],
+ "resume": "Les policiers manifestent à leur tour !\nPrès de 700 foyers ont perdu le courant jeudi.\nLe critérium cycliste revient à Dijon le 29 juillet 2027.",
+ "commentaire": "Tu augmenterais la prime de risque des policiers ? A : oui, je l’augmenterais. B : non, je la garderais. Dis-le en commentaire.",
+ "types_info": [
+  "mobilisation",
+  "info pratique",
+  "sport"
+ ],
+ "ville": "dijon",
+ "date": "2026-11-27",
+ "experience": null,
+ "post_id": 5
+}

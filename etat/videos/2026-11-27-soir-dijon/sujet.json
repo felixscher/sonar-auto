@@ -1,0 +1,660 @@
+{
+  "gabarit": "gabarit-v4.html",
+  "couleur": "#F2C230",
+  "prise": "son/prise1",
+  "texte": "texte.txt",
+  "blanc_max": 0.2,
+  "blancs": {
+    "0": 0.08,
+    "1": 0.08,
+    "4": 0.08,
+    "5": 0.15,
+    "9": 0.15,
+    "10": 0.12,
+    "30": 0.12,
+    "49": 0.12
+  },
+  "fondu_boucle": 0.5,
+  "blocs": {
+    "hook": 0,
+    "logo": 6,
+    "info_1": 10,
+    "info_2": 30,
+    "info_3": 49,
+    "question": 64
+  },
+  "chip": "Récap du soir · Dijon",
+  "chip_de": 10,
+  "source": "ICI Bourgogne · France 3 Bourgogne · Le Bien Public",
+  "source_de": 10,
+  "source_a": 64,
+  "kine": [
+    {
+      "de": 0,
+      "a": 2,
+      "top": 345,
+      "lignes": [
+        [
+          0,
+          "<style>.rec .vp{transform:none!important;margin:0!important}#scene:not(:has(#chip[style*=\"opacity: 1;\"])) #logo{opacity:0!important}.kine b{color:var(--blanc)}.credit{font-size:26px;color:rgba(245,243,238,.86)}</style><b>LES</b>",
+          220
+        ],
+        [
+          1,
+          "<em>POLICIERS</em>",
+          150
+        ]
+      ]
+    },
+    {
+      "de": 2,
+      "a": 6,
+      "top": 365,
+      "lignes": [
+        [
+          2,
+          "<em>MANIFESTENT</em>",
+          136
+        ],
+        [
+          3,
+          "<b>À LEUR TOUR !</b>",
+          106
+        ]
+      ]
+    }
+  ],
+  "sans_st": [
+    [
+      0,
+      10
+    ],
+    [
+      31,
+      36
+    ],
+    [
+      62,
+      64
+    ],
+    [
+      64,
+      null
+    ]
+  ],
+  "plans": [
+    {
+      "des": 0,
+      "z": [
+        1.01,
+        1.13
+      ],
+      "assombrir": 0.8,
+      "seq": {
+        "dossier": "seq-gyro",
+        "n": 37,
+        "fps": 30,
+        "boucle": true
+      },
+      "credit": "Illustration · Police nationale, Paris · Vidéo Kevin.B · CC BY-SA 3.0",
+      "origine": "56% 62%"
+    },
+    {
+      "des": 1,
+      "z": [
+        1.06,
+        1.19
+      ],
+      "assombrir": 0.8,
+      "photo": "police-2",
+      "pos": "57% 47%",
+      "credit": "Illustration · Police nationale, Nice · Robinson. B · CC BY-SA 3.0",
+      "decal": 0.16
+    },
+    {
+      "des": 2,
+      "z": [
+        1.26,
+        1.46
+      ],
+      "assombrir": 0.8,
+      "seq": {
+        "dossier": "seq-gyro",
+        "n": 37,
+        "fps": 30,
+        "boucle": true
+      },
+      "credit": "Illustration · Police nationale, Paris · Vidéo Kevin.B · CC BY-SA 3.0",
+      "origine": "75% 60%"
+    },
+    {
+      "des": 4,
+      "z": [
+        1.02,
+        1.15
+      ],
+      "assombrir": 0.8,
+      "photo": "police",
+      "pos": "54% 52%",
+      "credit": "Illustration · Police nationale, Paris · Kevin.B · CC BY-SA 4.0"
+    },
+    {
+      "des": 6,
+      "z": [
+        1,
+        1
+      ],
+      "assombrir": 0.62,
+      "sans_flash": true
+    },
+    {
+      "des": 10,
+      "z": [
+        1.01,
+        1.16
+      ],
+      "assombrir": 0.62,
+      "photo": "police",
+      "pos": "54% 50%",
+      "credit": "Illustration · Police nationale, Paris · Kevin.B · CC BY-SA 4.0"
+    },
+    {
+      "des": 14,
+      "z": [
+        1.06,
+        1.21
+      ],
+      "assombrir": 0.62,
+      "photo": "police-2",
+      "pos": "57% 50%",
+      "credit": "Illustration · Police nationale, Nice · Robinson. B · CC BY-SA 3.0"
+    },
+    {
+      "des": 18,
+      "z": [
+        1.04,
+        1.2
+      ],
+      "assombrir": 0.62,
+      "seq": {
+        "dossier": "seq-gyro",
+        "n": 37,
+        "fps": 30,
+        "boucle": true
+      },
+      "credit": "Illustration · Police nationale, Paris · Vidéo Kevin.B · CC BY-SA 3.0",
+      "origine": "52% 64%"
+    },
+    {
+      "des": 22,
+      "z": [
+        1.17,
+        1.32
+      ],
+      "assombrir": 0.62,
+      "photo": "police",
+      "pos": "58% 50%",
+      "credit": "Illustration · Police nationale, Paris · Kevin.B · CC BY-SA 4.0"
+    },
+    {
+      "des": 27,
+      "z": [
+        1.1,
+        1.22
+      ],
+      "assombrir": 0.62,
+      "photo": "police-2",
+      "pos": "63% 50%",
+      "credit": "Illustration · Police nationale, Nice · Robinson. B · CC BY-SA 3.0"
+    },
+    {
+      "des": 30,
+      "z": [
+        1.02,
+        1.14
+      ],
+      "assombrir": 0.62,
+      "photo": "poste",
+      "pos": "51% 49%",
+      "credit": "Illustration · Poste électrique · Cjp24 · CC BY-SA 4.0"
+    },
+    {
+      "des": 36,
+      "z": [
+        1.02,
+        1.18
+      ],
+      "assombrir": 0.62,
+      "photo": "bacquin-2",
+      "pos": "61% 52%",
+      "credit": "Illustration · Parc des Carrières Bacquin · François de Dijon · CC BY-SA 4.0"
+    },
+    {
+      "des": 40,
+      "z": [
+        1.15,
+        1.3
+      ],
+      "assombrir": 0.62,
+      "photo": "poste",
+      "pos": "52% 47%",
+      "credit": "Illustration · Poste électrique · Cjp24 · CC BY-SA 4.0"
+    },
+    {
+      "des": 44,
+      "z": [
+        1.03,
+        1.19
+      ],
+      "assombrir": 0.78,
+      "photo": "liberation",
+      "pos": "53% 50%",
+      "credit": "Illustration · Place de la Libération · Benjamin Smith · CC BY-SA 4.0"
+    },
+    {
+      "des": 49,
+      "z": [
+        1.02,
+        1.14
+      ],
+      "assombrir": 0.62,
+      "photo": "velo-2",
+      "pos": "48% 50%",
+      "credit": "Illustration · Tour de France 2024 · Hugo LUC · CC BY-SA 4.0"
+    },
+    {
+      "des": 53,
+      "z": [
+        1.01,
+        1.13
+      ],
+      "assombrir": 0.88,
+      "photo": "criterium",
+      "pos": "50% 51%",
+      "credit": "Archives · Critérium de Dijon 2017 · Maxb21 · CC BY-SA 4.0",
+      "contient": true
+    },
+    {
+      "des": 57,
+      "z": [
+        1.0,
+        1.15
+      ],
+      "assombrir": 0.62,
+      "photo": "velo-4",
+      "pos": "53% 50%",
+      "credit": "Archives · Tour de France 2024, Côte-d’Or · Chabe01 · CC BY-SA 4.0"
+    },
+    {
+      "des": 61,
+      "z": [
+        1.02,
+        1.16
+      ],
+      "assombrir": 0.62,
+      "photo": "velo-3",
+      "pos": "58% 50%",
+      "credit": "Illustration · Tour de France 2025 · Hugo LUC · CC BY-SA 4.0"
+    },
+    {
+      "des": 64,
+      "z": [
+        1.01,
+        1.14
+      ],
+      "assombrir": 0.62,
+      "photo": "police-2",
+      "pos": "59% 50%",
+      "credit": "Illustration · Police nationale, Nice · Robinson. B · CC BY-SA 3.0"
+    },
+    {
+      "des": 68,
+      "z": [
+        1.02,
+        1.18
+      ],
+      "assombrir": 0.62,
+      "photo": "police",
+      "pos": "54% 52%",
+      "credit": "Illustration · Police nationale, Paris · Kevin.B · CC BY-SA 4.0"
+    },
+    {
+      "des": 72,
+      "z": [
+        1.03,
+        1.15
+      ],
+      "assombrir": 0.66,
+      "seq": {
+        "dossier": "seq-gyro",
+        "n": 37,
+        "fps": 30,
+        "boucle": true
+      },
+      "credit": "Illustration · Police nationale, Paris · Vidéo Kevin.B · CC BY-SA 3.0",
+      "origine": "62% 58%"
+    }
+  ],
+  "motions": [
+    {
+      "type": "logo",
+      "de": 6,
+      "a": 10,
+      "texte": "On vous explique <em>tout !</em>",
+      "mot_t": 7
+    },
+    {
+      "type": "lieu",
+      "de": 10,
+      "a": 19,
+      "y": 412,
+      "date": "1/3",
+      "lieu": "Place Suquet"
+    },
+    {
+      "type": "tampon",
+      "de": 22,
+      "a": 30,
+      "texte": "HAUSSE DE LA PRIME",
+      "y": 950,
+      "rot": -5,
+      "taille": 81
+    },
+    {
+      "type": "lieu",
+      "de": 30,
+      "a": 40,
+      "y": 412,
+      "date": "2/3",
+      "lieu": "Dijon · Jeudi"
+    },
+    {
+      "type": "tampon",
+      "de": 31,
+      "a": 37,
+      "texte": "≈ 700 FOYERS",
+      "y": 920,
+      "rot": -5,
+      "taille": 108,
+      "style": "jaune"
+    },
+    {
+      "type": "tampon",
+      "de": 45,
+      "a": 49,
+      "texte": "COURANT RÉTABLI",
+      "y": 950,
+      "rot": -5,
+      "taille": 87,
+      "style": "jaune"
+    },
+    {
+      "type": "lieu",
+      "de": 49,
+      "a": 59,
+      "y": 412,
+      "date": "3/3",
+      "lieu": "Dijon · Cyclisme"
+    },
+    {
+      "type": "tampon",
+      "de": 53,
+      "a": 60,
+      "texte": "LE CRITÉRIUM REVIENT",
+      "y": 950,
+      "rot": -5,
+      "taille": 75
+    },
+    {
+      "type": "tampon",
+      "de": 62,
+      "a": 64,
+      "texte": "29 JUILLET",
+      "y": 950,
+      "rot": -5,
+      "taille": 126,
+      "style": "jaune"
+    },
+    {
+      "type": "sondage",
+      "de": 64,
+      "a": null,
+      "q": "Prime à augmenter ?",
+      "A": "Oui, l’augmenter",
+      "B": "Non, la garder",
+      "cta": "Dis-le en commentaire",
+      "mot_a": 67,
+      "mot_b": 69,
+      "mot_c": 72
+    }
+  ],
+  "affiche": [
+    [
+      31,
+      35,
+      "Près de 700 foyers"
+    ],
+    [
+      47,
+      48,
+      "1 heure."
+    ],
+    [
+      62,
+      63,
+      "29 juillet."
+    ]
+  ],
+  "sfx": [
+    [
+      "bam",
+      2,
+      0,
+      0.22
+    ],
+    [
+      "whoosh",
+      6,
+      -0.15,
+      0.25
+    ],
+    [
+      "bam",
+      10,
+      0,
+      0.36
+    ],
+    [
+      "bam",
+      16,
+      0,
+      0.25
+    ],
+    [
+      "bam",
+      18,
+      0,
+      0.25
+    ],
+    [
+      "bam",
+      22,
+      0,
+      0.36
+    ],
+    [
+      "bam",
+      30,
+      0,
+      0.36
+    ],
+    [
+      "bam",
+      31,
+      0,
+      0.25
+    ],
+    [
+      "bam",
+      42,
+      0,
+      0.25
+    ],
+    [
+      "bam",
+      45,
+      0,
+      0.25
+    ],
+    [
+      "bam",
+      47,
+      0,
+      0.25
+    ],
+    [
+      "bam",
+      49,
+      0,
+      0.36
+    ],
+    [
+      "bam",
+      53,
+      0,
+      0.36
+    ],
+    [
+      "bam",
+      55,
+      0,
+      0.25
+    ],
+    [
+      "bam",
+      62,
+      0,
+      0.36
+    ]
+  ],
+  "flashs": [
+    [
+      2,
+      0.22
+    ],
+    [
+      10,
+      0.32
+    ],
+    [
+      16,
+      0.18
+    ],
+    [
+      18,
+      0.18
+    ],
+    [
+      22,
+      0.32
+    ],
+    [
+      30,
+      0.32
+    ],
+    [
+      31,
+      0.18
+    ],
+    [
+      42,
+      0.18
+    ],
+    [
+      45,
+      0.18
+    ],
+    [
+      47,
+      0.18
+    ],
+    [
+      49,
+      0.32
+    ],
+    [
+      53,
+      0.32
+    ],
+    [
+      55,
+      0.18
+    ],
+    [
+      62,
+      0.32
+    ]
+  ],
+  "secousses": [
+    [
+      0,
+      14
+    ],
+    [
+      2,
+      13
+    ],
+    [
+      10,
+      10
+    ],
+    [
+      16,
+      6
+    ],
+    [
+      18,
+      6
+    ],
+    [
+      22,
+      10
+    ],
+    [
+      30,
+      10
+    ],
+    [
+      31,
+      6
+    ],
+    [
+      42,
+      6
+    ],
+    [
+      45,
+      6
+    ],
+    [
+      47,
+      6
+    ],
+    [
+      49,
+      10
+    ],
+    [
+      53,
+      10
+    ],
+    [
+      55,
+      6
+    ],
+    [
+      62,
+      10
+    ]
+  ]
+}
