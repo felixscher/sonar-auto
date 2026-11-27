@@ -6,9 +6,9 @@ from .commun import http
 PLAFOND_ABSOLU = 40000  # forfait Starter : impossible à relever depuis reglages.yml
 
 
-def _eleven_restant(cle):
+def _eleven_restant(cle, plafond):
     d = json.loads(http("https://api.elevenlabs.io/v1/user/subscription", headers={"xi-api-key": cle}))
-    limite = min(int(d["character_limit"]), PLAFOND_ABSOLU)
+    limite = min(int(d["character_limit"]), plafond)
     return limite - int(d["character_count"])
 
 
@@ -59,11 +59,47 @@ def _edge(cfg, texte, dossier):
 def generer(cfg, texte, dossier):
     """Toujours elias (ElevenLabs). Quota insuffisant → pas de vidéo (jamais de voix au rabais, jamais de dépassement payant)."""
     os.makedirs(f"{dossier}/son", exist_ok=True)
+    if os.environ.get("SONAR_VOIX_GRATUITE") == "1":  # essais seulement (--essai --voix-gratuite) : 0 caractère ElevenLabs
+        _edge(cfg, texte, dossier)
+        return "edge"
     cle = os.environ.get("ELEVENLABS_API_KEY")
     if not cle:
         raise RuntimeError("clé ElevenLabs absente")
-    reste = _eleven_restant(cle)
-    if reste - len(texte) <= cfg["voix"]["marge"]:
+    plafond, marge = budget(cfg)
+    if not texte or len(texte) > maximum_texte(cfg):
+        raise RuntimeError(f"texte vide ou trop long, maximum {maximum_texte(cfg)} caractères")
+    reste = _eleven_restant(cle, plafond)
+    if reste - len(texte) < marge:
         raise RuntimeError(f"quota ElevenLabs presque épuisé ({reste} caractères restants) : vidéo non fabriquée")
     _eleven(cfg, cle, texte, dossier)
     return "elias"
+
+
+def budget(cfg):
+    return min(PLAFOND_ABSOLU, int(cfg["voix"]["quota_mensuel"])), max(2000, int(cfg["voix"]["marge"]))
+
+
+def maximum_texte(cfg):
+    plafond, marge = budget(cfg)
+    return max(0, min(int(cfg["caracteres_max"]), (plafond - marge) // (2 * 31)))
+
+
+def prise(cfg, dossier, compteur=None):
+    """Réserve la prise avant l'appel, y compris si celui-ci expire."""
+    for chemin in (dossier, dossier / "texte.txt", dossier / "son",
+                   *(dossier / "son" / nom for nom in (".prises", "prise1.mp3", "prise1.json"))):
+        if chemin.is_symlink():
+            raise RuntimeError("lien symbolique interdit dans les entrées et sorties de voix")
+    texte = (dossier / "texte.txt").read_text(encoding="utf-8").strip()
+    if not texte or len(texte) > maximum_texte(cfg):
+        raise RuntimeError(f"texte vide ou trop long, maximum {maximum_texte(cfg)} caractères")
+    lock = dossier / "son" / ".prises"
+    lock.parent.mkdir(exist_ok=True)
+    n = compteur[0] if compteur is not None else (int(lock.read_text()) if lock.exists() else 0)
+    if n >= 2:
+        raise RuntimeError("déjà deux prises pour cette vidéo")
+    if compteur is not None:
+        compteur[0] += 1
+    lock.write_text(str(n + 1))
+    generer(cfg, texte, str(dossier))
+    return f"ok : prise {n + 1}/2, {len(texte)} caractères"

@@ -2,6 +2,8 @@
 # Voix en UNE prise (ElevenLabs, alignement caractère), blancs resserrés, bruitages réels, data.js pour gabarit-v3.html
 # Usage : python3 construire_v3.py <dossier>   (attend sujet.json, texte.txt, son/<prise>.mp3 + .json)
 import json, os, sys, subprocess, wave, array, shutil
+from timeline import timeline
+
 D = os.path.abspath(sys.argv[1]); os.chdir(D)
 S = json.load(open("sujet.json")); TXT = open(S["texte"]).read().split()
 GAB = S.get("gabarit", "gabarit-v3.html")
@@ -94,3 +96,6 @@ if S.get("couleur"):  # couleur de la ville (Lyon = rose praline #E2336B) à la 
 open("video.html", "w").write(html)
 print("durée", DUREE, "s (voix", round(mots[-1][2], 2), "s)")
 for n, (m, a0, a1, k) in enumerate(aff): print(f"{k:>3} {a0:6.2f} {m}", end="  |  " if n % 4 < 3 else "\n")
+
+with open("timeline.json", "w", encoding="utf-8") as fichier:
+    json.dump(timeline(S, mots, DUREE), fichier, ensure_ascii=False, separators=(",", ":"))

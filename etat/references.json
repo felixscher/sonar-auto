@@ -1,0 +1,6 @@
+[
+  {"titre":"Manif vie chère","ville":"dijon","types_info":["mobilisation"],"duree":30,"spectateurs":2376,"stats":{"views":7264,"ig_reels_avg_watch_time":12000,"comments":19}},
+  {"titre":"Flash DFCO","ville":"dijon","types_info":["sport"],"duree":28,"spectateurs":508,"stats":{"views":1089,"ig_reels_avg_watch_time":8000}},
+  {"titre":"Moutarde A","ville":"dijon","types_info":["vie locale"],"hook_type":"affirmation","duree":25,"spectateurs":247,"retention":{"3":50,"10":25},"stats":{"views":584,"ig_reels_avg_watch_time":7000}},
+  {"titre":"Moutarde B","ville":"dijon","types_info":["vie locale"],"hook_type":"texte seul","retention":{"3":25},"stats":{"ig_reels_avg_watch_time":2000}}
+]

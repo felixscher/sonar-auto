@@ -19,7 +19,15 @@ voix:
   style: 0.9
   speed: 1.12
   quota_mensuel: 40000      # forfait ElevenLabs Starter
+  secours: fr-FR-HenriNeural   # voix gratuite, essais seulement
   marge: 2000               # sous ce reste, la vidéo n'est pas fabriquée (message Telegram) : jamais de dépassement payant
+
+codex:
+  modele: gpt-6.2-sol
+  effort: high
+  modele_analyse: gpt-6.2-sol
+  effort_analyse: low
+  secours: claude
 
 claude:
   modele: opus              # opus = qualité max (choix de Felix) ; sonnet = plus économe
@@ -31,7 +39,7 @@ format:
   etiquette_midi: "Flash de midi"
   etiquette_soir: "Récap du soir"
 
-# Types de hooks : Claude en choisit un différent des 3 derniers de la ville,
+# Types de hooks : L’agent en choisit un différent des 3 derniers de la ville,
 # celui qui colle le mieux à l'info la plus forte. Ajoute, retire ou réécris librement.
 hooks:
   - nom: choc
@@ -49,7 +57,7 @@ hooks:
   - nom: alerte
     regle: "Info pratique urgente qui change la journée des gens (« Pas de bus pendant la Fête des Lumières. »)."
 
-# Règles d'écriture données à Claude à chaque vidéo.
+# Règles d'écriture données à l’agent à chaque vidéo.
 ton: |
   - Parler simple : un ado de 15 ans comprend tout à la première écoute.
   - Chaque info = le fait + sa conséquence pour le spectateur. Phrases courtes, mots du quotidien.

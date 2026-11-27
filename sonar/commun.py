@@ -10,7 +10,8 @@ UA = {"User-Agent": "SonarAuto/1.0 (média local ; contact via Instagram)"}
 
 
 def reglages():
-    return yaml.safe_load(open(os.path.join(RACINE, "reglages.yml"), encoding="utf-8"))
+    with open(os.path.join(RACINE, "reglages.yml"), encoding="utf-8") as fichier:
+        return yaml.safe_load(fichier)
 
 
 def maintenant():
@@ -19,14 +20,16 @@ def maintenant():
 
 def lire_json(chemin, defaut):
     try:
-        return json.load(open(chemin, encoding="utf-8"))
+        with open(chemin, encoding="utf-8") as fichier:
+            return json.load(fichier)
     except (FileNotFoundError, json.JSONDecodeError):
         return defaut
 
 
 def ecrire_json(chemin, data):
     os.makedirs(os.path.dirname(chemin), exist_ok=True)
-    json.dump(data, open(chemin, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    with open(chemin, "w", encoding="utf-8") as fichier:
+        json.dump(data, fichier, ensure_ascii=False, indent=1)
 
 
 def http(url, data=None, headers=None, timeout=60):
@@ -35,17 +38,20 @@ def http(url, data=None, headers=None, timeout=60):
     return urllib.request.urlopen(req, timeout=timeout).read()
 
 
-def telegram(texte):
+def telegram(texte, boutons=None):
     """Message direct au bot Sonar (erreurs, infos). Ne lève jamais."""
     tok, chat = os.environ.get("SONAR_TELEGRAM_TOKEN"), os.environ.get("SONAR_TELEGRAM_CHAT")
     if not tok or not chat:
         print("[telegram]", texte)
         return
+    payload = {"chat_id": chat, "text": texte[:3900]}
+    if boutons:
+        payload["reply_markup"] = boutons
     try:
         http(f"https://api.telegram.org/bot{tok}/sendMessage",
-             json.dumps({"chat_id": chat, "text": texte[:3900]}).encode(), {"Content-Type": "application/json"})
+             json.dumps(payload).encode(), {"Content-Type": "application/json"})
     except Exception as e:  # noqa: BLE001
-        print("[telegram] échec :", e)
+        print("[telegram] échec :", type(e).__name__)
 
 
 def mots(texte):

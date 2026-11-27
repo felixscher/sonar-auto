@@ -2,7 +2,7 @@ name: Sonar automatique
 
 on:
   schedule:
-    - cron: "30 14 * * *"   # ≈ 15 h 30 (hiver) / 16 h 30 (été) → publication de 18 h
+    - cron: "30 13 * * *"   # ≈ 14 h 30 (hiver) / 15 h 30 (été) → publication de 18 h
   workflow_dispatch:
     inputs:
       creneau: { description: "créneau de reglages.yml (vide = soir)", required: false, default: "" }
@@ -22,6 +22,7 @@ jobs:
     timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
+        with: { persist-credentials: false }
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - uses: actions/setup-python@v5
@@ -30,10 +31,36 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji > /dev/null
           npm install --silent
-          npm install -g --silent @anthropic-ai/claude-code
+          npm install -g --silent @anthropic-ai/claude-code @openai/codex@0.172.0
           pip install -q -r requirements.txt
+      - name: Connexion ChatGPT
+        env:
+          CODEX_AUTH_JSON: ${{ secrets.CODEX_AUTH_JSON }}
+        run: |
+          umask 077
+          mkdir -p ~/.codex
+          python - <<'PYAUTH'
+          import json, os
+          from pathlib import Path
+          try:
+              data = json.loads(os.environ["CODEX_AUTH_JSON"])
+              tokens = data["tokens"]
+              if not tokens["access_token"] or not tokens["refresh_token"]:
+                  raise ValueError()
+          except (KeyError, TypeError, ValueError):
+              with open(os.environ["GITHUB_ENV"], "a") as f:
+                  f.write("SONAR_CODEX_AUTH_KO=1\n")
+          else:
+              path = Path.home() / ".codex/auth.json"
+              path.write_text(json.dumps({"auth_mode": "chatgpt", "tokens": tokens,
+                                          "last_refresh": data.get("last_refresh")}))
+              path.chmod(0o600)
+          PYAUTH
       - name: Fabrication et envoi
         env:
+          ENTREE_CRENEAU: ${{ inputs.creneau }}
+          ENTREE_VILLE: ${{ inputs.ville }}
+          ENTREE_ESSAI: ${{ inputs.essai }}
           CHROME_PATH: /usr/bin/google-chrome
           TZ: Europe/Paris
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
@@ -42,11 +69,18 @@ jobs:
           SONAR_TELEGRAM_TOKEN: ${{ secrets.SONAR_TELEGRAM_TOKEN }}
           SONAR_TELEGRAM_CHAT: ${{ secrets.SONAR_TELEGRAM_CHAT }}
         run: |
-          ARGS=""
-          [ -n "${{ inputs.creneau }}" ] && ARGS="$ARGS --creneau ${{ inputs.creneau }}"
-          [ -n "${{ inputs.ville }}" ] && ARGS="$ARGS --ville ${{ inputs.ville }}"
-          [ "${{ inputs.essai }}" = "true" ] && ARGS="$ARGS --essai"
-          python -m sonar.run $ARGS
+          args=()
+          [ -z "$ENTREE_CRENEAU" ] || args+=(--creneau "$ENTREE_CRENEAU")
+          [ -z "$ENTREE_VILLE" ] || args+=(--ville "$ENTREE_VILLE")
+          [ "$ENTREE_ESSAI" != "true" ] || args+=(--essai)
+          exec python -m sonar.run "${args[@]}"
+      - name: Avertir si Codex est déconnecté
+        if: always() && env.SONAR_CODEX_AUTH_KO == '1' && inputs.essai != true
+        env:
+          SONAR_TELEGRAM_TOKEN: ${{ secrets.SONAR_TELEGRAM_TOKEN }}
+          SONAR_TELEGRAM_CHAT: ${{ secrets.SONAR_TELEGRAM_CHAT }}
+        run: |
+          python -c 'from sonar.commun import telegram; telegram("Sonar · Codex non connecté. Reconnecte Codex à ChatGPT et remplace le secret GitHub CODEX_AUTH_JSON par le nouvel auth.json.")'
       - name: Garder les vidéos (7 jours)
         if: always()
         uses: actions/upload-artifact@v4
@@ -55,13 +89,27 @@ jobs:
           path: |
             travail/*/*.mp4
             travail/*/legende.txt
-            travail/*/plan-claude.json
+            travail/*/timeline.json
           retention-days: 7
           if-no-files-found: ignore
-      - name: Mémoire (sujets et hooks déjà utilisés)
-        if: always()
+      - name: Mémoire Sonar
+        id: memoire
+        if: always() && inputs.essai != true
+        env:
+          SONAR_GIT_TOKEN: ${{ github.token }}
         run: |
           git config user.name "sonar-auto"
           git config user.email "sonar-auto@users.noreply.github.com"
-          git add etat/historique.json
-          git diff --cached --quiet || (git commit -q -m "Historique $(date +%F) $(date +%H:%M)" && git push -q)
+          git -c core.hooksPath=/dev/null add -- etat/
+          if ! git diff --cached --quiet; then
+            git -c core.hooksPath=/dev/null commit -q -m "Mémoire Sonar $(date +%F) $(date +%H:%M)"
+            export GIT_CONFIG_COUNT=1
+            export GIT_CONFIG_KEY_0=http.https://github.com/.extraheader
+            export GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$SONAR_GIT_TOKEN" | base64 -w0)"
+            git push -q
+          fi
+      - name: Confirmer les captures enregistrées
+        if: always() && steps.memoire.outcome == 'success' && inputs.essai != true
+        env:
+          FELMA_SAAS_TOKEN: ${{ secrets.FELMA_SAAS_TOKEN }}
+        run: python -m sonar.run --accuser-apprentissage
