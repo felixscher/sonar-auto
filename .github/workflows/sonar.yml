@@ -2,7 +2,12 @@ name: Sonar automatique
 
 on:
   schedule:
-    - cron: "30 13 * * *"   # ≈ 14 h 30 (hiver) / 15 h 30 (été) → publication de 18 h
+    # GitHub retarde parfois les crons de plusieurs heures (28/11 : lancé à 22 h au lieu de 14 h 30).
+    # 4 essais dans la journée : le 1er qui part fabrique, les suivants voient la vidéo déjà programmée et s'arrêtent.
+    - cron: "17 8 * * *"    # ≈ 9 h 17 Paris
+    - cron: "17 10 * * *"   # ≈ 11 h 17
+    - cron: "17 12 * * *"   # ≈ 13 h 17
+    - cron: "47 13 * * *"   # ≈ 14 h 47
   workflow_dispatch:
     inputs:
       creneau: { description: "créneau de reglages.yml (vide = soir)", required: false, default: "" }

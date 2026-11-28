@@ -187,7 +187,10 @@ def main():
     heure_pub = n.replace(hour=hh, minute=mm, second=0, microsecond=0)
     if heure_pub < n + timedelta(minutes=15):
         if not a.essai:
-            telegram(f"Sonar auto : {creneau} sauté, lancé trop tard ({n:%H:%M}).")
+            villes = [a.ville] if a.ville else list(cfg["villes"])
+            faites = [v for v in villes if lire_json(Path(RACINE, "etat", "videos", f"{n:%Y-%m-%d}-{creneau}-{v}", "meta.json"), {}).get("post_id")]
+            if len(faites) < len(villes):
+                telegram(f"Sonar auto : {creneau} sauté, lancé trop tard ({n:%H:%M}).")
             return
         heure_pub = n + timedelta(hours=2)
     if not a.essai:
