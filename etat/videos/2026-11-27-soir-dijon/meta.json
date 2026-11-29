@@ -1,27 +1,28 @@
 {
- "hook_type": "insolite",
- "sujets": [
-  "Vols de câbles de recharge en Côte-d’Or",
-  "Rassemblement des policiers place Suquet",
-  "Réouverture du Déclic place des Cordeliers"
- ],
- "types_info": [
-  "faits divers",
-  "mobilisation",
-  "vie locale"
- ],
- "liens": [
-  "https://www.bienpublic.com/faits-divers-justice/2026/11/27/vol-de-cables-des-bornes-de-recharge-plusieurs-stations-du-departement-victimes",
-  "https://www.ici.fr/bourgogne-franche-comte/cote-d-or-21/dijon/une-centaine-de-policiers-manifestent-devant-le-commissariat-a-dijon-pour-demander-la-hausse-d-une-prime-de-risque-7995646?at_medium=lien_RSS&at_locale=19",
-  "https://www.ici.fr/bourgogne-franche-comte/cote-d-or-21/dijon/un-petit-marathon-sur-les-15-derniers-jours-ce-restaurant-de-dijon-s-apprete-a-rouvrir-apres-7-mois-de-fermeture-9601928?at_medium=lien_RSS&at_locale=19"
- ],
- "photos": [
-  "toison-cc"
- ],
- "resume": "Câbles volés aux bornes de recharge en Côte-d’Or.\nÀ Dijon, des policiers réclament une hausse de leur prime de risque.\nLe Déclic rouvre place des Cordeliers après sept mois de fermeture.",
- "commentaire": "Tu voudrais que les stations installent des câbles renforcés ? A · Oui, on renforce. B · Non, pas prioritaire.",
- "ville": "dijon",
- "date": "2026-11-27",
- "experience": null,
- "post_id": 7
+  "hook_type": "insolite",
+  "sujets": [
+    "Vols de câbles de recharge en Côte-d’Or",
+    "Rassemblement des policiers place Suquet",
+    "Réouverture du Déclic place des Cordeliers"
+  ],
+  "types_info": [
+    "faits divers",
+    "mobilisation",
+    "vie locale"
+  ],
+  "liens": [
+    "https://www.bienpublic.com/faits-divers-justice/2026/11/27/vol-de-cables-des-bornes-de-recharge-plusieurs-stations-du-departement-victimes",
+    "https://www.ici.fr/bourgogne-franche-comte/cote-d-or-21/dijon/une-centaine-de-policiers-manifestent-devant-le-commissariat-a-dijon-pour-demander-la-hausse-d-une-prime-de-risque-7995646?at_medium=lien_RSS&at_locale=19",
+    "https://www.ici.fr/bourgogne-franche-comte/cote-d-or-21/dijon/un-petit-marathon-sur-les-15-derniers-jours-ce-restaurant-de-dijon-s-apprete-a-rouvrir-apres-7-mois-de-fermeture-9601928?at_medium=lien_RSS&at_locale=19"
+  ],
+  "photos": [
+    "toison-cc"
+  ],
+  "resume": "Câbles volés aux bornes de recharge en Côte-d’Or.\nÀ Dijon, des policiers réclament une hausse de leur prime de risque.\nLe Déclic rouvre place des Cordeliers après sept mois de fermeture.",
+  "commentaire": "Tu voudrais que les stations installent des câbles renforcés ? A · Oui, on renforce. B · Non, pas prioritaire.",
+  "ville": "dijon",
+  "date": "2026-11-27",
+  "experience": null,
+  "post_id": 7,
+  "instagram_id": "18116590958144971"
 }

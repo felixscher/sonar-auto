@@ -1,0 +1,786 @@
+{
+  "titre": "Sonar Lyon · Récap du dimanche 29 novembre · Guillotière, manifestation et métro D",
+  "gabarit": "gabarit-v4.html",
+  "couleur": "#E2336B",
+  "prise": "son/prise1",
+  "texte": "texte.txt",
+  "blanc_max": 0.2,
+  "blancs": {
+    "0": 0.08,
+    "7": 0.15,
+    "11": 0.15,
+    "12": 0.12,
+    "30": 0.13,
+    "46": 0.13
+  },
+  "fondu_boucle": 0.5,
+  "blocs": {
+    "hook": 0,
+    "logo": 8,
+    "info_1": 12,
+    "info_2": 30,
+    "info_3": 46,
+    "question": 69
+  },
+  "chip": "Récap du soir · Lyon",
+  "chip_de": 12,
+  "source": "France 3 · Lyon Capitale · LyonMag",
+  "source_de": 12,
+  "source_a": 20,
+  "kine": [
+    {
+      "de": 0,
+      "a": 4,
+      "top": 294,
+      "lignes": [
+        [
+          0,
+          "<em>5</em>",
+          240
+        ],
+        [
+          1,
+          "impacts",
+          174
+        ],
+        [
+          2,
+          "de balle",
+          145
+        ]
+      ]
+    },
+    {
+      "de": 4,
+      "a": 8,
+      "top": 315,
+      "lignes": [
+        [
+          4,
+          "sur un",
+          110
+        ],
+        [
+          6,
+          "camion",
+          164
+        ],
+        [
+          7,
+          "<em>de la Métropole !</em>",
+          108
+        ]
+      ]
+    }
+  ],
+  "affiche": [
+    [
+      0,
+      0,
+      "5"
+    ],
+    [
+      34,
+      35,
+      "6 000"
+    ],
+    [
+      49,
+      53,
+      "21 h 20,"
+    ]
+  ],
+  "sans_st": [
+    [
+      0,
+      12
+    ],
+    [
+      34,
+      39
+    ],
+    [
+      49,
+      54
+    ],
+    [
+      69,
+      null
+    ]
+  ],
+  "plans": [
+    {
+      "des": 0,
+      "seq": {
+        "dossier": "seq-gyro",
+        "n": 37,
+        "fps": 30,
+        "boucle": true
+      },
+      "z": [
+        1.3,
+        1.39
+      ],
+      "origine": "95% 58%",
+      "assombrir": 0.98,
+      "sans_flash": true,
+      "credit": "Illustration · Police nationale, Paris · Vidéo Kevin.B · CC BY-SA 3.0"
+    },
+    {
+      "des": 1,
+      "seq": {
+        "dossier": "seq-gyro",
+        "n": 37,
+        "fps": 30,
+        "boucle": true
+      },
+      "z": [
+        1.5,
+        1.64
+      ],
+      "origine": "73% 57%",
+      "assombrir": 0.98,
+      "sans_flash": true,
+      "credit": "Illustration · Police nationale, Paris · Vidéo Kevin.B · CC BY-SA 3.0"
+    },
+    {
+      "des": 2,
+      "photo": "peri-pont",
+      "credit": "Archives · Place Gabriel-Péri · Frachet · CC BY-SA 3.0",
+      "z": [
+        1.01,
+        1.12
+      ],
+      "pos": "56% 50%",
+      "assombrir": 0.9
+    },
+    {
+      "des": 4,
+      "seq": {
+        "dossier": "seq-gyro",
+        "n": 37,
+        "fps": 30,
+        "boucle": true
+      },
+      "z": [
+        1.15,
+        1.28
+      ],
+      "origine": "57% 54%",
+      "assombrir": 0.98,
+      "sans_flash": true,
+      "credit": "Illustration · Police nationale, Paris · Vidéo Kevin.B · CC BY-SA 3.0"
+    },
+    {
+      "des": 6,
+      "photo": "peri-place",
+      "credit": "Archives · Place Gabriel-Péri · arno. · CC BY-SA 3.0",
+      "z": [
+        1.06,
+        1.17
+      ],
+      "pos": "37% 50%",
+      "assombrir": 0.94
+    },
+    {
+      "des": 7,
+      "photo": "peri-pont",
+      "credit": "Archives · Place Gabriel-Péri · Frachet · CC BY-SA 3.0",
+      "z": [
+        1.23,
+        1.38
+      ],
+      "pos": "72% 50%",
+      "assombrir": 0.9
+    },
+    {
+      "des": 8
+    },
+    {
+      "des": 12,
+      "photo": "peri-place",
+      "credit": "Archives · Place Gabriel-Péri · arno. · CC BY-SA 3.0",
+      "z": [
+        1,
+        1.12
+      ],
+      "pos": "45% 50%",
+      "assombrir": 0.75,
+      "sans_flash": true
+    },
+    {
+      "des": 15,
+      "photo": "peri-pont",
+      "credit": "Archives · Place Gabriel-Péri · Frachet · CC BY-SA 3.0",
+      "z": [
+        1.04,
+        1.15
+      ],
+      "pos": "70% 50%",
+      "assombrir": 0.74
+    },
+    {
+      "des": 19,
+      "photo": "peri-3",
+      "credit": "Archives · Place Gabriel-Péri · Chabe01 · CC BY-SA 4.0",
+      "z": [
+        1.01,
+        1.1
+      ],
+      "pos": "72% 50%",
+      "assombrir": 0.72
+    },
+    {
+      "des": 23,
+      "photo": "peri-place",
+      "credit": "Archives · Place Gabriel-Péri · arno. · CC BY-SA 3.0",
+      "z": [
+        1.11,
+        1.25
+      ],
+      "pos": "57% 50%",
+      "assombrir": 0.72
+    },
+    {
+      "des": 27,
+      "photo": "peri-pont",
+      "credit": "Archives · Place Gabriel-Péri · Frachet · CC BY-SA 3.0",
+      "z": [
+        1.1,
+        1.25
+      ],
+      "pos": "36% 50%",
+      "assombrir": 0.75
+    },
+    {
+      "des": 30,
+      "photo": "bellecour",
+      "credit": "Archives · Place Bellecour · Zairon · CC BY-SA 4.0",
+      "z": [
+        1.03,
+        1.13
+      ],
+      "pos": "64% 50%",
+      "assombrir": 0.62
+    },
+    {
+      "des": 34,
+      "photo": "bellecour",
+      "credit": "Archives · Place Bellecour · Zairon · CC BY-SA 4.0",
+      "z": [
+        1.21,
+        1.36
+      ],
+      "pos": "15% 50%",
+      "assombrir": 0.62
+    },
+    {
+      "des": 38,
+      "photo": "pont-universite",
+      "credit": "Archives · Pont de l’Université · Corentin Eustacchi · CC BY-SA 4.0",
+      "z": [
+        1.0,
+        1.14
+      ],
+      "pos": "30% 50%",
+      "assombrir": 0.62
+    },
+    {
+      "des": 42,
+      "photo": "jean-mace",
+      "credit": "Archives · Place Jean Macé · Romainbehar · CC0",
+      "z": [
+        1.02,
+        1.14
+      ],
+      "pos": "50% 50%",
+      "assombrir": 0.62
+    },
+    {
+      "des": 46,
+      "photo": "metro-venissieux",
+      "credit": "Archives · Métro D, Vénissieux · Florian Fèvre · CC BY-SA 3.0",
+      "z": [
+        1.05,
+        1.17
+      ],
+      "pos": "53% 50%",
+      "assombrir": 0.76
+    },
+    {
+      "des": 49,
+      "photo": "metro-vieuxlyon",
+      "credit": "Archives · Métro D, Vieux Lyon · MathiasTCL · CC BY-SA 4.0",
+      "z": [
+        1.03,
+        1.15
+      ],
+      "pos": "21% 50%",
+      "assombrir": 0.62
+    },
+    {
+      "des": 54,
+      "photo": "metro-parilly",
+      "credit": "Archives · Métro D, Parilly · Romainbehar · CC0",
+      "z": [
+        1.05,
+        1.17
+      ],
+      "pos": "76% 50%",
+      "assombrir": 0.81
+    },
+    {
+      "des": 59,
+      "photo": "metro-venissieux",
+      "credit": "Archives · Métro D, Vénissieux · Florian Fèvre · CC BY-SA 3.0",
+      "z": [
+        1,
+        1.16
+      ],
+      "pos": "50% 50%",
+      "assombrir": 0.62
+    },
+    {
+      "des": 65,
+      "photo": "venissieux",
+      "credit": "Archives · Gare de Vénissieux · Aprigold · CC BY-SA 4.0",
+      "z": [
+        1.05,
+        1.19
+      ],
+      "pos": "55% 50%",
+      "assombrir": 0.62
+    },
+    {
+      "des": 69,
+      "photo": "metro-vieuxlyon",
+      "credit": "Archives · Métro D, Vieux Lyon · MathiasTCL · CC BY-SA 4.0",
+      "z": [
+        1.02,
+        1.16
+      ],
+      "pos": "72% 50%",
+      "assombrir": 0.62
+    },
+    {
+      "des": 74,
+      "photo": "metro-venissieux",
+      "credit": "Archives · Métro D, Vénissieux · Florian Fèvre · CC BY-SA 3.0",
+      "z": [
+        1.1,
+        1.27
+      ],
+      "pos": "49% 50%",
+      "assombrir": 0.62
+    },
+    {
+      "des": 78,
+      "photo": "metro-parilly",
+      "credit": "Archives · Métro D, Parilly · Romainbehar · CC0",
+      "z": [
+        1.05,
+        1.17
+      ],
+      "pos": "79% 50%",
+      "assombrir": 0.74
+    },
+    {
+      "des": 81,
+      "photo": "metro-venissieux",
+      "credit": "Archives · Métro D, Vénissieux · Florian Fèvre · CC BY-SA 3.0",
+      "z": [
+        1,
+        1.14
+      ],
+      "pos": "54% 50%",
+      "assombrir": 0.62
+    }
+  ],
+  "motions": [
+    {
+      "type": "logo",
+      "de": 8,
+      "a": 12,
+      "texte": "On vous explique <em>tout !</em>",
+      "mot_t": 9
+    },
+    {
+      "type": "lieu",
+      "de": 12,
+      "a": 22,
+      "date": "1/3",
+      "lieu": "La Guillotière",
+      "y": 430
+    },
+    {
+      "type": "tampon",
+      "de": 16,
+      "a": 22,
+      "texte": "Chantier stoppé",
+      "taille": 108,
+      "y": 1000,
+      "rot": -5
+    },
+    {
+      "type": "tampon",
+      "de": 22,
+      "a": 26,
+      "texte": "Aucun blessé",
+      "taille": 125,
+      "y": 1000,
+      "rot": -5,
+      "style": "jaune"
+    },
+    {
+      "type": "tampon",
+      "de": 26,
+      "a": 30,
+      "texte": "Enquête ouverte",
+      "taille": 104,
+      "y": 1000,
+      "rot": -5
+    },
+    {
+      "type": "lieu",
+      "de": 30,
+      "a": 39,
+      "date": "2/3",
+      "lieu": "Bellecour → Jean Macé",
+      "y": 430
+    },
+    {
+      "type": "compteur",
+      "de": 34,
+      "a": 39,
+      "n": 6000,
+      "label": "personnes environ",
+      "y": 860
+    },
+    {
+      "type": "tampon",
+      "de": 42,
+      "a": 46,
+      "texte": "Violences dénoncées",
+      "taille": 87,
+      "y": 1000,
+      "rot": -5,
+      "style": "jaune"
+    },
+    {
+      "type": "lieu",
+      "de": 46,
+      "a": 52,
+      "date": "3/3",
+      "lieu": "Métro D",
+      "y": 430
+    },
+    {
+      "type": "ligne",
+      "de": 49,
+      "a": 69,
+      "titre": "Bus relais dès 21 h 20",
+      "y": 822,
+      "nom": "D",
+      "couleur": "#E2336B",
+      "arret": "Bellecour",
+      "prov": "Gare de Vénissieux",
+      "mot_prov": 64,
+      "mot_barre": null,
+      "mot_date": null,
+      "credit": "Images d’archives · crédits en légende"
+    },
+    {
+      "type": "sondage",
+      "de": 69,
+      "a": null,
+      "q": "Travaux du métro D ?",
+      "A": "Le soir",
+      "B": "Le week-end",
+      "cta": "Dis-le en commentaire",
+      "mot_a": 77,
+      "mot_b": 80,
+      "mot_c": 81
+    }
+  ],
+  "sfx": [
+    [
+      "bam",
+      0,
+      0,
+      0.4
+    ],
+    [
+      "bam",
+      1,
+      0,
+      0.28
+    ],
+    [
+      "bam",
+      4,
+      0,
+      0.28
+    ],
+    [
+      "bam",
+      8,
+      0,
+      0.4
+    ],
+    [
+      "bam",
+      12,
+      0,
+      0.4
+    ],
+    [
+      "bam",
+      13,
+      0,
+      0.28
+    ],
+    [
+      "bam",
+      16,
+      0,
+      0.28
+    ],
+    [
+      "bam",
+      21,
+      0,
+      0.28
+    ],
+    [
+      "bam",
+      22,
+      0,
+      0.28
+    ],
+    [
+      "bam",
+      26,
+      0,
+      0.28
+    ],
+    [
+      "bam",
+      30,
+      0,
+      0.4
+    ],
+    [
+      "bam",
+      31,
+      0,
+      0.28
+    ],
+    [
+      "bam",
+      34,
+      0,
+      0.28
+    ],
+    [
+      "bam",
+      42,
+      0,
+      0.28
+    ],
+    [
+      "bam",
+      46,
+      0,
+      0.4
+    ],
+    [
+      "bam",
+      47,
+      0,
+      0.28
+    ],
+    [
+      "bam",
+      49,
+      0,
+      0.28
+    ],
+    [
+      "bam",
+      57,
+      0,
+      0.28
+    ],
+    [
+      "bam",
+      60,
+      0,
+      0.28
+    ],
+    [
+      "bam",
+      64,
+      0,
+      0.28
+    ],
+    [
+      "bam",
+      67,
+      0,
+      0.28
+    ],
+    [
+      "whoosh",
+      8,
+      -0.2,
+      0.25
+    ]
+  ],
+  "flashs": [
+    [
+      1,
+      0.27
+    ],
+    [
+      4,
+      0.44
+    ],
+    [
+      8,
+      0.44
+    ],
+    [
+      12,
+      0.44
+    ],
+    [
+      13,
+      0.27
+    ],
+    [
+      16,
+      0.44
+    ],
+    [
+      21,
+      0.27
+    ],
+    [
+      22,
+      0.44
+    ],
+    [
+      26,
+      0.44
+    ],
+    [
+      30,
+      0.44
+    ],
+    [
+      31,
+      0.27
+    ],
+    [
+      34,
+      0.44
+    ],
+    [
+      42,
+      0.44
+    ],
+    [
+      46,
+      0.44
+    ],
+    [
+      47,
+      0.27
+    ],
+    [
+      49,
+      0.27
+    ],
+    [
+      57,
+      0.27
+    ],
+    [
+      60,
+      0.27
+    ],
+    [
+      64,
+      0.27
+    ],
+    [
+      67,
+      0.27
+    ]
+  ],
+  "secousses": [
+    [
+      0,
+      11
+    ],
+    [
+      1,
+      8
+    ],
+    [
+      4,
+      7
+    ],
+    [
+      8,
+      15
+    ],
+    [
+      12,
+      12
+    ],
+    [
+      16,
+      9
+    ],
+    [
+      22,
+      8
+    ],
+    [
+      26,
+      7
+    ],
+    [
+      30,
+      12
+    ],
+    [
+      34,
+      8
+    ],
+    [
+      42,
+      7
+    ],
+    [
+      46,
+      12
+    ],
+    [
+      49,
+      8
+    ],
+    [
+      67,
+      7
+    ]
+  ],
+  "gyro": [
+    [
+      0,
+      8,
+      0.42
+    ]
+  ]
+}

@@ -1,0 +1,718 @@
+{
+  "titre": "Sonar Dijon · Récap du 29 novembre 2026",
+  "gabarit": "gabarit-v4.html",
+  "couleur": "#F2C230",
+  "prise": "son/prise1",
+  "texte": "texte.txt",
+  "blanc_max": 0.2,
+  "blancs": {
+    "0": 0.08,
+    "1": 0.07,
+    "2": 0.08,
+    "3": 0.08,
+    "4": 0.08,
+    "5": 0.08,
+    "6": 0.1,
+    "10": 0.13,
+    "34": 0.14,
+    "51": 0.14,
+    "68": 0.15
+  },
+  "fondu_boucle": 0.5,
+  "blocs": {
+    "hook": 0,
+    "logo": 7,
+    "info_1": 11,
+    "info_2": 35,
+    "info_3": 52,
+    "question": 69
+  },
+  "kine": [
+    {
+      "de": 0,
+      "a": 1,
+      "top": 510,
+      "lignes": [
+        [
+          0,
+          "<em>MANIF</em>",
+          235
+        ]
+      ]
+    },
+    {
+      "de": 1,
+      "a": 2,
+      "top": 530,
+      "lignes": [
+        [
+          1,
+          "INTERDITE !",
+          141
+        ]
+      ]
+    },
+    {
+      "de": 2,
+      "a": 5,
+      "top": 485,
+      "lignes": [
+        [
+          2,
+          "LE CORTÈGE",
+          130
+        ],
+        [
+          4,
+          "<em>DÉFILE</em>",
+          207
+        ]
+      ]
+    },
+    {
+      "de": 5,
+      "a": 7,
+      "top": 560,
+      "lignes": [
+        [
+          5,
+          "<em>QUAND MÊME !</em>",
+          111
+        ]
+      ]
+    }
+  ],
+  "sans_st": [
+    [
+      0,
+      11
+    ],
+    [
+      24,
+      28
+    ],
+    [
+      47,
+      48
+    ],
+    [
+      50,
+      52
+    ],
+    [
+      69,
+      null
+    ]
+  ],
+  "plans": [
+    {
+      "des": 0,
+      "seq": {
+        "dossier": "aix-a",
+        "n": 22,
+        "fps": 24,
+        "boucle": false
+      },
+      "z": [
+        1.02,
+        1.09
+      ],
+      "assombrir": 0.98,
+      "credit": "Illustration · Aix-en-Provence · Gabriel from92 · CC0"
+    },
+    {
+      "des": 1,
+      "photo": "rep-jets",
+      "z": [
+        1.07,
+        1.14
+      ],
+      "pos": "50% 50%",
+      "assombrir": 0.8,
+      "credit": "Archives · Place de la République · François de Dijon · CC BY-SA 3.0"
+    },
+    {
+      "des": 2,
+      "seq": {
+        "dossier": "aix-b",
+        "n": 22,
+        "fps": 24,
+        "boucle": false
+      },
+      "z": [
+        1.11,
+        1.03
+      ],
+      "assombrir": 0.93,
+      "credit": "Illustration · Aix-en-Provence · Gabriel from92 · CC0",
+      "decal": -0.39
+    },
+    {
+      "des": 3,
+      "decal": 0.06,
+      "photo": "rep-square",
+      "z": [
+        1.1,
+        1.02
+      ],
+      "pos": "37% 50%",
+      "assombrir": 0.88,
+      "credit": "Archives · Place de la République · François de Dijon · CC BY-SA 3.0"
+    },
+    {
+      "des": 4,
+      "photo": "manif-drapeau",
+      "z": [
+        1,
+        1.09
+      ],
+      "pos": "50% 50%",
+      "assombrir": 0.8,
+      "credit": "Archives · Dijon, 6 octobre · Sonar"
+    },
+    {
+      "des": 5,
+      "photo": "rep-square",
+      "z": [
+        1.03,
+        1.13
+      ],
+      "pos": "45% 50%",
+      "assombrir": 0.8,
+      "credit": "Archives · Place de la République · François de Dijon · CC BY-SA 3.0"
+    },
+    {
+      "des": 7,
+      "sans_flash": true
+    },
+    {
+      "des": 11,
+      "photo": "rep-square",
+      "z": [
+        1.02,
+        1.14
+      ],
+      "pos": "53% 50%",
+      "assombrir": 0.7,
+      "credit": "Archives · Place de la République · François de Dijon · CC BY-SA 3.0"
+    },
+    {
+      "des": 16,
+      "photo": "manif-drapeau",
+      "z": [
+        1.03,
+        1.15
+      ],
+      "pos": "50% 50%",
+      "assombrir": 0.7,
+      "credit": "Archives · Dijon, 6 octobre · Sonar"
+    },
+    {
+      "des": 21,
+      "photo": "rep-jets",
+      "z": [
+        1.02,
+        1.12
+      ],
+      "pos": "50% 50%",
+      "assombrir": 0.7,
+      "credit": "Archives · Place de la République · François de Dijon · CC BY-SA 3.0"
+    },
+    {
+      "des": 27,
+      "photo": "rep-square",
+      "z": [
+        1.1,
+        1.0
+      ],
+      "pos": "43% 50%",
+      "assombrir": 0.7,
+      "credit": "Archives · Place de la République · François de Dijon · CC BY-SA 3.0"
+    },
+    {
+      "des": 31,
+      "photo": "liberation",
+      "z": [
+        1.01,
+        1.12
+      ],
+      "pos": "50% 50%",
+      "assombrir": 0.7,
+      "credit": "Archives · Place de la Libération · Benjamin Smith · CC BY-SA 4.0"
+    },
+    {
+      "des": 35,
+      "photo": "bhv-pierre",
+      "z": [
+        1,
+        1.1
+      ],
+      "pos": "49% 50%",
+      "assombrir": 0.7,
+      "credit": "Archives · Façade du BHV · Benjamin Smith · CC BY-SA 4.0"
+    },
+    {
+      "des": 40,
+      "photo": "bhv-interieur",
+      "z": [
+        1.05,
+        1.15
+      ],
+      "pos": "45% 50%",
+      "assombrir": 0.7,
+      "credit": "Archives · Intérieur du magasin · Twibo2 · CC BY-SA 4.0"
+    },
+    {
+      "des": 45,
+      "photo": "bhv-angle",
+      "z": [
+        1.09,
+        1.01
+      ],
+      "pos": "56% 55%",
+      "assombrir": 0.7,
+      "credit": "Archives · Intérieur du magasin · Twibo2 · CC0"
+    },
+    {
+      "des": 50,
+      "photo": "bhv-interieur",
+      "z": [
+        1.16,
+        1.04
+      ],
+      "pos": "35% 48%",
+      "assombrir": 0.7,
+      "credit": "Archives · Intérieur du magasin · Twibo2 · CC BY-SA 4.0"
+    },
+    {
+      "des": 52,
+      "photo": "parc-1",
+      "z": [
+        1.03,
+        1.12
+      ],
+      "pos": "50% 50%",
+      "assombrir": 0.7,
+      "credit": "Archives · Parc de la Colombière · GO69 · CC BY-SA 4.0"
+    },
+    {
+      "des": 56,
+      "photo": "parc-allee",
+      "z": [
+        1.03,
+        1.12
+      ],
+      "pos": "71% 50%",
+      "assombrir": 0.7,
+      "credit": "Archives · Parc de la Colombière · Chabe01 · CC BY-SA 4.0"
+    },
+    {
+      "des": 60,
+      "photo": "parc-1",
+      "z": [
+        1.13,
+        1.03
+      ],
+      "pos": "52% 50%",
+      "assombrir": 0.7,
+      "credit": "Archives · Parc de la Colombière · GO69 · CC BY-SA 4.0"
+    },
+    {
+      "des": 64,
+      "photo": "junon-cesi",
+      "z": [
+        1.0,
+        1.06
+      ],
+      "pos": "50% 34%",
+      "assombrir": 0.7,
+      "credit": "Illustration · Modèle conservé à Rome · Sailko · CC BY 3.0",
+      "contient": true
+    },
+    {
+      "des": 69,
+      "photo": "rep-jets",
+      "z": [
+        1.05,
+        1.13
+      ],
+      "pos": "50% 50%",
+      "assombrir": 0.7,
+      "credit": "Archives · Place de la République · François de Dijon · CC BY-SA 3.0"
+    },
+    {
+      "des": 74,
+      "photo": "manif-drapeau",
+      "z": [
+        1.04,
+        1.15
+      ],
+      "pos": "50% 50%",
+      "assombrir": 0.7,
+      "credit": "Archives · Dijon, 6 octobre · Sonar"
+    },
+    {
+      "des": 78,
+      "photo": "liberation",
+      "z": [
+        1.02,
+        1.11
+      ],
+      "pos": "50% 50%",
+      "assombrir": 0.7,
+      "credit": "Archives · Place de la Libération · Benjamin Smith · CC BY-SA 4.0"
+    }
+  ],
+  "motions": [
+    {
+      "type": "logo",
+      "de": 7,
+      "a": 11,
+      "mot_t": 8,
+      "texte": "On vous<br>explique <em>tout !</em>"
+    },
+    {
+      "type": "lieu",
+      "de": 11,
+      "a": 20,
+      "date": "1/3",
+      "lieu": "Place de la République",
+      "y": 414
+    },
+    {
+      "type": "compteur",
+      "de": 24,
+      "a": 28,
+      "n": 250,
+      "y": 825,
+      "label": "SELON LA PRÉFECTURE",
+      "chips": [
+        [
+          26,
+          "MANIFESTANTS"
+        ]
+      ]
+    },
+    {
+      "type": "tampon",
+      "de": 31,
+      "a": 35,
+      "texte": "ACCÈS BLOQUÉ",
+      "taille": 88,
+      "y": 900,
+      "style": "rouge",
+      "rot": -5
+    },
+    {
+      "type": "lieu",
+      "de": 35,
+      "a": 45,
+      "date": "2/3",
+      "lieu": "BHV · Rue de la Liberté",
+      "y": 414,
+      "lignes": [
+        [
+          42,
+          "En janvier"
+        ]
+      ]
+    },
+    {
+      "type": "tampon",
+      "de": 47,
+      "a": 50,
+      "texte": "SOUS-SOL",
+      "taille": 100,
+      "y": 1010,
+      "style": "rouge",
+      "rot": -5
+    },
+    {
+      "type": "tampon",
+      "de": 50,
+      "a": 52,
+      "texte": "3ᵉ ÉTAGE",
+      "taille": 112,
+      "y": 765,
+      "style": "jaune",
+      "rot": 5
+    },
+    {
+      "type": "lieu",
+      "de": 52,
+      "a": 60,
+      "date": "3/3",
+      "lieu": "Parc de la Colombière",
+      "y": 414
+    },
+    {
+      "type": "tampon",
+      "de": 61,
+      "a": 64,
+      "texte": "SOUS BÂCHE",
+      "taille": 95,
+      "y": 925,
+      "style": "jaune",
+      "rot": -5
+    },
+    {
+      "type": "tampon",
+      "de": 65,
+      "a": 69,
+      "texte": "NETTOYAGE",
+      "taille": 104,
+      "y": 925,
+      "style": "rouge",
+      "rot": 4
+    },
+    {
+      "type": "sondage",
+      "de": 69,
+      "a": null,
+      "q": "Bloquer le cortège ?",
+      "A": "Oui, justifié",
+      "B": "Laisser défiler",
+      "cta": "Dis-le en commentaire.",
+      "mot_a": 72,
+      "mot_b": 75,
+      "mot_c": 78
+    }
+  ],
+  "affiche": [
+    [
+      24,
+      26,
+      "250"
+    ],
+    [
+      36,
+      36,
+      "Shein"
+    ],
+    [
+      40,
+      40,
+      "BHV."
+    ],
+    [
+      51,
+      51,
+      "3ᵉ."
+    ]
+  ],
+  "sfx": [
+    [
+      "bam",
+      0,
+      0.0,
+      0.34
+    ],
+    [
+      "bam",
+      1,
+      0.0,
+      0.34
+    ],
+    [
+      "bam",
+      5,
+      0.0,
+      0.34
+    ],
+    [
+      "bam",
+      11,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      20,
+      0.0,
+      0.3
+    ],
+    [
+      "bam",
+      24,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      31,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      35,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      42,
+      0.0,
+      0.3
+    ],
+    [
+      "bam",
+      47,
+      0.0,
+      0.3
+    ],
+    [
+      "bam",
+      51,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      52,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      59,
+      0.0,
+      0.3
+    ],
+    [
+      "bam",
+      61,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      65,
+      0.0,
+      0.4
+    ],
+    [
+      "whoosh",
+      7,
+      -0.16,
+      0.25
+    ]
+  ],
+  "flashs": [
+    [
+      0,
+      0.18
+    ],
+    [
+      1,
+      0.35
+    ],
+    [
+      5,
+      0.35
+    ],
+    [
+      11,
+      0.35
+    ],
+    [
+      20,
+      0.23
+    ],
+    [
+      24,
+      0.35
+    ],
+    [
+      31,
+      0.35
+    ],
+    [
+      35,
+      0.35
+    ],
+    [
+      42,
+      0.23
+    ],
+    [
+      47,
+      0.23
+    ],
+    [
+      51,
+      0.35
+    ],
+    [
+      52,
+      0.35
+    ],
+    [
+      59,
+      0.23
+    ],
+    [
+      61,
+      0.35
+    ],
+    [
+      65,
+      0.35
+    ]
+  ],
+  "secousses": [
+    [
+      0,
+      9
+    ],
+    [
+      1,
+      13
+    ],
+    [
+      4,
+      9
+    ],
+    [
+      5,
+      13
+    ],
+    [
+      11,
+      14
+    ],
+    [
+      24,
+      9
+    ],
+    [
+      31,
+      11
+    ],
+    [
+      35,
+      14
+    ],
+    [
+      51,
+      8
+    ],
+    [
+      52,
+      14
+    ],
+    [
+      61,
+      11
+    ],
+    [
+      65,
+      8
+    ]
+  ],
+  "chip": "Récap du soir · Dijon",
+  "chip_de": 11,
+  "source": "ICI Bourgogne · Le Bien Public",
+  "source_de": 11,
+  "source_a": 69
+}

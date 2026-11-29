@@ -74,5 +74,48 @@
    "toison-cc"
   ],
   "post": 7
+ },
+ {
+  "date": "2026-11-29",
+  "creneau": "soir",
+  "ville": "Dijon",
+  "hook_type": "contraste",
+  "sujets": [
+   "Manifestation contre la vie chère du 28 novembre à Dijon",
+   "Shein change d’étage au BHV de Dijon",
+   "Nettoyage de la statue de Junon au parc de la Colombière"
+  ],
+  "liens": [
+   "https://www.ici.fr/bourgogne-franche-comte/cote-d-or-21/dijon/acte-vii-du-mouvement-contre-la-vie-chere-250-manifestants-a-dijon-selon-la-prefecture-une-mobilisation-dans-le-calme-3527018?at_medium=lien_RSS&at_locale=19",
+   "https://www.ici.fr/emissions/l-info-d-ici-ici-bourgogne/on-a-trop-souffert-on-attend-une-vraie-reprise-a-dijon-le-grand-magasin-bhv-veut-seduire-les-consommateurs-7673729?at_medium=lien_RSS&at_locale=19",
+   "https://www.bienpublic.com/culture-loisirs/2026/11/29/recouverte-d-une-bache-la-statue-du-parc-de-la-colombiere-va-retrouver-de-l-eclat"
+  ],
+  "photos": [
+   "rep-jets",
+   "manif-9220",
+   "liberation"
+  ],
+  "post": 12
+ },
+ {
+  "date": "2026-11-29",
+  "creneau": "soir",
+  "ville": "Lyon",
+  "hook_type": "chiffre",
+  "sujets": [
+   "Tirs lors d’un chantier place Gabriel-Péri à la Guillotière",
+   "Marche du 28 novembre contre les violences faites aux femmes à Lyon",
+   "Travaux du métro D et bus relais entre Bellecour et Gare de Vénissieux"
+  ],
+  "liens": [
+   "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/rhone/lyon/cinq-impacts-de-balle-sur-le-camion-des-egoutiers-de-la-metropole-de-lyon-pris-dans-des-tirs-a-la-guillotiere-3457637.html",
+   "https://www.lyoncapitale.fr/actualite/manifestation-a-lyon-6-000-manifestants-defilent-dans-les-rues-entre-revendications-feministes-et-sociales",
+   "https://www.lyonmag.com/article/155169/metro-d-quatre-soirees-de-circulation-reduite-des-bus-relais-vers-venissieux"
+  ],
+  "photos": [
+   "seq-gyro",
+   "metro-vieuxlyon"
+  ],
+  "post": 13
  }
 ]
