@@ -1,0 +1,750 @@
+{
+  "titre": "Sonar Dijon · 1er décembre 2026 · Appel à la grève, Bleus, eau",
+  "gabarit": "gabarit-v4.html",
+  "couleur": "#F2C230",
+  "prise": "son/prise1",
+  "texte": "texte.txt",
+  "blanc_max": 0.2,
+  "blancs": {
+    "0": 0.08,
+    "1": 0.08,
+    "2": 0.08,
+    "3": 0.08,
+    "4": 0.08,
+    "5": 0.08,
+    "6": 0.08,
+    "7": 0.08,
+    "8": 0.1,
+    "12": 0.15
+  },
+  "fondu_boucle": 0.5,
+  "blocs": {
+    "hook": 0,
+    "logo": 9,
+    "info_1": 13,
+    "info_2": 36,
+    "info_3": 53,
+    "question": 73
+  },
+  "affiche": [
+    [
+      43,
+      44,
+      "3 prolongations."
+    ],
+    [
+      68,
+      69,
+      "20 h"
+    ]
+  ],
+  "sans_st": [
+    [
+      0,
+      13
+    ],
+    [
+      68,
+      73
+    ],
+    [
+      73,
+      null
+    ]
+  ],
+  "kine": [
+    {
+      "de": 0,
+      "a": 4,
+      "top": 395,
+      "lignes": [
+        [
+          0,
+          "<em>GRÈVE</em>",
+          220
+        ],
+        [
+          1,
+          "POUR LES",
+          115
+        ],
+        [
+          3,
+          "<em>SALAIRES !</em>",
+          152
+        ]
+      ]
+    },
+    {
+      "de": 4,
+      "a": 9,
+      "top": 410,
+      "lignes": [
+        [
+          4,
+          "QUI ÉTAIT",
+          128
+        ],
+        [
+          6,
+          "APPELÉ À",
+          128
+        ],
+        [
+          8,
+          "<em>MANIFESTER ?</em>",
+          101
+        ]
+      ]
+    }
+  ],
+  "plans": [
+    {
+      "des": 0,
+      "seq": {
+        "dossier": "seq-drapeaux",
+        "n": 30,
+        "fps": 24,
+        "boucle": true
+      },
+      "z": [
+        1.0,
+        1.06
+      ],
+      "assombrir": 0.8,
+      "credit": "Archives · Paris, déc. 2019 · Jeanne Menjoulet · CC BY 2.0"
+    },
+    {
+      "des": 2,
+      "seq": {
+        "dossier": "seq-cortege",
+        "n": 30,
+        "fps": 24,
+        "boucle": true
+      },
+      "z": [
+        1.0,
+        1.06
+      ],
+      "assombrir": 0.8,
+      "credit": "Archives · Paris, déc. 2019 · Jeanne Menjoulet · CC BY 2.0"
+    },
+    {
+      "des": 3,
+      "photo": "liberation-arcades",
+      "z": [
+        1.04,
+        1.14
+      ],
+      "pos": "2% 54%",
+      "assombrir": 0.8,
+      "credit": "Place de la Libération · Benjamin Smith · CC BY-SA 4.0",
+      "decal": 0.19
+    },
+    {
+      "des": 4,
+      "photo": "liberation-vauban",
+      "z": [
+        1.16,
+        1.32
+      ],
+      "pos": "53% 50%",
+      "assombrir": 0.8,
+      "credit": "Place de la Libération · Romainbehar · CC0"
+    },
+    {
+      "des": 6,
+      "seq": {
+        "dossier": "seq-cortege",
+        "n": 30,
+        "fps": 24,
+        "boucle": true
+      },
+      "z": [
+        1.09,
+        1.18
+      ],
+      "assombrir": 0.8,
+      "credit": "Archives · Paris, déc. 2019 · Jeanne Menjoulet · CC BY 2.0"
+    },
+    {
+      "des": 8,
+      "photo": "place-wilson",
+      "z": [
+        1.02,
+        1.18
+      ],
+      "pos": "42% 45%",
+      "assombrir": 0.8,
+      "credit": "Place Wilson · GO69 · CC BY-SA 4.0"
+    },
+    {
+      "des": 9
+    },
+    {
+      "des": 13,
+      "photo": "liberation-vauban",
+      "z": [
+        1.0,
+        1.19
+      ],
+      "pos": "48% 50%",
+      "assombrir": 0.62,
+      "credit": "Place de la Libération · Romainbehar · CC0"
+    },
+    {
+      "des": 17,
+      "photo": "liberte",
+      "z": [
+        1.06,
+        1.22
+      ],
+      "pos": "28% 55%",
+      "assombrir": 0.62,
+      "credit": "Rue de la Liberté, Dijon · Photo Benjamin Smith · CC BY-SA 4.0"
+    },
+    {
+      "des": 22,
+      "photo": "godrans",
+      "z": [
+        1.0,
+        1.13
+      ],
+      "pos": "56% 50%",
+      "assombrir": 0.62,
+      "credit": "Rue des Godrans · François de Dijon · CC BY-SA 4.0"
+    },
+    {
+      "des": 26,
+      "photo": "liberation-arcades",
+      "z": [
+        1.03,
+        1.22
+      ],
+      "pos": "2% 54%",
+      "assombrir": 0.62,
+      "credit": "Place de la Libération · Benjamin Smith · CC BY-SA 4.0"
+    },
+    {
+      "des": 30,
+      "photo": "place-wilson",
+      "z": [
+        1.04,
+        1.18
+      ],
+      "pos": "47% 55%",
+      "assombrir": 0.62,
+      "credit": "Place Wilson · GO69 · CC BY-SA 4.0"
+    },
+    {
+      "des": 36,
+      "photo": "palais-1",
+      "z": [
+        1.02,
+        1.16
+      ],
+      "pos": "46% 52%",
+      "assombrir": 0.62,
+      "credit": "Palais des sports Jean-Michel-Geoffroy · Photo François de Dijon · CC BY-SA 3.0"
+    },
+    {
+      "des": 40,
+      "photo": "basket-filet",
+      "z": [
+        1.05,
+        1.19
+      ],
+      "pos": "55% 20%",
+      "assombrir": 0.62,
+      "credit": "Illustration · Panier · Ildar Sagdejev · CC BY-SA 4.0"
+    },
+    {
+      "des": 45,
+      "photo": "palais-2",
+      "z": [
+        1.13,
+        1.28
+      ],
+      "pos": "45% 55%",
+      "assombrir": 0.62,
+      "credit": "Palais des sports Jean-Michel-Geoffroy · Photo François de Dijon · CC BY-SA 3.0"
+    },
+    {
+      "des": 49,
+      "photo": "palais-1",
+      "z": [
+        1.35,
+        1.56
+      ],
+      "pos": "78% 30%",
+      "assombrir": 0.62,
+      "credit": "Palais des sports Jean-Michel-Geoffroy · Photo François de Dijon · CC BY-SA 3.0"
+    },
+    {
+      "des": 53,
+      "photo": "eau-ruisseau",
+      "z": [
+        1.01,
+        1.18
+      ],
+      "pos": "49% 50%",
+      "assombrir": 0.62,
+      "credit": "Illustration · Luis nunes alberto · CC BY-SA 4.0"
+    },
+    {
+      "des": 57,
+      "photo": "champ-ble",
+      "z": [
+        1.03,
+        1.17
+      ],
+      "pos": "60% 55%",
+      "assombrir": 0.62,
+      "credit": "Illustration · Champ de blé · Teknad · CC0"
+    },
+    {
+      "des": 62,
+      "photo": "eau-robinet",
+      "z": [
+        1.0,
+        1.18
+      ],
+      "pos": "61% 14%",
+      "assombrir": 0.62,
+      "credit": "Illustration · Mateusz Konieczny · CC0"
+    },
+    {
+      "des": 68,
+      "photo": "eau-goutte",
+      "z": [
+        1.03,
+        1.19
+      ],
+      "pos": "50% 56%",
+      "assombrir": 0.62,
+      "credit": "Illustration · Luis nunes alberto · CC BY-SA 4.0"
+    },
+    {
+      "des": 73,
+      "photo": "liberation-arcades",
+      "z": [
+        1.02,
+        1.19
+      ],
+      "pos": "2% 54%",
+      "assombrir": 0.62,
+      "credit": "Place de la Libération · Benjamin Smith · CC BY-SA 4.0"
+    },
+    {
+      "des": 77,
+      "seq": {
+        "dossier": "seq-drapeaux",
+        "n": 30,
+        "fps": 24,
+        "boucle": true
+      },
+      "z": [
+        1.0,
+        1.06
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Paris, déc. 2019 · Jeanne Menjoulet · CC BY 2.0"
+    },
+    {
+      "des": 81,
+      "photo": "liberation-vauban",
+      "z": [
+        1.0,
+        1.16
+      ],
+      "pos": "53% 52%",
+      "assombrir": 0.62,
+      "credit": "Place de la Libération · Romainbehar · CC0"
+    }
+  ],
+  "motions": [
+    {
+      "type": "logo",
+      "de": 9,
+      "a": 13,
+      "texte": "On vous explique<br><em>tout !</em>",
+      "mot_t": 10
+    },
+    {
+      "type": "lieu",
+      "de": 13,
+      "a": 21,
+      "y": 430,
+      "date": "1/3",
+      "lieu": "Centre-ville de Dijon"
+    },
+    {
+      "type": "tampon",
+      "de": 16,
+      "a": 22,
+      "texte": "PUBLIC ET PRIVÉ",
+      "y": 1000,
+      "rot": -5,
+      "taille": 100,
+      "style": "jaune"
+    },
+    {
+      "type": "tampon",
+      "de": 23,
+      "a": 30,
+      "texte": "DÉPART PRÉVU À 14 H",
+      "y": 1000,
+      "rot": 4,
+      "taille": 82,
+      "style": "rouge"
+    },
+    {
+      "type": "tampon",
+      "de": 30,
+      "a": 36,
+      "texte": "RETRAITES AUSSI",
+      "y": 1000,
+      "rot": -5,
+      "taille": 105,
+      "style": "jaune"
+    },
+    {
+      "type": "lieu",
+      "de": 36,
+      "a": 41,
+      "y": 430,
+      "date": "2/3",
+      "lieu": "Palais des sports"
+    },
+    {
+      "type": "score",
+      "de": 39,
+      "a": 45,
+      "y": 850,
+      "g": [
+        "FRANCE",
+        130
+      ],
+      "d": [
+        "SUÈDE",
+        126
+      ],
+      "mot_fin": 43,
+      "verdict": "VICTOIRE"
+    },
+    {
+      "type": "tampon",
+      "de": 47,
+      "a": 53,
+      "texte": "SALLE COMBLE",
+      "y": 1000,
+      "rot": -5,
+      "taille": 115,
+      "style": "jaune"
+    },
+    {
+      "type": "lieu",
+      "de": 53,
+      "a": 60,
+      "y": 430,
+      "date": "3/3",
+      "lieu": "Jeudi 3 décembre"
+    },
+    {
+      "type": "tampon",
+      "de": 58,
+      "a": 66,
+      "texte": "NITRATES AGRICOLES",
+      "y": 1000,
+      "rot": -5,
+      "taille": 86,
+      "style": "rouge"
+    },
+    {
+      "type": "tampon",
+      "de": 68,
+      "a": 73,
+      "texte": "20 H · INSTITUT AGRO",
+      "y": 1000,
+      "rot": -5,
+      "taille": 78,
+      "style": "jaune"
+    },
+    {
+      "type": "sondage",
+      "de": 73,
+      "a": null,
+      "q": "Tu ferais grève ?",
+      "A": "Oui, je ferais grève",
+      "B": "Non, pas moi",
+      "cta": "Dis-le en commentaire",
+      "mot_a": 75,
+      "mot_b": 79,
+      "mot_c": 81
+    }
+  ],
+  "sfx": [
+    [
+      "bam",
+      0,
+      0.0,
+      0.33
+    ],
+    [
+      "bam",
+      3,
+      0.0,
+      0.33
+    ],
+    [
+      "bam",
+      9,
+      0.0,
+      0.48
+    ],
+    [
+      "bam",
+      13,
+      0.0,
+      0.33
+    ],
+    [
+      "bam",
+      14,
+      0.0,
+      0.33
+    ],
+    [
+      "bam",
+      16,
+      0.0,
+      0.33
+    ],
+    [
+      "bam",
+      23,
+      0.0,
+      0.33
+    ],
+    [
+      "bam",
+      26,
+      0.0,
+      0.33
+    ],
+    [
+      "bam",
+      30,
+      0.0,
+      0.33
+    ],
+    [
+      "bam",
+      36,
+      0.0,
+      0.33
+    ],
+    [
+      "bam",
+      39,
+      0.0,
+      0.33
+    ],
+    [
+      "bam",
+      43,
+      0.0,
+      0.33
+    ],
+    [
+      "bam",
+      46,
+      0.0,
+      0.33
+    ],
+    [
+      "bam",
+      53,
+      0.0,
+      0.33
+    ],
+    [
+      "bam",
+      54,
+      0.0,
+      0.33
+    ],
+    [
+      "bam",
+      60,
+      0.0,
+      0.33
+    ],
+    [
+      "bam",
+      68,
+      0.0,
+      0.33
+    ],
+    [
+      "bam",
+      71,
+      0.0,
+      0.33
+    ],
+    [
+      "bam",
+      73,
+      0.0,
+      0.33
+    ],
+    [
+      "whoosh",
+      9,
+      -0.16,
+      0.25
+    ]
+  ],
+  "flashs": [
+    [
+      3,
+      0.33
+    ],
+    [
+      9,
+      0.54
+    ],
+    [
+      13,
+      0.54
+    ],
+    [
+      14,
+      0.33
+    ],
+    [
+      16,
+      0.33
+    ],
+    [
+      23,
+      0.33
+    ],
+    [
+      26,
+      0.33
+    ],
+    [
+      30,
+      0.33
+    ],
+    [
+      36,
+      0.54
+    ],
+    [
+      39,
+      0.33
+    ],
+    [
+      43,
+      0.33
+    ],
+    [
+      46,
+      0.33
+    ],
+    [
+      53,
+      0.54
+    ],
+    [
+      54,
+      0.33
+    ],
+    [
+      60,
+      0.33
+    ],
+    [
+      68,
+      0.33
+    ],
+    [
+      71,
+      0.33
+    ],
+    [
+      73,
+      0.33
+    ]
+  ],
+  "secousses": [
+    [
+      0,
+      8
+    ],
+    [
+      3,
+      8
+    ],
+    [
+      4,
+      8
+    ],
+    [
+      9,
+      8
+    ],
+    [
+      13,
+      8
+    ],
+    [
+      16,
+      8
+    ],
+    [
+      23,
+      8
+    ],
+    [
+      26,
+      8
+    ],
+    [
+      36,
+      8
+    ],
+    [
+      39,
+      8
+    ],
+    [
+      43,
+      8
+    ],
+    [
+      53,
+      8
+    ],
+    [
+      60,
+      8
+    ],
+    [
+      68,
+      8
+    ],
+    [
+      73,
+      8
+    ]
+  ],
+  "gyro": [],
+  "chip": "Récap du soir · Dijon",
+  "chip_de": 13,
+  "source": "Le Bien Public · ICI Bourgogne",
+  "source_de": 13,
+  "source_a": 21
+}

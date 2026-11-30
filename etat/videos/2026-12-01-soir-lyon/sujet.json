@@ -1,0 +1,732 @@
+{
+  "titre": "Sonar Lyon · Récap du soir · 1er décembre 2026",
+  "gabarit": "gabarit-v4.html",
+  "couleur": "#E2336B",
+  "prise": "son/prise1",
+  "texte": "texte.txt",
+  "blanc_max": 0.2,
+  "blancs": {
+    "0": 0.045,
+    "7": 0.12,
+    "11": 0.1,
+    "12": 0.08,
+    "35": 0.12,
+    "36": 0.12,
+    "57": 0.12,
+    "58": 0.12
+  },
+  "fondu_boucle": 0.5,
+  "blocs": {
+    "hook": 0,
+    "logo": 8,
+    "info_1": 12,
+    "info_2": 36,
+    "info_3": 58,
+    "question": 75
+  },
+  "kine": [
+    {
+      "de": 0,
+      "a": 3,
+      "top": 348,
+      "lignes": [
+        [
+          0,
+          "<em>STOP !</em>",
+          232
+        ],
+        [
+          1,
+          "MÉTRO",
+          160
+        ],
+        [
+          2,
+          "GRATUIT",
+          160
+        ]
+      ]
+    },
+    {
+      "de": 3,
+      "a": 8,
+      "top": 350,
+      "lignes": [
+        [
+          3,
+          "POUR LA",
+          117
+        ],
+        [
+          5,
+          "<em>FÊTE</em>",
+          205
+        ],
+        [
+          6,
+          "DES LUMIÈRES !",
+          110
+        ]
+      ]
+    }
+  ],
+  "sans_st": [
+    [
+      0,
+      12
+    ],
+    [
+      13,
+      16
+    ],
+    [
+      23,
+      28
+    ],
+    [
+      40,
+      46
+    ],
+    [
+      73,
+      75
+    ],
+    [
+      75,
+      null
+    ]
+  ],
+  "affiche": [
+    [
+      14,
+      15,
+      "8 décembre,"
+    ],
+    [
+      26,
+      27,
+      "16 h."
+    ],
+    [
+      40,
+      42,
+      "2 000 €"
+    ],
+    [
+      73,
+      74,
+      "19 décembre."
+    ]
+  ],
+  "plans": [
+    {
+      "des": 0,
+      "seq": {
+        "dossier": "seq-metro-arrivee",
+        "n": 36,
+        "fps": 30,
+        "boucle": true
+      },
+      "z": [
+        1.0,
+        1.05
+      ],
+      "assombrir": 0.97,
+      "credit": "Archives · Métro D, Guillotière · Prométhée33 · CC BY-SA 3.0"
+    },
+    {
+      "des": 1,
+      "seq": {
+        "dossier": "seq-metro-rame",
+        "n": 60,
+        "fps": 30,
+        "boucle": true
+      },
+      "z": [
+        1.0,
+        1.05
+      ],
+      "assombrir": 0.88,
+      "credit": "Archives · Métro D, Guillotière · Prométhée33 · CC BY-SA 3.0"
+    },
+    {
+      "des": 2,
+      "photo": "metro-vieuxlyon",
+      "pos": "55% 50%",
+      "z": [
+        1.02,
+        1.1
+      ],
+      "assombrir": 0.86,
+      "credit": "Illustration · Vieux Lyon · MathiasTCL · CC BY-SA 4.0"
+    },
+    {
+      "des": 3,
+      "photo": "fete-6",
+      "pos": "43% 50%",
+      "z": [
+        1,
+        1.15
+      ],
+      "assombrir": 0.85,
+      "credit": "Archives · Fête des Lumières 2025 · Photo Corentin Eustacchi · CC BY-SA 4.0"
+    },
+    {
+      "des": 5,
+      "photo": "fete-1",
+      "pos": "45% 40%",
+      "z": [
+        1,
+        1.15
+      ],
+      "assombrir": 0.88,
+      "credit": "Archives · Fête des Lumières 2025 · Photo Corentin Eustacchi · CC BY-SA 4.0"
+    },
+    {
+      "des": 7,
+      "photo": "fete-6",
+      "pos": "67% 52%",
+      "z": [
+        1.06,
+        1.2
+      ],
+      "assombrir": 0.86,
+      "credit": "Archives · Fête des Lumières 2025 · Photo Corentin Eustacchi · CC BY-SA 4.0"
+    },
+    {
+      "des": 8
+    },
+    {
+      "des": 12,
+      "seq": {
+        "dossier": "seq-metro-rame",
+        "n": 60,
+        "fps": 30,
+        "boucle": true
+      },
+      "z": [
+        1.0,
+        1.05
+      ],
+      "assombrir": 0.72,
+      "credit": "Archives · Métro D, Guillotière · Prométhée33 · CC BY-SA 3.0"
+    },
+    {
+      "des": 16,
+      "photo": "metro-vieuxlyon",
+      "pos": "57% 50%",
+      "z": [
+        1.0,
+        1.12
+      ],
+      "assombrir": 0.72,
+      "credit": "Illustration · Vieux Lyon · MathiasTCL · CC BY-SA 4.0"
+    },
+    {
+      "des": 21,
+      "photo": "metro-bellecour",
+      "pos": "61% 45%",
+      "z": [
+        1.0,
+        1.12
+      ],
+      "assombrir": 0.72,
+      "credit": "Illustration · Bellecour · Chabe01 · CC BY-SA 4.0"
+    },
+    {
+      "des": 26,
+      "seq": {
+        "dossier": "seq-metro-arrivee",
+        "n": 36,
+        "fps": 30,
+        "boucle": true
+      },
+      "z": [
+        1.0,
+        1.05
+      ],
+      "assombrir": 0.72,
+      "credit": "Archives · Métro D, Guillotière · Prométhée33 · CC BY-SA 3.0"
+    },
+    {
+      "des": 29,
+      "photo": "metro-partdieu",
+      "pos": "57% 50%",
+      "z": [
+        1.0,
+        1.12
+      ],
+      "assombrir": 0.72,
+      "credit": "Illustration · Part-Dieu · Occitandu34 · Domaine public"
+    },
+    {
+      "des": 34,
+      "photo": "fete-6",
+      "pos": "56% 50%",
+      "z": [
+        1.0,
+        1.12
+      ],
+      "assombrir": 0.72,
+      "credit": "Archives · Fête des Lumières 2025 · Photo Corentin Eustacchi · CC BY-SA 4.0"
+    },
+    {
+      "des": 36,
+      "photo": "rue-tete-vauban",
+      "pos": "60% 45%",
+      "z": [
+        1.0,
+        1.12
+      ],
+      "assombrir": 0.72,
+      "credit": "Illustration · Angle rue Vauban · Benoît Prieur · CC0"
+    },
+    {
+      "des": 40,
+      "photo": "justice-salle",
+      "pos": "43% 50%",
+      "z": [
+        1.0,
+        1.12
+      ],
+      "assombrir": 0.72,
+      "credit": "Illustration · Tribunal judiciaire de Lyon · Tribunal lyon · CC0"
+    },
+    {
+      "des": 46,
+      "photo": "rue-tete-or",
+      "pos": "42% 46%",
+      "z": [
+        1,
+        1.19
+      ],
+      "assombrir": 0.72,
+      "credit": "Illustration · Rue Tête-d’Or · Romainbehar · CC0"
+    },
+    {
+      "des": 51,
+      "photo": "rue-tete-vue",
+      "pos": "40% 50%",
+      "z": [
+        1.08,
+        1.24
+      ],
+      "assombrir": 0.72,
+      "credit": "Illustration · Rue Tête-d’Or · Benoît Prieur · CC0"
+    },
+    {
+      "des": 55,
+      "photo": "rue-tete-vauban",
+      "pos": "37% 45%",
+      "z": [
+        1.14,
+        1.29
+      ],
+      "assombrir": 0.72,
+      "credit": "Illustration · Angle rue Vauban · Benoît Prieur · CC0"
+    },
+    {
+      "des": 58,
+      "photo": "stade-match",
+      "pos": "39% 50%",
+      "z": [
+        1.0,
+        1.12
+      ],
+      "assombrir": 0.72,
+      "credit": "Archives · Groupama Stadium · Chabe01 · CC BY-SA 4.0"
+    },
+    {
+      "des": 62,
+      "photo": "parc-ol",
+      "pos": "56% 50%",
+      "z": [
+        1.0,
+        1.12
+      ],
+      "assombrir": 0.72,
+      "credit": "Archives · Groupama Stadium · Zakarie Faibis · CC BY-SA 4.0"
+    },
+    {
+      "des": 67,
+      "photo": "stade-ol",
+      "pos": "51% 50%",
+      "z": [
+        1,
+        1.14
+      ],
+      "assombrir": 0.72,
+      "credit": "Archives · Groupama Stadium · Zakarie Faibis · CC BY-SA 4.0"
+    },
+    {
+      "des": 73,
+      "photo": "stade-match",
+      "pos": "62% 54%",
+      "z": [
+        1.13,
+        1.23
+      ],
+      "assombrir": 0.72,
+      "credit": "Archives · Groupama Stadium · Chabe01 · CC BY-SA 4.0"
+    },
+    {
+      "des": 75,
+      "seq": {
+        "dossier": "seq-metro-rame",
+        "n": 60,
+        "fps": 30,
+        "boucle": true
+      },
+      "z": [
+        1.0,
+        1.05
+      ],
+      "assombrir": 0.75,
+      "credit": "Archives · Métro D, Guillotière · Prométhée33 · CC BY-SA 3.0"
+    },
+    {
+      "des": 79,
+      "photo": "fete-6",
+      "pos": "42% 46%",
+      "z": [
+        1.0,
+        1.12
+      ],
+      "assombrir": 0.72,
+      "credit": "Archives · Fête des Lumières 2025 · Photo Corentin Eustacchi · CC BY-SA 4.0"
+    },
+    {
+      "des": 83,
+      "photo": "fete-1",
+      "pos": "45% 38%",
+      "z": [
+        1.0,
+        1.12
+      ],
+      "assombrir": 0.72,
+      "credit": "Archives · Fête des Lumières 2025 · Photo Corentin Eustacchi · CC BY-SA 4.0"
+    },
+    {
+      "des": 87,
+      "photo": "metro-vieuxlyon",
+      "pos": "57% 50%",
+      "z": [
+        1.0,
+        1.12
+      ],
+      "assombrir": 0.72,
+      "credit": "Illustration · Vieux Lyon · MathiasTCL · CC BY-SA 4.0"
+    }
+  ],
+  "motions": [
+    {
+      "type": "logo",
+      "de": 8,
+      "a": 12,
+      "texte": "On vous explique <em>tout !</em>",
+      "mot_t": 9
+    },
+    {
+      "type": "lieu",
+      "de": 12,
+      "a": 17,
+      "y": 400,
+      "date": "1/3",
+      "lieu": "TCL · Fête des Lumières"
+    },
+    {
+      "type": "tampon",
+      "de": 13,
+      "a": 16,
+      "texte": "MARDI 8 DÉCEMBRE",
+      "y": 990,
+      "rot": -5,
+      "taille": 72
+    },
+    {
+      "type": "tampon",
+      "de": 23,
+      "a": 28,
+      "texte": "DÈS 16 H",
+      "y": 990,
+      "rot": -5,
+      "taille": 122,
+      "style": "jaune"
+    },
+    {
+      "type": "ligne",
+      "de": 28,
+      "a": 36,
+      "y": 930,
+      "nom": "TCL",
+      "titre": "Métros renforcés",
+      "arret": "LIGNES A · B · D",
+      "couleur": "#E2336B"
+    },
+    {
+      "type": "lieu",
+      "de": 36,
+      "a": 40,
+      "y": 400,
+      "date": "2/3",
+      "lieu": "Rue Tête-d’Or · Lyon 6e"
+    },
+    {
+      "type": "compteur",
+      "de": 40,
+      "a": 46,
+      "y": 850,
+      "n": 2000,
+      "label": "euros de frais de justice"
+    },
+    {
+      "type": "tampon",
+      "de": 50,
+      "a": 54,
+      "texte": "DEVANTURE VERTE",
+      "y": 990,
+      "rot": -5,
+      "taille": 72
+    },
+    {
+      "type": "tampon",
+      "de": 54,
+      "a": 58,
+      "texte": "ELLE PEUT RESTER",
+      "y": 990,
+      "rot": -5,
+      "taille": 74,
+      "style": "jaune"
+    },
+    {
+      "type": "lieu",
+      "de": 58,
+      "a": 61,
+      "y": 400,
+      "date": "3/3",
+      "lieu": "Coupe de France"
+    },
+    {
+      "type": "tampon",
+      "de": 61,
+      "a": 66,
+      "texte": "OL – NANCY",
+      "y": 990,
+      "rot": -5,
+      "taille": 105
+    },
+    {
+      "type": "tampon",
+      "de": 73,
+      "a": 75,
+      "texte": "19–20 DÉCEMBRE",
+      "y": 990,
+      "rot": -5,
+      "taille": 77,
+      "style": "jaune"
+    },
+    {
+      "type": "sondage",
+      "de": 75,
+      "a": null,
+      "q": "Métro gratuit ?",
+      "A": "Toute la fête",
+      "B": "Le mardi",
+      "cta": "Dis-le en commentaire",
+      "mot_a": 80,
+      "mot_b": 84,
+      "mot_c": 87
+    }
+  ],
+  "sfx": [
+    [
+      "bam",
+      0,
+      0,
+      0.29
+    ],
+    [
+      "bam",
+      2,
+      0,
+      0.29
+    ],
+    [
+      "bam",
+      5,
+      0,
+      0.29
+    ],
+    [
+      "bam",
+      12,
+      0,
+      0.34
+    ],
+    [
+      "bam",
+      13,
+      0,
+      0.34
+    ],
+    [
+      "bam",
+      26,
+      0,
+      0.34
+    ],
+    [
+      "bam",
+      28,
+      0,
+      0.34
+    ],
+    [
+      "bam",
+      36,
+      0,
+      0.34
+    ],
+    [
+      "bam",
+      40,
+      0,
+      0.34
+    ],
+    [
+      "bam",
+      50,
+      0,
+      0.34
+    ],
+    [
+      "bam",
+      54,
+      0,
+      0.34
+    ],
+    [
+      "bam",
+      58,
+      0,
+      0.34
+    ],
+    [
+      "bam",
+      61,
+      0,
+      0.34
+    ],
+    [
+      "bam",
+      73,
+      0,
+      0.34
+    ],
+    [
+      "whoosh",
+      8,
+      -0.18,
+      0.23
+    ],
+    [
+      "bam",
+      8,
+      0,
+      0.4
+    ]
+  ],
+  "flashs": [
+    [
+      2,
+      0.4
+    ],
+    [
+      5,
+      0.4
+    ],
+    [
+      12,
+      0.4
+    ],
+    [
+      13,
+      0.4
+    ],
+    [
+      26,
+      0.4
+    ],
+    [
+      28,
+      0.4
+    ],
+    [
+      36,
+      0.4
+    ],
+    [
+      40,
+      0.4
+    ],
+    [
+      50,
+      0.4
+    ],
+    [
+      54,
+      0.4
+    ],
+    [
+      58,
+      0.4
+    ],
+    [
+      61,
+      0.4
+    ],
+    [
+      73,
+      0.4
+    ],
+    [
+      8,
+      0.56
+    ]
+  ],
+  "secousses": [
+    [
+      0,
+      12
+    ],
+    [
+      2,
+      12
+    ],
+    [
+      5,
+      10
+    ],
+    [
+      8,
+      16
+    ],
+    [
+      12,
+      10
+    ],
+    [
+      36,
+      10
+    ],
+    [
+      58,
+      10
+    ]
+  ],
+  "chip": "Récap du soir · Lyon",
+  "chip_de": 12,
+  "source": "Lyon Capitale · Lyon Foot",
+  "source_de": 12,
+  "source_a": 21
+}

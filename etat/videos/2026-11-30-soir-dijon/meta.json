@@ -1,27 +1,28 @@
 {
- "hook_type": "chiffre",
- "sujets": [
-  "Téléphone au volant : permis suspendu jusqu’à six mois en Côte-d’Or",
-  "Longvic : l’incendie d’un canapé se propage aux combles",
-  "Mika lancera sa tournée européenne au Zénith de Dijon"
- ],
- "types_info": [
-  "info pratique",
-  "faits divers",
-  "vie locale"
- ],
- "liens": [
-  "https://france3-regions.franceinfo.fr/bourgogne-franche-comte/cote-d-or/dijon/jusqu-a-6-mois-de-suspension-de-permis-pour-telephone-au-volant-en-bourgogne-dans-quels-departements-la-mesure-est-elle-appliquee-3456953.html",
-  "https://www.bienpublic.com/faits-divers-justice/2026/11/30/un-incendie-de-canape-electrique-se-propage-dans-les-combles-a-longvic",
-  "https://www.bienpublic.com/culture-loisirs/2026/11/30/mika-lancera-sa-nouvelle-tournee-europeenne-a-dijon-en-octobre-2027-voici-comment-avoir-vos-places"
- ],
- "photos": [
-  "seq-gyro"
- ],
- "resume": "Téléphone au volant : jusqu’à six mois de suspension en Côte-d’Or.\nÀ Longvic, le feu d’un canapé gagne les combles.\nMika lancera sa tournée européenne au Zénith de Dijon.",
- "commentaire": "Téléphone en main au volant : tu valides la suspension du permis ou tu trouves ça trop sévère ?",
- "ville": "dijon",
- "date": "2026-11-30",
- "experience": null,
- "post_id": 14
+  "hook_type": "chiffre",
+  "sujets": [
+    "Téléphone au volant : permis suspendu jusqu’à six mois en Côte-d’Or",
+    "Longvic : l’incendie d’un canapé se propage aux combles",
+    "Mika lancera sa tournée européenne au Zénith de Dijon"
+  ],
+  "types_info": [
+    "info pratique",
+    "faits divers",
+    "vie locale"
+  ],
+  "liens": [
+    "https://france3-regions.franceinfo.fr/bourgogne-franche-comte/cote-d-or/dijon/jusqu-a-6-mois-de-suspension-de-permis-pour-telephone-au-volant-en-bourgogne-dans-quels-departements-la-mesure-est-elle-appliquee-3456953.html",
+    "https://www.bienpublic.com/faits-divers-justice/2026/11/30/un-incendie-de-canape-electrique-se-propage-dans-les-combles-a-longvic",
+    "https://www.bienpublic.com/culture-loisirs/2026/11/30/mika-lancera-sa-nouvelle-tournee-europeenne-a-dijon-en-octobre-2027-voici-comment-avoir-vos-places"
+  ],
+  "photos": [
+    "seq-gyro"
+  ],
+  "resume": "Téléphone au volant : jusqu’à six mois de suspension en Côte-d’Or.\nÀ Longvic, le feu d’un canapé gagne les combles.\nMika lancera sa tournée européenne au Zénith de Dijon.",
+  "commentaire": "Téléphone en main au volant : tu valides la suspension du permis ou tu trouves ça trop sévère ?",
+  "ville": "dijon",
+  "date": "2026-11-30",
+  "experience": null,
+  "post_id": 14,
+  "instagram_id": "18378405001215344"
 }

@@ -1,0 +1,29 @@
+{
+ "hook_type": "question",
+ "sujets": [
+  "Appel à la grève pour les salaires le 1er décembre à Dijon",
+  "Basket à Dijon : les Bleus battent la Suède après trois prolongations",
+  "Réunion publique sur les nitrates à l’Institut Agro Dijon"
+ ],
+ "types_info": [
+  "mobilisation",
+  "sport",
+  "info pratique"
+ ],
+ "liens": [
+  "https://www.bienpublic.com/education/2026/11/30/un-nouvel-appel-a-manifester-ce-mardi-1er-decembre-a-dijon",
+  "https://www.ici.fr/bourgogne-franche-comte/cote-d-or-21/dijon/basket-emmenee-en-triple-prolongation-l-equipe-de-france-s-en-sort-difficilement-face-a-la-suede-131-126-a-dijon-4656242?at_medium=lien_RSS&at_locale=19",
+  "https://www.bienpublic.com/environnement/2026/11/30/la-pollution-des-eaux-par-les-nitrates-d-origine-agricole-au-coeur-d-une-reunion-publique"
+ ],
+ "photos": [
+  "liberte",
+  "palais-1",
+  "palais-2"
+ ],
+ "resume": "Appel à la grève pour les salaires, avec un départ annoncé place de la Libération.\nLes Bleus battent la Suède après 3 prolongations au palais des sports de Dijon.\nRéunion publique sur les nitrates jeudi à 20 h à l’Institut Agro.",
+ "commentaire": "Pour obtenir des hausses de salaire, tu ferais grève ou pas ?",
+ "ville": "dijon",
+ "date": "2026-12-01",
+ "experience": null,
+ "post_id": 16
+}

@@ -158,5 +158,51 @@
    "seq-gyro"
   ],
   "post": 15
+ },
+ {
+  "date": "2026-12-01",
+  "creneau": "soir",
+  "ville": "Dijon",
+  "hook_type": "question",
+  "sujets": [
+   "Appel à la grève pour les salaires le 1er décembre à Dijon",
+   "Basket à Dijon : les Bleus battent la Suède après trois prolongations",
+   "Réunion publique sur les nitrates à l’Institut Agro Dijon"
+  ],
+  "liens": [
+   "https://www.bienpublic.com/education/2026/11/30/un-nouvel-appel-a-manifester-ce-mardi-1er-decembre-a-dijon",
+   "https://www.ici.fr/bourgogne-franche-comte/cote-d-or-21/dijon/basket-emmenee-en-triple-prolongation-l-equipe-de-france-s-en-sort-difficilement-face-a-la-suede-131-126-a-dijon-4656242?at_medium=lien_RSS&at_locale=19",
+   "https://www.bienpublic.com/environnement/2026/11/30/la-pollution-des-eaux-par-les-nitrates-d-origine-agricole-au-coeur-d-une-reunion-publique"
+  ],
+  "photos": [
+   "liberte",
+   "palais-1",
+   "palais-2"
+  ],
+  "post": 16
+ },
+ {
+  "date": "2026-12-01",
+  "creneau": "soir",
+  "ville": "Lyon",
+  "hook_type": "choc",
+  "sujets": [
+   "Gratuité des TCL le 8 décembre pour la Fête des Lumières",
+   "Devanture verte de La Madrina et frais de justice",
+   "Tirage de la Coupe de France : OL–Nancy à domicile"
+  ],
+  "liens": [
+   "https://www.lyoncapitale.fr/actualite/metros-renforces-reseau-gratuit-le-8-decembre-tcl-devoile-son-dispositif-pour-la-fete-des-lumieres-a-lyon",
+   "https://www.lyoncapitale.fr/actualite/lyon-la-justice-saisie-ce-commerce-oblige-de-verser-2-000-euros-pour-avoir-peint-sa-devanture-en-vert",
+   "https://www.lyonfoot.com/article/15011/coupe-de-france-l-ol-recevra-l-as-nancy-lorraine-en-32es-de-finale"
+  ],
+  "photos": [
+   "fete-6",
+   "fete-1",
+   "metro-vieuxlyon",
+   "metro-partdieu",
+   "stade-ol"
+  ],
+  "post": 17
  }
 ]
