@@ -1,28 +1,29 @@
 {
- "hook_type": "chiffre",
- "sujets": [
-  "Tirs lors d’un chantier place Gabriel-Péri à la Guillotière",
-  "Marche du 28 novembre contre les violences faites aux femmes à Lyon",
-  "Travaux du métro D et bus relais entre Bellecour et Gare de Vénissieux"
- ],
- "liens": [
-  "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/rhone/lyon/cinq-impacts-de-balle-sur-le-camion-des-egoutiers-de-la-metropole-de-lyon-pris-dans-des-tirs-a-la-guillotiere-3457637.html",
-  "https://www.lyoncapitale.fr/actualite/manifestation-a-lyon-6-000-manifestants-defilent-dans-les-rues-entre-revendications-feministes-et-sociales",
-  "https://www.lyonmag.com/article/155169/metro-d-quatre-soirees-de-circulation-reduite-des-bus-relais-vers-venissieux"
- ],
- "photos": [
-  "seq-gyro",
-  "metro-vieuxlyon"
- ],
- "resume": "Cinq impacts de balle sur le camion des agents de la Métropole à la Guillotière.\nEnviron 6 000 personnes ont manifesté contre les violences faites aux femmes.\nLe métro D est partiellement remplacé par des bus quatre soirs à partir du lundi 30 novembre.",
- "commentaire": "Pour les travaux du métro D, tu préfères des coupures le soir ou le week-end ?",
- "types_info": [
-  "faits divers",
-  "mobilisation",
-  "info pratique"
- ],
- "ville": "lyon",
- "date": "2026-11-29",
- "experience": null,
- "post_id": 13
+  "hook_type": "chiffre",
+  "sujets": [
+    "Tirs lors d’un chantier place Gabriel-Péri à la Guillotière",
+    "Marche du 28 novembre contre les violences faites aux femmes à Lyon",
+    "Travaux du métro D et bus relais entre Bellecour et Gare de Vénissieux"
+  ],
+  "liens": [
+    "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/rhone/lyon/cinq-impacts-de-balle-sur-le-camion-des-egoutiers-de-la-metropole-de-lyon-pris-dans-des-tirs-a-la-guillotiere-3457637.html",
+    "https://www.lyoncapitale.fr/actualite/manifestation-a-lyon-6-000-manifestants-defilent-dans-les-rues-entre-revendications-feministes-et-sociales",
+    "https://www.lyonmag.com/article/155169/metro-d-quatre-soirees-de-circulation-reduite-des-bus-relais-vers-venissieux"
+  ],
+  "photos": [
+    "seq-gyro",
+    "metro-vieuxlyon"
+  ],
+  "resume": "Cinq impacts de balle sur le camion des agents de la Métropole à la Guillotière.\nEnviron 6 000 personnes ont manifesté contre les violences faites aux femmes.\nLe métro D est partiellement remplacé par des bus quatre soirs à partir du lundi 30 novembre.",
+  "commentaire": "Pour les travaux du métro D, tu préfères des coupures le soir ou le week-end ?",
+  "types_info": [
+    "faits divers",
+    "mobilisation",
+    "info pratique"
+  ],
+  "ville": "lyon",
+  "date": "2026-11-29",
+  "experience": null,
+  "post_id": 13,
+  "instagram_id": "17920831494521980"
 }

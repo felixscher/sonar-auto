@@ -1,0 +1,28 @@
+{
+ "hook_type": "insolite",
+ "sujets": [
+  "Campus de Lyon 2 débloqués par la police",
+  "Fermetures nocturnes du tunnel de Fourvière",
+  "Fuite de mots de passe à Eurexpo"
+ ],
+ "types_info": [
+  "mobilisation",
+  "info pratique",
+  "faits divers"
+ ],
+ "liens": [
+  "https://www.lyoncapitale.fr/actualite/la-presidence-de-luniversite-lyon-2-fait-appel-aux-forces-de-lordre-pour-lever-les-blocus-un-rassemblement-prevu-a-12-heures",
+  "https://www.lyonmag.com/article/155195/lyon-2-fait-appel-aux-forces-de-l-ordre-pour-rouvrir-ses-campus-la-presidence-appelle-a-l-apaisement",
+  "https://www.lyonmag.com/article/155204/tunnel-de-fourviere-a7-a89-attention-a-ces-nombreuses-fermetures-nocturnes-autour-de-lyon-cette-semaine",
+  "https://www.lyoncapitale.fr/actualite/cyberattaque-a-eurexpo-pres-de-lyon-des-donnees-personnelles-de-visiteurs-derobees"
+ ],
+ "photos": [
+  "seq-gyro"
+ ],
+ "resume": "Police à Lyon 2 : les deux campus ont rouvert.\nFourvière ferme à 20 h pendant quatre nuits.\nDes mots de passe ont fuité à Eurexpo.",
+ "commentaire": "À Fourvière, tu préfères les travaux A — la nuit ou B — le jour ? Qu’est-ce qui te gêne le moins sur tes trajets ?",
+ "ville": "lyon",
+ "date": "2026-11-30",
+ "experience": null,
+ "post_id": 15
+}

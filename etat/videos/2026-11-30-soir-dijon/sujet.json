@@ -1,0 +1,799 @@
+{
+  "titre": "Sonar Dijon · 30 novembre · Permis, incendie à Longvic, Mika au Zénith",
+  "gabarit": "gabarit-v4.html",
+  "couleur": "#F2C230",
+  "prise": "son/prise1",
+  "texte": "texte.txt",
+  "blanc_max": 0.2,
+  "blancs": {
+    "0": 0.08,
+    "1": 0.08,
+    "2": 0.08,
+    "3": 0.08,
+    "4": 0.08,
+    "5": 0.08,
+    "6": 0.08,
+    "7": 0.08,
+    "8": 0.08,
+    "9": 0.15,
+    "13": 0.12,
+    "14": 0.1,
+    "38": 0.11,
+    "61": 0.11
+  },
+  "fondu_boucle": 0.5,
+  "blocs": {
+    "hook": 0,
+    "logo": 10,
+    "info_1": 14,
+    "info_2": 38,
+    "info_3": 61,
+    "question": 77
+  },
+  "kine": [
+    {
+      "de": 0,
+      "a": 3,
+      "top": 325,
+      "lignes": [
+        [
+          0,
+          "JUSQU’À",
+          199
+        ],
+        [
+          1,
+          "<em>6 MOIS</em>",
+          236
+        ]
+      ]
+    },
+    {
+      "de": 3,
+      "a": 7,
+      "top": 390,
+      "lignes": [
+        [
+          3,
+          "SANS",
+          242
+        ],
+        [
+          4,
+          "<em>PERMIS</em>",
+          216
+        ]
+      ]
+    },
+    {
+      "de": 7,
+      "a": 10,
+      "top": 385,
+      "lignes": [
+        [
+          7,
+          "<em>TÉLÉPHONE</em>",
+          140
+        ],
+        [
+          8,
+          "AU VOLANT",
+          151
+        ]
+      ]
+    }
+  ],
+  "sans_st": [
+    [
+      0,
+      14
+    ],
+    [
+      77,
+      null
+    ]
+  ],
+  "affiche": [
+    [
+      1,
+      2,
+      "6 mois"
+    ]
+  ],
+  "plans": [
+    {
+      "des": 0,
+      "z": [
+        1.64,
+        1.72
+      ],
+      "pos": "50% 50%",
+      "assombrir": 0.88,
+      "credit": "Illustration · Police à Paris · Kevin.B · CC BY-SA 3.0",
+      "seq": {
+        "dossier": "seq-gyro",
+        "n": 37,
+        "fps": 30,
+        "boucle": true
+      },
+      "sans_flash": true,
+      "origine": "100% 100%"
+    },
+    {
+      "des": 1,
+      "z": [
+        1.04,
+        1.13
+      ],
+      "pos": "37% 50%",
+      "assombrir": 0.8,
+      "credit": "Illustration · Téléphone au volant · Ed Brown · CC BY-SA 2.5",
+      "photo": "volant-ed"
+    },
+    {
+      "des": 3,
+      "z": [
+        1.05,
+        1.18
+      ],
+      "pos": "50% 50%",
+      "assombrir": 0.8,
+      "credit": "Archives · Préfecture de la Côte-d’Or · Chabe01 · CC BY-SA 4.0",
+      "photo": "prefecture"
+    },
+    {
+      "des": 5,
+      "z": [
+        1.04,
+        1.13
+      ],
+      "pos": "41% 50%",
+      "assombrir": 0.8,
+      "credit": "Illustration · Alexxis Pons Abascal · Domaine public",
+      "photo": "volant-dos"
+    },
+    {
+      "des": 7,
+      "z": [
+        1.05,
+        1.16
+      ],
+      "pos": "65% 50%",
+      "assombrir": 0.92,
+      "credit": "Illustration · Jonathan Whitely · Domaine public",
+      "photo": "volant-whitely"
+    },
+    {
+      "des": 9,
+      "z": [
+        1.71,
+        1.8
+      ],
+      "pos": "50% 50%",
+      "assombrir": 0.8,
+      "credit": "Illustration · Police à Paris · Kevin.B · CC BY-SA 3.0",
+      "seq": {
+        "dossier": "seq-gyro",
+        "n": 37,
+        "fps": 30,
+        "boucle": true
+      },
+      "origine": "100% 100%"
+    },
+    {
+      "des": 10,
+      "sans_flash": true
+    },
+    {
+      "des": 14,
+      "z": [
+        1.04,
+        1.16
+      ],
+      "pos": "44% 50%",
+      "assombrir": 0.62,
+      "credit": "Illustration · Téléphone au volant · Ed Brown · CC BY-SA 2.5",
+      "photo": "volant-ed"
+    },
+    {
+      "des": 17,
+      "z": [
+        1.1,
+        1.24
+      ],
+      "pos": "40% 50%",
+      "assombrir": 0.62,
+      "credit": "Illustration · Alexxis Pons Abascal · Domaine public",
+      "photo": "volant-dos"
+    },
+    {
+      "des": 22,
+      "z": [
+        1.03,
+        1.16
+      ],
+      "pos": "50% 50%",
+      "assombrir": 0.62,
+      "credit": "Archives · Préfecture de la Côte-d’Or · Chabe01 · CC BY-SA 4.0",
+      "photo": "prefecture"
+    },
+    {
+      "des": 27,
+      "z": [
+        1.64,
+        1.72
+      ],
+      "pos": "50% 50%",
+      "assombrir": 0.62,
+      "credit": "Illustration · Police à Paris · Kevin.B · CC BY-SA 3.0",
+      "seq": {
+        "dossier": "seq-gyro",
+        "n": 37,
+        "fps": 30,
+        "boucle": true
+      },
+      "origine": "100% 100%"
+    },
+    {
+      "des": 32,
+      "z": [
+        1.05,
+        1.16
+      ],
+      "pos": "65% 50%",
+      "assombrir": 0.62,
+      "credit": "Illustration · Jonathan Whitely · Domaine public",
+      "photo": "volant-whitely"
+    },
+    {
+      "des": 38,
+      "z": [
+        1.04,
+        1.16
+      ],
+      "pos": "57% 50%",
+      "assombrir": 0.62,
+      "credit": "Illustration · Pompiers à Dijon · Alf van Beem · CC0",
+      "photo": "pompiers-dijon"
+    },
+    {
+      "des": 42,
+      "z": [
+        1.1,
+        1.25
+      ],
+      "pos": "43% 50%",
+      "assombrir": 0.62,
+      "credit": "Illustration · Incendie à Hickory · Ktkvtsh · CC BY 4.0",
+      "photo": "flammes-maison"
+    },
+    {
+      "des": 48,
+      "z": [
+        1.13,
+        1.31
+      ],
+      "pos": "57% 50%",
+      "assombrir": 0.62,
+      "credit": "Illustration · Toit à Saint-Lô · Caramelia14 · CC0",
+      "photo": "toit-incendie"
+    },
+    {
+      "des": 54,
+      "z": [
+        1.06,
+        1.2
+      ],
+      "pos": "40% 50%",
+      "assombrir": 0.62,
+      "credit": "Illustration · L’Ouche à Longvic · Christophe.Finot · CC BY-SA 3.0",
+      "photo": "longvic-ouche"
+    },
+    {
+      "des": 57,
+      "z": [
+        1.22,
+        1.37
+      ],
+      "pos": "41% 50%",
+      "assombrir": 0.62,
+      "credit": "Illustration · Pompiers à Dijon · Alf van Beem · CC0",
+      "photo": "pompiers-dijon",
+      "origine": "45% 47%"
+    },
+    {
+      "des": 61,
+      "z": [
+        1.01,
+        1.12
+      ],
+      "pos": "53% 50%",
+      "assombrir": 0.62,
+      "credit": "Archives · Mika à Paris en 2021 · DCDEB · CC BY-SA 4.0",
+      "photo": "mika"
+    },
+    {
+      "des": 65,
+      "z": [
+        1.07,
+        1.19
+      ],
+      "pos": "61% 50%",
+      "assombrir": 0.62,
+      "credit": "Archives · Zénith de Dijon · Chabe01 · CC BY-SA 4.0",
+      "photo": "zenith-scene"
+    },
+    {
+      "des": 68,
+      "z": [
+        1.04,
+        1.18
+      ],
+      "pos": "68% 50%",
+      "assombrir": 0.62,
+      "credit": "Archives · Zénith de Dijon · Chabe01 · CC BY-SA 4.0",
+      "photo": "zenith-entree"
+    },
+    {
+      "des": 72,
+      "z": [
+        1.04,
+        1.18
+      ],
+      "pos": "58% 50%",
+      "assombrir": 0.62,
+      "credit": "Archives · Zénith de Dijon · Chabe01 · CC BY-SA 4.0",
+      "photo": "zenith-salle"
+    },
+    {
+      "des": 75,
+      "z": [
+        1.2,
+        1.32
+      ],
+      "pos": "45% 50%",
+      "assombrir": 0.62,
+      "credit": "Archives · Zénith de Dijon · Chabe01 · CC BY-SA 4.0",
+      "photo": "zenith-scene"
+    },
+    {
+      "des": 77,
+      "z": [
+        1.06,
+        1.18
+      ],
+      "pos": "43% 50%",
+      "assombrir": 0.62,
+      "credit": "Illustration · Téléphone au volant · Ed Brown · CC BY-SA 2.5",
+      "photo": "volant-ed"
+    },
+    {
+      "des": 81,
+      "z": [
+        1.05,
+        1.22
+      ],
+      "pos": "50% 50%",
+      "assombrir": 0.62,
+      "credit": "Archives · Préfecture de la Côte-d’Or · Chabe01 · CC BY-SA 4.0",
+      "photo": "prefecture"
+    },
+    {
+      "des": 85,
+      "z": [
+        1.09,
+        1.23
+      ],
+      "pos": "40% 50%",
+      "assombrir": 0.62,
+      "credit": "Illustration · Alexxis Pons Abascal · Domaine public",
+      "photo": "volant-dos"
+    },
+    {
+      "des": 88,
+      "z": [
+        1.64,
+        1.72
+      ],
+      "pos": "50% 50%",
+      "assombrir": 0.62,
+      "credit": "Illustration · Police à Paris · Kevin.B · CC BY-SA 3.0",
+      "seq": {
+        "dossier": "seq-gyro",
+        "n": 37,
+        "fps": 30,
+        "boucle": true
+      },
+      "origine": "100% 100%"
+    }
+  ],
+  "motions": [
+    {
+      "type": "logo",
+      "de": 10,
+      "a": 14,
+      "texte": "On vous explique <em>tout !</em>",
+      "mot_t": 11
+    },
+    {
+      "type": "lieu",
+      "de": 14,
+      "a": 22,
+      "date": "1/3",
+      "lieu": "Côte-d’Or",
+      "y": 420
+    },
+    {
+      "type": "tampon",
+      "de": 25,
+      "a": 28,
+      "texte": "Suspension possible",
+      "taille": 86,
+      "rot": -5,
+      "y": 1000,
+      "style": "jaune"
+    },
+    {
+      "type": "tampon",
+      "de": 35,
+      "a": 38,
+      "texte": "Retrait de points",
+      "taille": 96,
+      "rot": 4,
+      "y": 1000
+    },
+    {
+      "type": "lieu",
+      "de": 38,
+      "a": 43,
+      "date": "2/3",
+      "lieu": "Longvic",
+      "y": 420
+    },
+    {
+      "type": "tampon",
+      "de": 46,
+      "a": 51,
+      "texte": "Canapé en feu",
+      "taille": 108,
+      "rot": -5,
+      "y": 1000
+    },
+    {
+      "type": "tampon",
+      "de": 54,
+      "a": 61,
+      "texte": "Relogée par sa famille",
+      "taille": 83,
+      "rot": 4,
+      "y": 1000,
+      "style": "jaune"
+    },
+    {
+      "type": "lieu",
+      "de": 61,
+      "a": 68,
+      "date": "3/3",
+      "lieu": "Zénith de Dijon",
+      "y": 420
+    },
+    {
+      "type": "tampon",
+      "de": 68,
+      "a": 72,
+      "texte": "Départ à Dijon",
+      "taille": 107,
+      "rot": 4,
+      "y": 1000
+    },
+    {
+      "type": "tampon",
+      "de": 72,
+      "a": 77,
+      "texte": "Préventes mardi",
+      "taille": 99,
+      "rot": -5,
+      "y": 1000,
+      "style": "jaune"
+    },
+    {
+      "type": "sondage",
+      "de": 77,
+      "a": null,
+      "q": "Permis suspendu ?",
+      "A": "Je valide",
+      "B": "C’est trop sévère",
+      "cta": "Dis-le en commentaire",
+      "mot_a": 83,
+      "mot_b": 85,
+      "mot_c": 88
+    }
+  ],
+  "sfx": [
+    [
+      "bam",
+      1,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      3,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      7,
+      0.0,
+      0.4
+    ],
+    [
+      "whoosh",
+      10,
+      -0.2,
+      0.25
+    ],
+    [
+      "bam",
+      10,
+      0.0,
+      0.5
+    ],
+    [
+      "bam",
+      14,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      16,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      23,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      25,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      32,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      35,
+      0,
+      0.4
+    ],
+    [
+      "bam",
+      38,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      40,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      42,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      46,
+      0,
+      0.4
+    ],
+    [
+      "bam",
+      51,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      54,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      61,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      68,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      72,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      74,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      77,
+      0.0,
+      0.4
+    ]
+  ],
+  "flashs": [
+    [
+      1,
+      0.28
+    ],
+    [
+      3,
+      0.28
+    ],
+    [
+      7,
+      0.28
+    ],
+    [
+      10,
+      0.7
+    ],
+    [
+      14,
+      0.28
+    ],
+    [
+      16,
+      0.28
+    ],
+    [
+      23,
+      0.28
+    ],
+    [
+      25,
+      0.28
+    ],
+    [
+      32,
+      0.28
+    ],
+    [
+      35,
+      0.28
+    ],
+    [
+      38,
+      0.28
+    ],
+    [
+      40,
+      0.28
+    ],
+    [
+      42,
+      0.28
+    ],
+    [
+      46,
+      0.3
+    ],
+    [
+      51,
+      0.28
+    ],
+    [
+      54,
+      0.28
+    ],
+    [
+      61,
+      0.28
+    ],
+    [
+      68,
+      0.28
+    ],
+    [
+      72,
+      0.28
+    ],
+    [
+      74,
+      0.28
+    ],
+    [
+      77,
+      0.28
+    ]
+  ],
+  "secousses": [
+    [
+      1,
+      8
+    ],
+    [
+      3,
+      8
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      10,
+      8
+    ],
+    [
+      14,
+      8
+    ],
+    [
+      25,
+      8
+    ],
+    [
+      38,
+      8
+    ],
+    [
+      46,
+      8
+    ],
+    [
+      61,
+      8
+    ],
+    [
+      68,
+      8
+    ],
+    [
+      72,
+      8
+    ],
+    [
+      77,
+      8
+    ]
+  ],
+  "gyro": [
+    [
+      0,
+      3,
+      0.22
+    ],
+    [
+      27,
+      32,
+      0.22
+    ]
+  ],
+  "chip": "Récap du soir · Dijon",
+  "chip_de": 14,
+  "source": "France 3 Bourgogne · Le Bien Public",
+  "source_de": 14,
+  "source_a": 22
+}

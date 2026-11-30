@@ -1,29 +1,30 @@
 {
- "hook_type": "contraste",
- "sujets": [
-  "Manifestation contre la vie chère du 28 novembre à Dijon",
-  "Shein change d’étage au BHV de Dijon",
-  "Nettoyage de la statue de Junon au parc de la Colombière"
- ],
- "types_info": [
-  "mobilisation",
-  "vie locale",
-  "vie locale"
- ],
- "liens": [
-  "https://www.ici.fr/bourgogne-franche-comte/cote-d-or-21/dijon/acte-vii-du-mouvement-contre-la-vie-chere-250-manifestants-a-dijon-selon-la-prefecture-une-mobilisation-dans-le-calme-3527018?at_medium=lien_RSS&at_locale=19",
-  "https://www.ici.fr/emissions/l-info-d-ici-ici-bourgogne/on-a-trop-souffert-on-attend-une-vraie-reprise-a-dijon-le-grand-magasin-bhv-veut-seduire-les-consommateurs-7673729?at_medium=lien_RSS&at_locale=19",
-  "https://www.bienpublic.com/culture-loisirs/2026/11/29/recouverte-d-une-bache-la-statue-du-parc-de-la-colombiere-va-retrouver-de-l-eclat"
- ],
- "photos": [
-  "rep-jets",
-  "manif-9220",
-  "liberation"
- ],
- "resume": "Manif interdite à Dijon : 250 participants selon la préfecture.\nShein monte au 3ᵉ étage du BHV en janvier.\nLa statue de Junon passe sous bâche pour être nettoyée.",
- "commentaire": "Tu aurais bloqué le passage vers le centre-ville ou laissé défiler le cortège ?",
- "ville": "dijon",
- "date": "2026-11-29",
- "experience": null,
- "post_id": 12
+  "hook_type": "contraste",
+  "sujets": [
+    "Manifestation contre la vie chère du 28 novembre à Dijon",
+    "Shein change d’étage au BHV de Dijon",
+    "Nettoyage de la statue de Junon au parc de la Colombière"
+  ],
+  "types_info": [
+    "mobilisation",
+    "vie locale",
+    "vie locale"
+  ],
+  "liens": [
+    "https://www.ici.fr/bourgogne-franche-comte/cote-d-or-21/dijon/acte-vii-du-mouvement-contre-la-vie-chere-250-manifestants-a-dijon-selon-la-prefecture-une-mobilisation-dans-le-calme-3527018?at_medium=lien_RSS&at_locale=19",
+    "https://www.ici.fr/emissions/l-info-d-ici-ici-bourgogne/on-a-trop-souffert-on-attend-une-vraie-reprise-a-dijon-le-grand-magasin-bhv-veut-seduire-les-consommateurs-7673729?at_medium=lien_RSS&at_locale=19",
+    "https://www.bienpublic.com/culture-loisirs/2026/11/29/recouverte-d-une-bache-la-statue-du-parc-de-la-colombiere-va-retrouver-de-l-eclat"
+  ],
+  "photos": [
+    "rep-jets",
+    "manif-9220",
+    "liberation"
+  ],
+  "resume": "Manif interdite à Dijon : 250 participants selon la préfecture.\nShein monte au 3ᵉ étage du BHV en janvier.\nLa statue de Junon passe sous bâche pour être nettoyée.",
+  "commentaire": "Tu aurais bloqué le passage vers le centre-ville ou laissé défiler le cortège ?",
+  "ville": "dijon",
+  "date": "2026-11-29",
+  "experience": null,
+  "post_id": 12,
+  "instagram_id": "18119887355169827"
 }

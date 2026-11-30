@@ -1,0 +1,678 @@
+{
+  "titre": "Sonar Lyon · 30 novembre · Lyon 2, Fourvière, Eurexpo",
+  "gabarit": "gabarit-v4.html",
+  "couleur": "#E2336B",
+  "prise": "son/prise1",
+  "texte": "texte.txt",
+  "blanc_max": 0.2,
+  "blancs": {
+    "0": 0.02,
+    "3": 0.02,
+    "7": 0.12,
+    "8": 0.14,
+    "30": 0.12,
+    "45": 0.12,
+    "1": 0.01,
+    "2": 0.01
+  },
+  "fondu_boucle": 0.5,
+  "blocs": {
+    "hook": 0,
+    "logo": 4,
+    "info_1": 8,
+    "info_2": 30,
+    "info_3": 45,
+    "question": 71
+  },
+  "affiche": [
+    [
+      1,
+      2,
+      "Lyon 2"
+    ],
+    [
+      39,
+      40,
+      "20 h"
+    ]
+  ],
+  "sfx": [
+    [
+      "bam",
+      0,
+      0,
+      0.4
+    ],
+    [
+      "bam",
+      1,
+      0,
+      0.29
+    ],
+    [
+      "bam",
+      3,
+      0,
+      0.29
+    ],
+    [
+      "bam",
+      4,
+      0,
+      0.4
+    ],
+    [
+      "bam",
+      8,
+      0,
+      0.4
+    ],
+    [
+      "bam",
+      9,
+      0,
+      0.29
+    ],
+    [
+      "bam",
+      14,
+      0,
+      0.29
+    ],
+    [
+      "bam",
+      23,
+      0,
+      0.29
+    ],
+    [
+      "bam",
+      30,
+      0,
+      0.4
+    ],
+    [
+      "bam",
+      35,
+      0,
+      0.29
+    ],
+    [
+      "bam",
+      39,
+      0,
+      0.29
+    ],
+    [
+      "bam",
+      45,
+      0,
+      0.4
+    ],
+    [
+      "bam",
+      51,
+      0,
+      0.29
+    ],
+    [
+      "bam",
+      58,
+      0,
+      0.29
+    ],
+    [
+      "bam",
+      69,
+      0,
+      0.29
+    ],
+    [
+      "whoosh",
+      4,
+      -0.18,
+      0.25
+    ]
+  ],
+  "flashs": [
+    [
+      0,
+      0.58
+    ],
+    [
+      1,
+      0.37
+    ],
+    [
+      3,
+      0.37
+    ],
+    [
+      4,
+      0.58
+    ],
+    [
+      8,
+      0.58
+    ],
+    [
+      9,
+      0.37
+    ],
+    [
+      14,
+      0.37
+    ],
+    [
+      23,
+      0.37
+    ],
+    [
+      30,
+      0.58
+    ],
+    [
+      35,
+      0.37
+    ],
+    [
+      39,
+      0.37
+    ],
+    [
+      45,
+      0.58
+    ],
+    [
+      51,
+      0.37
+    ],
+    [
+      58,
+      0.37
+    ],
+    [
+      69,
+      0.37
+    ]
+  ],
+  "secousses": [
+    [
+      0,
+      8
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      3,
+      8
+    ],
+    [
+      8,
+      8
+    ],
+    [
+      9,
+      5
+    ],
+    [
+      14,
+      5
+    ],
+    [
+      23,
+      5
+    ],
+    [
+      30,
+      8
+    ],
+    [
+      35,
+      5
+    ],
+    [
+      39,
+      5
+    ],
+    [
+      45,
+      8
+    ],
+    [
+      51,
+      5
+    ],
+    [
+      58,
+      5
+    ],
+    [
+      69,
+      5
+    ]
+  ],
+  "gyro": [
+    [
+      0,
+      1,
+      0.5
+    ]
+  ],
+  "chip": "Récap du soir · Lyon",
+  "chip_de": 8,
+  "source": "LyonMag · Lyon Capitale",
+  "source_de": 8,
+  "source_a": 15,
+  "sans_st": [
+    [
+      0,
+      8
+    ],
+    [
+      39,
+      41
+    ],
+    [
+      71,
+      null
+    ]
+  ],
+  "kine": [
+    {
+      "de": 0,
+      "a": 1,
+      "top": 340,
+      "lignes": [
+        [
+          0,
+          "<em>POLICE !</em>",
+          240
+        ]
+      ]
+    },
+    {
+      "de": 1,
+      "a": 4,
+      "top": 330,
+      "lignes": [
+        [
+          1,
+          "LYON <em>2</em>",
+          188
+        ],
+        [
+          3,
+          "ROUVRE !",
+          168
+        ]
+      ]
+    }
+  ],
+  "plans": [
+    {
+      "des": 0,
+      "seq": {
+        "dossier": "seq-gyro",
+        "n": 37,
+        "fps": 30,
+        "boucle": true
+      },
+      "z": [
+        1.56,
+        1.62
+      ],
+      "assombrir": 0.9,
+      "credit": "Illustration · Police à Paris · Kevin.B · CC BY-SA 3.0",
+      "origine": "100% 92%"
+    },
+    {
+      "des": 1,
+      "photo": "lyon2-entree",
+      "pos": "50% 49%",
+      "z": [
+        1,
+        1.13
+      ],
+      "assombrir": 0.82,
+      "credit": "Archives · Lyon 2, entrée des Quais · Sebleouf · CC BY-SA 4.0",
+      "decal": -0.12
+    },
+    {
+      "des": 3,
+      "photo": "lyon2-bron",
+      "pos": "53% 47%",
+      "z": [
+        1.07,
+        1.19
+      ],
+      "assombrir": 0.8,
+      "credit": "Archives · Lyon 2, campus de Bron · Romainbehar · CC0"
+    },
+    {
+      "des": 4
+    },
+    {
+      "des": 8,
+      "photo": "lyon2-quais",
+      "pos": "64% 50%",
+      "z": [
+        1.02,
+        1.15
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Lyon 2, Berges du Rhône · Sebleouf · CC BY-SA 4.0"
+    },
+    {
+      "des": 12,
+      "photo": "lyon2-bron",
+      "pos": "49% 51%",
+      "z": [
+        1.02,
+        1.16
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Lyon 2, campus de Bron · Romainbehar · CC0"
+    },
+    {
+      "des": 16,
+      "photo": "lyon2-entree",
+      "pos": "50% 56%",
+      "z": [
+        1.05,
+        1.2
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Lyon 2, entrée des Quais · Sebleouf · CC BY-SA 4.0"
+    },
+    {
+      "des": 20,
+      "photo": "lyon2-cour",
+      "pos": "48% 63%",
+      "z": [
+        1,
+        1.13
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Lyon 2, cour des Berges · Sebleouf · CC BY-SA 4.0"
+    },
+    {
+      "des": 25,
+      "photo": "lyon2-quais",
+      "pos": "32% 48%",
+      "z": [
+        1.15,
+        1.27
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Lyon 2, Berges du Rhône · Sebleouf · CC BY-SA 4.0"
+    },
+    {
+      "des": 30,
+      "photo": "fourviere-centre",
+      "pos": "56% 50%",
+      "z": [
+        1.02,
+        1.15
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Entrée du tunnel de Fourvière · Sebleouf · CC BY-SA 4.0"
+    },
+    {
+      "des": 34,
+      "photo": "fourviere-perrache",
+      "pos": "62% 54%",
+      "z": [
+        1.08,
+        1.22
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Accès au tunnel depuis Perrache · Romainbehar · CC0"
+    },
+    {
+      "des": 38,
+      "photo": "fourviere-tube",
+      "pos": "45% 56%",
+      "z": [
+        1.04,
+        1.17
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Tunnel de Fourvière · Michiel1972 · CC BY-SA 3.0"
+    },
+    {
+      "des": 42,
+      "photo": "fourviere-m7",
+      "pos": "49% 57%",
+      "z": [
+        1.04,
+        1.17
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · M7 près de Fourvière · Sebleouf · CC BY-SA 4.0"
+    },
+    {
+      "des": 45,
+      "photo": "eurexpo-exterieur",
+      "pos": "49% 56%",
+      "z": [
+        1,
+        1.12
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Eurexpo, entrée · Eurexpo · CC BY-SA 4.0"
+    },
+    {
+      "des": 50,
+      "photo": "eurexpo-place",
+      "pos": "52% 53%",
+      "z": [
+        1.04,
+        1.16
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Place des Lumières, Eurexpo · Romainbehar · CC0"
+    },
+    {
+      "des": 54,
+      "photo": "eurexpo-drapeaux",
+      "pos": "46% 55%",
+      "z": [
+        1,
+        1.13
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Drapeaux à Eurexpo · Benoît Prieur · CC0"
+    },
+    {
+      "des": 59,
+      "photo": "eurexpo-escalier",
+      "pos": "48% 47%",
+      "z": [
+        1.03,
+        1.16
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Eurexpo, intérieur · Romainbehar · CC0"
+    },
+    {
+      "des": 63,
+      "photo": "eurexpo-exterieur",
+      "pos": "76% 43%",
+      "z": [
+        1.15,
+        1.24
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Eurexpo, entrée · Eurexpo · CC BY-SA 4.0"
+    },
+    {
+      "des": 67,
+      "photo": "eurexpo-place",
+      "pos": "40% 46%",
+      "z": [
+        1.1,
+        1.21
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Place des Lumières, Eurexpo · Romainbehar · CC0"
+    },
+    {
+      "des": 71,
+      "photo": "fourviere-perrache",
+      "pos": "64% 52%",
+      "z": [
+        1.02,
+        1.14
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Accès au tunnel depuis Perrache · Romainbehar · CC0"
+    },
+    {
+      "des": 76,
+      "photo": "fourviere-centre",
+      "pos": "63% 48%",
+      "z": [
+        1.08,
+        1.22
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Entrée du tunnel de Fourvière · Sebleouf · CC BY-SA 4.0"
+    },
+    {
+      "des": 80,
+      "photo": "fourviere-tube",
+      "pos": "45% 52%",
+      "z": [
+        1.06,
+        1.18
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Tunnel de Fourvière · Michiel1972 · CC BY-SA 3.0"
+    },
+    {
+      "des": 83,
+      "photo": "fourviere-perrache",
+      "pos": "75% 54%",
+      "z": [
+        1.14,
+        1.25
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Accès au tunnel depuis Perrache · Romainbehar · CC0"
+    }
+  ],
+  "motions": [
+    {
+      "type": "logo",
+      "de": 4,
+      "a": 8,
+      "texte": "On vous explique <em>tout !</em>",
+      "mot_t": 5
+    },
+    {
+      "type": "lieu",
+      "de": 8,
+      "a": 14,
+      "date": "1/3",
+      "lieu": "Université Lyon 2",
+      "y": 430
+    },
+    {
+      "type": "tampon",
+      "de": 14,
+      "a": 19,
+      "texte": "ACCÈS ROUVERTS",
+      "y": 1000,
+      "taille": 100,
+      "rot": -5,
+      "style": "jaune"
+    },
+    {
+      "type": "tampon",
+      "de": 23,
+      "a": 30,
+      "texte": "REPRISE SOUHAITÉE",
+      "y": 1000,
+      "taille": 74,
+      "rot": -5
+    },
+    {
+      "type": "lieu",
+      "de": 30,
+      "a": 35,
+      "date": "2/3",
+      "lieu": "Tunnel de Fourvière",
+      "y": 430
+    },
+    {
+      "type": "tampon",
+      "de": 35,
+      "a": 39,
+      "texte": "FERMÉ LA NUIT",
+      "y": 1000,
+      "taille": 103,
+      "rot": -5
+    },
+    {
+      "type": "tampon",
+      "de": 39,
+      "a": 45,
+      "texte": "DÈS 20 H",
+      "y": 1000,
+      "taille": 143,
+      "rot": -5,
+      "style": "jaune"
+    },
+    {
+      "type": "lieu",
+      "de": 45,
+      "a": 51,
+      "date": "3/3",
+      "lieu": "Eurexpo · Chassieu",
+      "y": 430
+    },
+    {
+      "type": "tampon",
+      "de": 51,
+      "a": 54,
+      "texte": "MOTS DE PASSE EXPOSÉS",
+      "y": 1000,
+      "taille": 62,
+      "rot": -5
+    },
+    {
+      "type": "tampon",
+      "de": 58,
+      "a": 61,
+      "texte": "MAIL D’ALERTE",
+      "y": 1000,
+      "taille": 95,
+      "rot": -5,
+      "style": "jaune"
+    },
+    {
+      "type": "tampon",
+      "de": 69,
+      "a": 71,
+      "texte": "CHANGE-LE AUSSI",
+      "y": 1000,
+      "taille": 88,
+      "rot": -5
+    },
+    {
+      "type": "sondage",
+      "de": 71,
+      "a": null,
+      "q": "Travaux à Fourvière",
+      "A": "La nuit",
+      "B": "Le jour",
+      "cta": "Dis-le en commentaire",
+      "mot_a": 79,
+      "mot_b": 82,
+      "mot_c": 83
+    }
+  ]
+}
