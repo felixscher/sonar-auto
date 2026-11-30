@@ -163,6 +163,7 @@ def main():
     ap.add_argument("--essai", action="store_true")
     ap.add_argument("--voix-gratuite", action="store_true", help="essai seulement : voix edge-tts, 0 caractère ElevenLabs")
     ap.add_argument("--accuser-apprentissage", action="store_true")
+    ap.add_argument("--rattrapage", action="store_true", help="créneau dépassé : publier ~1 h après le lancement")
     a = ap.parse_args()
     if a.voix_gratuite:
         if not a.essai:
@@ -186,13 +187,16 @@ def main():
     hh, mm = map(int, cfg["horaires"][creneau].split(":"))
     heure_pub = n.replace(hour=hh, minute=mm, second=0, microsecond=0)
     if heure_pub < n + timedelta(minutes=15):
-        if not a.essai:
+        if a.rattrapage and not a.essai:
+            heure_pub = n + timedelta(minutes=60)
+        elif not a.essai:
             villes = [a.ville] if a.ville else list(cfg["villes"])
             faites = [v for v in villes if lire_json(Path(RACINE, "etat", "videos", f"{n:%Y-%m-%d}-{creneau}-{v}", "meta.json"), {}).get("post_id")]
             if len(faites) < len(villes):
                 telegram(f"Sonar auto : {creneau} sauté, lancé trop tard ({n:%H:%M}).")
             return
-        heure_pub = n + timedelta(hours=2)
+        else:
+            heure_pub = n + timedelta(hours=2)
     if not a.essai:
         try:
             apprendre(cfg)

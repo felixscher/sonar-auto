@@ -13,6 +13,7 @@ on:
       creneau: { description: "créneau de reglages.yml (vide = soir)", required: false, default: "" }
       ville: { description: "dijon, lyon (vide = toutes)", required: false, default: "" }
       essai: { description: "essai = fabrique sans publier", type: boolean, default: false }
+      rattrapage: { description: "créneau dépassé : publier ~1 h après le lancement", type: boolean, default: false }
 
 permissions:
   contents: write
@@ -66,6 +67,7 @@ jobs:
           ENTREE_CRENEAU: ${{ inputs.creneau }}
           ENTREE_VILLE: ${{ inputs.ville }}
           ENTREE_ESSAI: ${{ inputs.essai }}
+          ENTREE_RATTRAPAGE: ${{ inputs.rattrapage }}
           CHROME_PATH: /usr/bin/google-chrome
           TZ: Europe/Paris
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
@@ -78,6 +80,7 @@ jobs:
           [ -z "$ENTREE_CRENEAU" ] || args+=(--creneau "$ENTREE_CRENEAU")
           [ -z "$ENTREE_VILLE" ] || args+=(--ville "$ENTREE_VILLE")
           [ "$ENTREE_ESSAI" != "true" ] || args+=(--essai)
+          [ "$ENTREE_RATTRAPAGE" != "true" ] || args+=(--rattrapage)
           exec python -m sonar.run "${args[@]}"
       - name: Avertir si Codex est déconnecté
         if: always() && env.SONAR_CODEX_AUTH_KO == '1' && inputs.essai != true
