@@ -1,0 +1,712 @@
+{
+  "titre": "Sonar Dijon · Récap du 2 décembre 2026 · Golden Coast, sécheresse, formation",
+  "gabarit": "gabarit-v4.html",
+  "couleur": "#F2C230",
+  "prise": "son/prise1",
+  "texte": "texte.txt",
+  "blanc_max": 0.2,
+  "blancs": {
+    "0": 0.08,
+    "1": 0.08,
+    "2": 0.08,
+    "3": 0.08,
+    "4": 0.15,
+    "8": 0.15,
+    "9": 0.12,
+    "35": 0.12,
+    "50": 0.12,
+    "79": 0.16
+  },
+  "fondu_boucle": 0.5,
+  "affiche": [
+    [
+      33,
+      34,
+      "jeudi à 12 h."
+    ]
+  ],
+  "blocs": {
+    "hook": 0,
+    "logo": 5,
+    "info_1": 9,
+    "info_2": 35,
+    "info_3": 50,
+    "question": 70
+  },
+  "sfx": [
+    [
+      "bam",
+      0,
+      0.0,
+      0.28
+    ],
+    [
+      "bam",
+      2,
+      0.0,
+      0.28
+    ],
+    [
+      "bam",
+      4,
+      0.0,
+      0.28
+    ],
+    [
+      "whoosh",
+      5,
+      -0.2,
+      0.25
+    ],
+    [
+      "bam",
+      5,
+      0.0,
+      0.42
+    ],
+    [
+      "bam",
+      9,
+      0.0,
+      0.36
+    ],
+    [
+      "bam",
+      20,
+      0.0,
+      0.36
+    ],
+    [
+      "bam",
+      23,
+      0.0,
+      0.36
+    ],
+    [
+      "bam",
+      33,
+      0.0,
+      0.36
+    ],
+    [
+      "bam",
+      35,
+      0.0,
+      0.36
+    ],
+    [
+      "bam",
+      36,
+      0.0,
+      0.36
+    ],
+    [
+      "bam",
+      40,
+      0.0,
+      0.36
+    ],
+    [
+      "bam",
+      47,
+      0.0,
+      0.36
+    ],
+    [
+      "bam",
+      50,
+      0.0,
+      0.36
+    ],
+    [
+      "bam",
+      52,
+      0.0,
+      0.36
+    ],
+    [
+      "bam",
+      56,
+      0.0,
+      0.36
+    ],
+    [
+      "bam",
+      64,
+      0.0,
+      0.36
+    ]
+  ],
+  "flashs": [
+    [
+      0,
+      0.26
+    ],
+    [
+      2,
+      0.26
+    ],
+    [
+      4,
+      0.26
+    ],
+    [
+      5,
+      0.53
+    ],
+    [
+      9,
+      0.36
+    ],
+    [
+      20,
+      0.36
+    ],
+    [
+      23,
+      0.26
+    ],
+    [
+      33,
+      0.36
+    ],
+    [
+      35,
+      0.36
+    ],
+    [
+      36,
+      0.36
+    ],
+    [
+      40,
+      0.26
+    ],
+    [
+      47,
+      0.36
+    ],
+    [
+      50,
+      0.36
+    ],
+    [
+      52,
+      0.36
+    ],
+    [
+      56,
+      0.26
+    ],
+    [
+      64,
+      0.36
+    ]
+  ],
+  "secousses": [
+    [
+      0,
+      8
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      9,
+      8
+    ],
+    [
+      20,
+      5
+    ],
+    [
+      23,
+      5
+    ],
+    [
+      33,
+      5
+    ],
+    [
+      35,
+      8
+    ],
+    [
+      36,
+      5
+    ],
+    [
+      40,
+      5
+    ],
+    [
+      47,
+      5
+    ],
+    [
+      50,
+      8
+    ],
+    [
+      52,
+      5
+    ],
+    [
+      56,
+      5
+    ],
+    [
+      64,
+      5
+    ]
+  ],
+  "gyro": [],
+  "chip": "Récap du soir · Dijon",
+  "chip_de": 9,
+  "source": "Le Bien Public · ICI Bourgogne · France 3",
+  "source_de": 10,
+  "source_a": 17,
+  "sans_st": [
+    [
+      0,
+      9
+    ],
+    [
+      33,
+      35
+    ],
+    [
+      36,
+      38
+    ],
+    [
+      47,
+      50
+    ],
+    [
+      70,
+      null
+    ]
+  ],
+  "kine": [
+    {
+      "de": 0,
+      "a": 3,
+      "top": 410,
+      "lignes": [
+        [
+          0,
+          "<em>BLACK</em><style>.vp:not(:has(#chip:not([style=\"opacity: 0;\"]))) #logo{visibility:hidden}</style>",
+          232
+        ],
+        [
+          1,
+          "EYED PEAS",
+          149
+        ]
+      ]
+    },
+    {
+      "de": 3,
+      "a": 5,
+      "top": 435,
+      "lignes": [
+        [
+          3,
+          "À",
+          146
+        ],
+        [
+          4,
+          "<em>DIJON !</em>",
+          213
+        ]
+      ]
+    }
+  ],
+  "plans": [
+    {
+      "des": 0,
+      "z": [
+        1,
+        1.06
+      ],
+      "assombrir": 0.8,
+      "seq": {
+        "dossier": "seq-scene",
+        "n": 14,
+        "fps": 30,
+        "boucle": false
+      },
+      "credit": "Illustration · Concert · Vidéo Milan Kiro · licence Pexels",
+      "sans_flash": true
+    },
+    {
+      "des": 1,
+      "z": [
+        1.03,
+        1.1
+      ],
+      "assombrir": 0.8,
+      "seq": {
+        "dossier": "seq-foule",
+        "n": 51,
+        "fps": 30,
+        "boucle": false
+      },
+      "credit": "Illustration · Concert · Vidéo WeStarMoney Rec · licence Pexels",
+      "sans_flash": true
+    },
+    {
+      "des": 3,
+      "z": [
+        1.01,
+        1.08
+      ],
+      "assombrir": 0.88,
+      "seq": {
+        "dossier": "seq-confettis",
+        "n": 51,
+        "fps": 30,
+        "boucle": false
+      },
+      "credit": "Illustration · Concert · Vidéo Shaiju Kv · licence Pexels",
+      "sans_flash": true
+    },
+    {
+      "des": 5,
+      "z": [
+        1,
+        1.06
+      ],
+      "assombrir": 0.62,
+      "sans_flash": true
+    },
+    {
+      "des": 9,
+      "z": [
+        1.01,
+        1.13
+      ],
+      "assombrir": 0.62,
+      "photo": "orelsan-nuits",
+      "pos": "20% 50%",
+      "credit": "Archives · Orelsan aux Nuits Secrètes · Photo Olivier Duquesne · CC BY-SA 2.0"
+    },
+    {
+      "des": 14,
+      "z": [
+        1.02,
+        1.17
+      ],
+      "assombrir": 0.62,
+      "photo": "combe-03",
+      "pos": "52% 55%",
+      "credit": "Archives · Combe à la Serpent · Photo François de Dijon · CC BY-SA 4.0"
+    },
+    {
+      "des": 20,
+      "z": [
+        1.04,
+        1.17
+      ],
+      "assombrir": 0.62,
+      "photo": "combe-02",
+      "pos": "72% 50%",
+      "credit": "Archives · Combe à la Serpent · Photo François de Dijon · CC BY-SA 4.0"
+    },
+    {
+      "des": 26,
+      "z": [
+        1.02,
+        1.13
+      ],
+      "assombrir": 0.62,
+      "seq": {
+        "dossier": "seq-foule",
+        "n": 51,
+        "fps": 30,
+        "boucle": true
+      },
+      "credit": "Illustration · Concert · Vidéo WeStarMoney Rec · licence Pexels"
+    },
+    {
+      "des": 31,
+      "z": [
+        1.02,
+        1.13
+      ],
+      "assombrir": 0.76,
+      "seq": {
+        "dossier": "seq-confettis",
+        "n": 51,
+        "fps": 30,
+        "boucle": true
+      },
+      "credit": "Illustration · Concert · Vidéo Shaiju Kv · licence Pexels"
+    },
+    {
+      "des": 35,
+      "z": [
+        1.03,
+        1.21
+      ],
+      "assombrir": 0.62,
+      "photo": "sol",
+      "pos": "47% 57%",
+      "credit": "Illustration · Sol sec · Photo Ibrahim Achiri · CC BY-SA 4.0"
+    },
+    {
+      "des": 40,
+      "z": [
+        1,
+        1.12
+      ],
+      "assombrir": 0.62,
+      "photo": "ahuy-exterieur",
+      "pos": "17% 45%",
+      "credit": "Illustration · Ahuy · Photo Tournasol7 · CC BY-SA 4.0"
+    },
+    {
+      "des": 44,
+      "z": [
+        1.01,
+        1.16
+      ],
+      "assombrir": 0.62,
+      "photo": "lavage-detail",
+      "pos": "68% 52%",
+      "credit": "Illustration · Lavage en station · Photo Shixart1985 · CC BY 2.0"
+    },
+    {
+      "des": 47,
+      "z": [
+        1.05,
+        1.19
+      ],
+      "assombrir": 0.62,
+      "photo": "rouleaux",
+      "pos": "53% 43%",
+      "credit": "Illustration · Station de lavage · Photo W.carter · CC0"
+    },
+    {
+      "des": 50,
+      "z": [
+        1.02,
+        1.13
+      ],
+      "assombrir": 0.62,
+      "photo": "congres-rue",
+      "pos": "11% 50%",
+      "credit": "Archives · Parc des expositions, Dijon · Photo Steve Morgan · CC BY-SA 4.0"
+    },
+    {
+      "des": 54,
+      "z": [
+        1.01,
+        1.16
+      ],
+      "assombrir": 0.62,
+      "photo": "congres",
+      "pos": "64% 50%",
+      "credit": "Archives · Palais des congrès, Dijon · Photo NinoDu21 · CC BY-SA 4.0"
+    },
+    {
+      "des": 59,
+      "z": [
+        1.05,
+        1.21
+      ],
+      "assombrir": 0.62,
+      "photo": "manif-detail",
+      "pos": "50% 50%",
+      "credit": "Archives · Manifestation à Dijon, 10/09/2025 · Photo Haldu · CC0",
+      "origine": "45% 85%"
+    },
+    {
+      "des": 64,
+      "z": [
+        1.05,
+        1.2
+      ],
+      "assombrir": 0.62,
+      "photo": "atelier-detail",
+      "pos": "35% 50%",
+      "credit": "Illustration · Formation à la soudure · Photo Forest Service – Northern Region · domaine public"
+    },
+    {
+      "des": 68,
+      "z": [
+        1.09,
+        1.23
+      ],
+      "assombrir": 0.62,
+      "photo": "congres",
+      "pos": "29% 50%",
+      "credit": "Archives · Palais des congrès, Dijon · Photo NinoDu21 · CC BY-SA 4.0"
+    },
+    {
+      "des": 70,
+      "z": [
+        1.02,
+        1.13
+      ],
+      "assombrir": 0.62,
+      "seq": {
+        "dossier": "seq-foule",
+        "n": 51,
+        "fps": 30,
+        "boucle": true
+      },
+      "credit": "Illustration · Concert · Vidéo WeStarMoney Rec · licence Pexels"
+    },
+    {
+      "des": 74,
+      "z": [
+        1.02,
+        1.14
+      ],
+      "assombrir": 0.62,
+      "photo": "orelsan-nuits",
+      "pos": "50% 50%",
+      "credit": "Archives · Orelsan aux Nuits Secrètes · Photo Olivier Duquesne · CC BY-SA 2.0"
+    },
+    {
+      "des": 77,
+      "z": [
+        1.02,
+        1.13
+      ],
+      "assombrir": 0.76,
+      "seq": {
+        "dossier": "seq-confettis",
+        "n": 51,
+        "fps": 30,
+        "boucle": true
+      },
+      "credit": "Illustration · Concert · Vidéo Shaiju Kv · licence Pexels"
+    },
+    {
+      "des": 81,
+      "z": [
+        1.12,
+        1.24
+      ],
+      "assombrir": 0.62,
+      "seq": {
+        "dossier": "seq-foule",
+        "n": 51,
+        "fps": 30,
+        "boucle": true
+      },
+      "credit": "Illustration · Concert · Vidéo WeStarMoney Rec · licence Pexels"
+    }
+  ],
+  "motions": [
+    {
+      "type": "logo",
+      "de": 5,
+      "a": 9,
+      "texte": "On vous explique <em>tout !</em>",
+      "mot_t": 6
+    },
+    {
+      "type": "lieu",
+      "de": 9,
+      "a": 17,
+      "y": 420,
+      "date": "1/3",
+      "lieu": "Golden Coast"
+    },
+    {
+      "type": "tampon",
+      "de": 20,
+      "a": 26,
+      "texte": "27–29 août 2027",
+      "y": 1000,
+      "rot": -4,
+      "taille": 98,
+      "style": "jaune"
+    },
+    {
+      "type": "tampon",
+      "de": 33,
+      "a": 35,
+      "texte": "Jeudi · 12 h",
+      "y": 1000,
+      "rot": -6,
+      "taille": 118
+    },
+    {
+      "type": "lieu",
+      "de": 35,
+      "a": 42,
+      "y": 420,
+      "date": "2/3",
+      "lieu": "Côte-d’Or"
+    },
+    {
+      "type": "tampon",
+      "de": 36,
+      "a": 40,
+      "texte": "Alerte sécheresse",
+      "y": 1000,
+      "rot": -6,
+      "taille": 87
+    },
+    {
+      "type": "tampon",
+      "de": 47,
+      "a": 50,
+      "texte": "Lavage en station",
+      "y": 1000,
+      "rot": -4,
+      "taille": 90,
+      "style": "jaune"
+    },
+    {
+      "type": "lieu",
+      "de": 50,
+      "a": 59,
+      "y": 420,
+      "date": "3/3",
+      "lieu": "Palais des congrès"
+    },
+    {
+      "type": "tampon",
+      "de": 52,
+      "a": 56,
+      "texte": "Jeudi · 8 h 30",
+      "y": 1000,
+      "rot": -4,
+      "taille": 105,
+      "style": "jaune"
+    },
+    {
+      "type": "tampon",
+      "de": 64,
+      "a": 70,
+      "texte": "Formations menacées",
+      "y": 1000,
+      "rot": -6,
+      "taille": 77
+    },
+    {
+      "type": "sondage",
+      "de": 70,
+      "a": null,
+      "q": "Ton pass dès jeudi ?",
+      "A": "Je réserve jeudi",
+      "B": "J’attends la suite",
+      "cta": "Dis-le en commentaire.",
+      "mot_a": 73,
+      "mot_b": 77,
+      "mot_c": 80
+    }
+  ]
+}

@@ -204,5 +204,41 @@
    "stade-ol"
   ],
   "post": 17
+ },
+ {
+  "date": "2026-12-02",
+  "creneau": "soir",
+  "ville": "Dijon",
+  "hook_type": "insolite",
+  "sujets": [
+   "Golden Coast 2027 : Black Eyed Peas, Orelsan et ouverture de la billetterie",
+   "Sécheresse : les restrictions d’eau restent en vigueur en Côte-d’Or",
+   "Rassemblement devant le palais des congrès pour défendre la formation des adultes"
+  ],
+  "liens": [
+   "https://www.bienpublic.com/culture-loisirs/2026/12/01/les-black-eyed-peas-et-orelsan-au-golden-coast-du-lourd-pour-2027",
+   "https://www.bienpublic.com/environnement/2026/12/01/situation-inchangee-sur-le-front-des-restrictions-d-usage-de-l-eau",
+   "https://www.bienpublic.com/politique/2026/12/01/un-comite-d-accueil-syndical-pour-les-president-de-regions"
+  ],
+  "photos": [],
+  "post": 18
+ },
+ {
+  "date": "2026-12-02",
+  "creneau": "soir",
+  "ville": "Lyon",
+  "hook_type": "contraste",
+  "sujets": [
+   "Incendie et relogements à Quincié-en-Beaujolais",
+   "Travaux interrompus rue Grenette",
+   "Manifestation du 1er décembre à Lyon"
+  ],
+  "liens": [
+   "https://www.lyonmag.com/article/155228/pres-de-lyon-une-maison-ravagee-par-un-incendie-plusieurs-familles-relogees",
+   "https://www.lyonmag.com/article/155220/a-lyon-la-police-municipale-intervient-pour-empecher-la-reouverture-de-la-rue-grenette",
+   "https://www.lyonmag.com/article/155222/manifestation-a-lyon-2-700-personnes-dans-les-rues-ce-mardi-quatre-interpellations"
+  ],
+  "photos": [],
+  "post": 19
  }
 ]

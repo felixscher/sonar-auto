@@ -1,0 +1,672 @@
+{
+  "titre": "Sonar Lyon · Récap du 2 décembre 2026",
+  "gabarit": "gabarit-v4.html",
+  "couleur": "#E2336B",
+  "prise": "son/prise1",
+  "texte": "texte.txt",
+  "blanc_max": 0.2,
+  "blancs": {
+    "0": 0.08,
+    "1": 0.08,
+    "2": 0.08,
+    "3": 0.08,
+    "4": 0.15,
+    "8": 0.12,
+    "21": 0.14,
+    "40": 0.14,
+    "62": 0.14
+  },
+  "fondu_boucle": 0.5,
+  "blocs": {
+    "hook": 0,
+    "logo": 5,
+    "info_1": 9,
+    "info_2": 22,
+    "info_3": 41,
+    "question": 63
+  },
+  "chip": "Récap du soir · Lyon",
+  "chip_de": 9,
+  "source": "LyonMag · Lyon Capitale · France 3 Rhône-Alpes",
+  "source_de": 9,
+  "source_a": 17,
+  "affiche": [
+    [
+      12,
+      12,
+      "Quincié-en-Beaujolais,"
+    ],
+    [
+      39,
+      40,
+      "9 décembre."
+    ],
+    [
+      43,
+      46,
+      "2 700"
+    ]
+  ],
+  "sans_st": [
+    [
+      0,
+      9
+    ],
+    [
+      17,
+      22
+    ],
+    [
+      38,
+      41
+    ],
+    [
+      43,
+      50
+    ],
+    [
+      58,
+      63
+    ],
+    [
+      63,
+      null
+    ]
+  ],
+  "sfx": [
+    [
+      "bam",
+      0,
+      0,
+      0.32
+    ],
+    [
+      "bam",
+      2,
+      0,
+      0.26
+    ],
+    [
+      "bam",
+      3,
+      0,
+      0.24
+    ],
+    [
+      "bam",
+      5,
+      0,
+      0.39
+    ],
+    [
+      "bam",
+      9,
+      0,
+      0.34
+    ],
+    [
+      "bam",
+      12,
+      0,
+      0.31
+    ],
+    [
+      "bam",
+      17,
+      0,
+      0.35
+    ],
+    [
+      "bam",
+      22,
+      0,
+      0.36
+    ],
+    [
+      "bam",
+      27,
+      0,
+      0.32
+    ],
+    [
+      "bam",
+      39,
+      0,
+      0.3
+    ],
+    [
+      "bam",
+      41,
+      0,
+      0.34
+    ],
+    [
+      "bam",
+      43,
+      0,
+      0.36
+    ],
+    [
+      "bam",
+      55,
+      0,
+      0.27
+    ],
+    [
+      "bam",
+      58,
+      0,
+      0.32
+    ],
+    [
+      "bam",
+      63,
+      0,
+      0.31
+    ],
+    [
+      "whoosh",
+      5,
+      -0.17,
+      0.24
+    ]
+  ],
+  "flashs": [
+    [
+      0,
+      0.32
+    ],
+    [
+      2,
+      0.18
+    ],
+    [
+      3,
+      0.32
+    ],
+    [
+      5,
+      0.58
+    ],
+    [
+      9,
+      0.32
+    ],
+    [
+      12,
+      0.32
+    ],
+    [
+      17,
+      0.32
+    ],
+    [
+      22,
+      0.32
+    ],
+    [
+      27,
+      0.32
+    ],
+    [
+      39,
+      0.32
+    ],
+    [
+      41,
+      0.32
+    ],
+    [
+      43,
+      0.32
+    ],
+    [
+      55,
+      0.32
+    ],
+    [
+      58,
+      0.32
+    ],
+    [
+      63,
+      0.32
+    ]
+  ],
+  "secousses": [
+    [
+      0,
+      8
+    ],
+    [
+      2,
+      7
+    ],
+    [
+      9,
+      7
+    ],
+    [
+      17,
+      6
+    ],
+    [
+      22,
+      8
+    ],
+    [
+      27,
+      5
+    ],
+    [
+      39,
+      6
+    ],
+    [
+      41,
+      8
+    ],
+    [
+      43,
+      6
+    ],
+    [
+      58,
+      6
+    ],
+    [
+      63,
+      5
+    ]
+  ],
+  "kine": [
+    {
+      "de": 0,
+      "a": 3,
+      "top": 315,
+      "lignes": [
+        [
+          0,
+          "<b>MAISON</b>",
+          213
+        ],
+        [
+          2,
+          "<em>EN FLAMMES !</em>",
+          146
+        ]
+      ]
+    },
+    {
+      "de": 3,
+      "a": 5,
+      "top": 360,
+      "lignes": [
+        [
+          3,
+          "<b>AUCUN</b>",
+          205
+        ],
+        [
+          4,
+          "<em>BLESSÉ.</em>",
+          188
+        ]
+      ]
+    }
+  ],
+  "plans": [
+    {
+      "des": 0,
+      "z": [
+        1.02,
+        1.11
+      ],
+      "assombrir": 0.8,
+      "credit": "Illustration · Yogyakarta · Vidéo Crisco 1492 · CC BY-SA 4.0",
+      "seq": {
+        "dossier": "seq-incendie-a",
+        "n": 18,
+        "fps": 30,
+        "boucle": false
+      }
+    },
+    {
+      "des": 2,
+      "z": [
+        1.04,
+        1.14
+      ],
+      "assombrir": 0.8,
+      "credit": "Illustration · Yogyakarta · Vidéo Crisco 1492 · CC BY-SA 4.0",
+      "seq": {
+        "dossier": "seq-incendie-b",
+        "n": 30,
+        "fps": 30,
+        "boucle": false
+      },
+      "decal": -0.065
+    },
+    {
+      "des": 3,
+      "z": [
+        1.11,
+        1.21
+      ],
+      "assombrir": 0.8,
+      "credit": "Illustration · Quincié-en-Beaujolais · Pascal · CC BY-SA 3.0",
+      "photo": "quincie-village",
+      "pos": "48% 50%"
+    },
+    {
+      "des": 5,
+      "z": [
+        1.0,
+        1.13
+      ],
+      "assombrir": 0.62
+    },
+    {
+      "des": 9,
+      "z": [
+        1.02,
+        1.13
+      ],
+      "assombrir": 0.62,
+      "credit": "Illustration · Quincié-en-Beaujolais · Sebleouf · CC BY-SA 4.0",
+      "photo": "quincie-eglise",
+      "pos": "36% 50%"
+    },
+    {
+      "des": 13,
+      "z": [
+        1.02,
+        1.15
+      ],
+      "assombrir": 0.62,
+      "credit": "Illustration · Brisbane · Vidéo signalfuture · CC BY 3.0",
+      "seq": {
+        "dossier": "seq-maison",
+        "n": 60,
+        "fps": 30,
+        "boucle": false
+      }
+    },
+    {
+      "des": 17,
+      "z": [
+        1.01,
+        1.11
+      ],
+      "assombrir": 0.62,
+      "credit": "Illustration · Caserne de Quincié · Sebleouf · CC BY-SA 4.0",
+      "photo": "quincie-caserne",
+      "pos": "50% 50%"
+    },
+    {
+      "des": 20,
+      "z": [
+        1.05,
+        1.16
+      ],
+      "assombrir": 0.62,
+      "credit": "Illustration · Quincié-en-Beaujolais · Pascal · CC BY-SA 3.0",
+      "photo": "quincie-village",
+      "pos": "62% 50%"
+    },
+    {
+      "des": 22,
+      "z": [
+        1.14,
+        1.24
+      ],
+      "assombrir": 0.74,
+      "credit": "Archives · Rue Grenette · Alexmar983 · CC BY-SA 3.0",
+      "photo": "grenette-fourviere",
+      "pos": "50% 50%",
+      "origine": "50% 65%"
+    },
+    {
+      "des": 26,
+      "z": [
+        1.07,
+        1.22
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Rue Grenette · Corentin Eustacchi · CC BY-SA 4.0",
+      "photo": "grenette-axe",
+      "pos": "64% 58%"
+    },
+    {
+      "des": 30,
+      "z": [
+        1.02,
+        1.13
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Rue Grenette · Corentin Eustacchi · CC BY-SA 4.0",
+      "photo": "grenette-chaussee",
+      "pos": "58% 50%"
+    },
+    {
+      "des": 34,
+      "z": [
+        1.06,
+        1.18
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Rue Grenette · Corentin Eustacchi · CC BY-SA 4.0",
+      "photo": "grenette-vue",
+      "pos": "56% 50%"
+    },
+    {
+      "des": 38,
+      "z": [
+        1.05,
+        1.16
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Cordeliers, rue Grenette · Cqui · CC BY-SA 4.0",
+      "photo": "grenette-cordeliers",
+      "pos": "53% 50%"
+    },
+    {
+      "des": 41,
+      "z": [
+        1.03,
+        1.14
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Place Jean-Macé · Benoît Prieur · CC0",
+      "photo": "jean-mace",
+      "pos": "70% 46%"
+    },
+    {
+      "des": 45,
+      "z": [
+        1.02,
+        1.15
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Cours Lafayette · Benoît Prieur · CC0",
+      "photo": "cours-lafayette",
+      "pos": "44% 47%"
+    },
+    {
+      "des": 50,
+      "z": [
+        1.07,
+        1.19
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Place Jean-Macé · Romainbehar · CC0",
+      "photo": "jean-mace-gare",
+      "pos": "54% 50%"
+    },
+    {
+      "des": 54,
+      "z": [
+        1.17,
+        1.07
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Place Jean-Macé · Benoît Prieur · CC0",
+      "photo": "jean-mace",
+      "pos": "51% 44%"
+    },
+    {
+      "des": 58,
+      "z": [
+        1.13,
+        1.24
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Cours Lafayette · Benoît Prieur · CC0",
+      "photo": "cours-lafayette",
+      "pos": "38% 48%"
+    },
+    {
+      "des": 63,
+      "z": [
+        1.14,
+        1.24
+      ],
+      "assombrir": 0.74,
+      "credit": "Archives · Rue Grenette · Alexmar983 · CC BY-SA 3.0",
+      "photo": "grenette-fourviere",
+      "pos": "50% 50%",
+      "origine": "50% 65%"
+    },
+    {
+      "des": 68,
+      "z": [
+        1.08,
+        1.2
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Rue Grenette · Corentin Eustacchi · CC BY-SA 4.0",
+      "photo": "grenette-axe",
+      "pos": "57% 50%"
+    },
+    {
+      "des": 72,
+      "z": [
+        1.09,
+        1.23
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Rue Grenette · Corentin Eustacchi · CC BY-SA 4.0",
+      "photo": "grenette-chaussee",
+      "pos": "59% 50%"
+    },
+    {
+      "des": 75,
+      "z": [
+        1.15,
+        1.27
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Rue Grenette · Corentin Eustacchi · CC BY-SA 4.0",
+      "photo": "grenette-vue",
+      "pos": "56% 50%"
+    }
+  ],
+  "motions": [
+    {
+      "type": "logo",
+      "de": 5,
+      "a": 9,
+      "texte": "On vous explique <em>tout !</em>",
+      "mot_t": 6
+    },
+    {
+      "type": "lieu",
+      "de": 9,
+      "a": 14,
+      "y": 430,
+      "date": "1/3",
+      "lieu": "Quincié-en-Beaujolais"
+    },
+    {
+      "type": "tampon",
+      "de": 17,
+      "a": 22,
+      "texte": "Familles à reloger",
+      "y": 1000,
+      "rot": -5,
+      "taille": 91,
+      "style": "jaune"
+    },
+    {
+      "type": "lieu",
+      "de": 22,
+      "a": 27,
+      "y": 430,
+      "date": "2/3",
+      "lieu": "Rue Grenette"
+    },
+    {
+      "type": "tampon",
+      "de": 27,
+      "a": 31,
+      "texte": "Travaux stoppés",
+      "y": 1000,
+      "rot": -5,
+      "taille": 96
+    },
+    {
+      "type": "tampon",
+      "de": 38,
+      "a": 41,
+      "texte": "9 décembre",
+      "y": 1000,
+      "rot": -5,
+      "taille": 125,
+      "style": "jaune"
+    },
+    {
+      "type": "lieu",
+      "de": 41,
+      "a": 47,
+      "y": 430,
+      "date": "3/3",
+      "lieu": "Place Jean-Macé"
+    },
+    {
+      "type": "compteur",
+      "de": 43,
+      "a": 50,
+      "n": 2700,
+      "label": "manifestants",
+      "y": 925,
+      "chips": [
+        [
+          46,
+          "Selon la préfecture"
+        ]
+      ]
+    },
+    {
+      "type": "tampon",
+      "de": 58,
+      "a": 63,
+      "texte": "Hausses de salaire",
+      "y": 1000,
+      "rot": -5,
+      "taille": 90,
+      "style": "jaune"
+    },
+    {
+      "type": "sondage",
+      "de": 63,
+      "a": null,
+      "q": "Autos rue Grenette ?",
+      "A": "Pour",
+      "B": "Contre",
+      "cta": "Dis-le en commentaire",
+      "mot_a": 65,
+      "mot_b": 67,
+      "mot_c": 74
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+ "hook_type": "contraste",
+ "sujets": [
+  "Incendie et relogements à Quincié-en-Beaujolais",
+  "Travaux interrompus rue Grenette",
+  "Manifestation du 1er décembre à Lyon"
+ ],
+ "liens": [
+  "https://www.lyonmag.com/article/155228/pres-de-lyon-une-maison-ravagee-par-un-incendie-plusieurs-familles-relogees",
+  "https://www.lyonmag.com/article/155220/a-lyon-la-police-municipale-intervient-pour-empecher-la-reouverture-de-la-rue-grenette",
+  "https://www.lyonmag.com/article/155222/manifestation-a-lyon-2-700-personnes-dans-les-rues-ce-mardi-quatre-interpellations"
+ ],
+ "photos": [],
+ "resume": "Maison en flammes à Quincié. Des familles à reloger.\nRue Grenette, la police municipale interrompt les travaux.\nÀ Lyon, 2 700 manifestants selon la préfecture.",
+ "commentaire": "Tu es pour ou contre le retour des voitures rue Grenette ? Dis-nous pourquoi.",
+ "types_info": [
+  "faits divers",
+  "info pratique",
+  "mobilisation"
+ ],
+ "ville": "lyon",
+ "date": "2026-12-02",
+ "experience": null,
+ "post_id": 19
+}
