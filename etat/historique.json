@@ -240,5 +240,49 @@
   ],
   "photos": [],
   "post": 19
+ },
+ {
+  "date": "2026-12-03",
+  "creneau": "soir",
+  "ville": "Dijon",
+  "hook_type": "choc",
+  "sujets": [
+   "Homicide à la Fontaine d’Ouche : enquête et garde à vue",
+   "Téléthon : défi solidaire au lac Kir samedi",
+   "DFCO : maillot turquoise pour le derby contre Sochaux vendredi"
+  ],
+  "liens": [
+   "https://france3-regions.franceinfo.fr/bourgogne-franche-comte/cote-d-or/dijon/le-corps-sans-vie-d-un-homme-decouvert-dans-le-quartier-de-la-fontaine-d-ouche-a-dijon-3459917.html",
+   "https://www.ici.fr/bourgogne-franche-comte/cote-d-or-21/dijon/un-homme-tue-a-l-arme-blanche-quartier-fontaine-d-ouche-a-dijon-le-parquet-ouvre-une-enquete-pour-meurtre-6018076?at_medium=lien_RSS&at_locale=19",
+   "https://www.bienpublic.com/sante/2026/12/02/telethon-quatre-rendez-vous-ce-week-end-entre-defis-sportifs-et-concerts",
+   "https://www.ici.fr/bourgogne-franche-comte/cote-d-or-21/dijon/noctua-vision-le-maillot-collector-du-dfco-pour-le-derby-face-a-sochaux-4784690?at_medium=lien_RSS&at_locale=19"
+  ],
+  "photos": [
+   "seq-gyro",
+   "justice",
+   "stade-4",
+   "stade-3"
+  ],
+  "post": 20
+ },
+ {
+  "date": "2026-12-03",
+  "creneau": "soir",
+  "ville": "Lyon",
+  "hook_type": "alerte",
+  "sujets": [
+   "OL–OM du 13 décembre : supporters marseillais interdits au Groupama Stadium",
+   "Volotea suspend des liaisons hivernales depuis Lyon-Saint-Exupéry",
+   "Municipales annulées à Collonges-au-Mont-d’Or : les électeurs vont revoter"
+  ],
+  "liens": [
+   "https://www.lyonfoot.com/article/15028/ol-om-le-groupama-stadium-interdit-aux-supporters-marseillais",
+   "https://www.lyonmag.com/article/155239/en-pleine-tourmente-financiere-cette-compagnie-aerienne-supprime-plusieurs-liaisons-a-lyon",
+   "https://www.lyonmag.com/article/155241/a-collonges-au-mont-d-or-une-urne-defectueuse-fait-tomber-l-election-municipale"
+  ],
+  "photos": [
+   "seq-but"
+  ],
+  "post": 21
  }
 ]

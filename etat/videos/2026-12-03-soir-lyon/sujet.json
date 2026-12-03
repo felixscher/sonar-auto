@@ -1,0 +1,674 @@
+{
+  "titre": "Sonar Lyon · Récap du 3 décembre 2026",
+  "gabarit": "gabarit-v4.html",
+  "couleur": "#E2336B",
+  "prise": "son/prise1",
+  "texte": "texte.txt",
+  "blanc_max": 0.2,
+  "blancs": {
+    "0": 0.055,
+    "1": 0.055,
+    "2": 0.055,
+    "3": 0.055,
+    "4": 0.055,
+    "5": 0.055,
+    "6": 0.055,
+    "7": 0.1,
+    "11": 0.15,
+    "12": 0.105,
+    "27": 0.15,
+    "28": 0.105,
+    "44": 0.15,
+    "45": 0.105,
+    "60": 0.16,
+    "69": 0.12
+  },
+  "fondu_boucle": 0.5,
+  "blocs": {
+    "hook": 0,
+    "logo": 8,
+    "info_1": 12,
+    "info_2": 28,
+    "info_3": 45,
+    "question": 61
+  },
+  "chip": "Récap du soir · Lyon",
+  "chip_de": 12,
+  "source": "Lyon Foot · LyonMag",
+  "source_de": 12,
+  "source_a": 29,
+  "affiche": [
+    [
+      21,
+      22,
+      "13 décembre,"
+    ],
+    [
+      29,
+      29,
+      "Volotea"
+    ],
+    [
+      34,
+      34,
+      "Saint‑Exupéry."
+    ]
+  ],
+  "sans_st": [
+    [
+      0,
+      12
+    ],
+    [
+      20,
+      23
+    ],
+    [
+      61,
+      null
+    ]
+  ],
+  "kine": [
+    {
+      "de": 0,
+      "a": 3,
+      "top": 310,
+      "lignes": [
+        [
+          0,
+          "<em>FANS</em><style>#scene:has(.kine[style*=\"opacity:\"]:not([style*=\"opacity: 0;\"])) #logo{visibility:hidden}.rec .vp{transform:none!important;margin:0!important}.sub span{white-space:nowrap}.sub{font-size:74px}</style>",
+          238
+        ],
+        [
+          1,
+          "DE L’OM",
+          164
+        ]
+      ]
+    },
+    {
+      "de": 3,
+      "a": 6,
+      "top": 375,
+      "lignes": [
+        [
+          3,
+          "<em>INTERDITS</em>",
+          161
+        ],
+        [
+          3,
+          "DE STADE",
+          153
+        ]
+      ]
+    },
+    {
+      "de": 6,
+      "a": 8,
+      "top": 392,
+      "lignes": [
+        [
+          6,
+          "POUR",
+          138
+        ],
+        [
+          7,
+          "<em>OL–OM !</em>",
+          208
+        ]
+      ]
+    }
+  ],
+  "plans": [
+    {
+      "des": 0,
+      "seq": {
+        "dossier": "seq-but",
+        "n": 45,
+        "fps": 30,
+        "boucle": false
+      },
+      "credit": "Illustration · Riga · Vidéo Mārtiņš Bruņenieks · CC0",
+      "z": [
+        1.0,
+        1.05
+      ],
+      "assombrir": 0.88
+    },
+    {
+      "des": 2,
+      "photo": "stade-tifo",
+      "pos": "50% 44%",
+      "z": [
+        1.02,
+        1.14
+      ],
+      "assombrir": 0.8,
+      "credit": "Archives · OL–OM 2016 · Sebleouf · CC BY-SA 4.0"
+    },
+    {
+      "des": 3,
+      "photo": "stade-ext",
+      "pos": "56% 50%",
+      "z": [
+        1.07,
+        1.17
+      ],
+      "assombrir": 0.8,
+      "credit": "Archives · Groupama Stadium · Noixdecoco99 · CC BY-SA 4.0"
+    },
+    {
+      "des": 5,
+      "photo": "stade-parvis",
+      "pos": "49% 49%",
+      "z": [
+        1.02,
+        1.14
+      ],
+      "assombrir": 0.8,
+      "credit": "Archives · Groupama Stadium 2016 · TeZeD17 · CC BY-SA 4.0"
+    },
+    {
+      "des": 7,
+      "photo": "stade-match",
+      "pos": "44% 42%",
+      "z": [
+        1.02,
+        1.14
+      ],
+      "assombrir": 0.8,
+      "credit": "Archives · OL–Angers 2019 · Vincenzo.togni · CC BY-SA 4.0"
+    },
+    {
+      "des": 7,
+      "photo": "stade-tifo",
+      "pos": "55% 47%",
+      "z": [
+        1.03,
+        1.09
+      ],
+      "assombrir": 0.8,
+      "credit": "Archives · OL–OM 2016 · Sebleouf · CC BY-SA 4.0",
+      "decal": 0.56
+    },
+    {
+      "des": 8
+    },
+    {
+      "des": 12,
+      "photo": "stade-parvis",
+      "pos": "56% 52%",
+      "z": [
+        1.02,
+        1.14
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Groupama Stadium 2016 · TeZeD17 · CC BY-SA 4.0"
+    },
+    {
+      "des": 16,
+      "photo": "stade-match",
+      "pos": "49% 45%",
+      "z": [
+        1.02,
+        1.14
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · OL–Angers 2019 · Vincenzo.togni · CC BY-SA 4.0"
+    },
+    {
+      "des": 20,
+      "photo": "stade-ext",
+      "pos": "45% 50%",
+      "z": [
+        1.02,
+        1.14
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Groupama Stadium · Noixdecoco99 · CC BY-SA 4.0"
+    },
+    {
+      "des": 24,
+      "photo": "stade-parvis",
+      "pos": "47% 53%",
+      "z": [
+        1.15,
+        1.31
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Groupama Stadium 2016 · TeZeD17 · CC BY-SA 4.0"
+    },
+    {
+      "des": 28,
+      "photo": "aero-terminal",
+      "pos": "43% 50%",
+      "z": [
+        1.02,
+        1.14
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Lyon-Saint-Exupéry 2018 · Monster4711 · CC BY-SA 4.0"
+    },
+    {
+      "des": 32,
+      "photo": "avion-volotea",
+      "pos": "61% 60%",
+      "z": [
+        1.02,
+        1.14
+      ],
+      "assombrir": 0.62,
+      "credit": "Illustration · Volotea à Tarbes-Lourdes · Hugo LUC · CC BY-SA 4.0"
+    },
+    {
+      "des": 35,
+      "photo": "aero-salle",
+      "pos": "52% 54%",
+      "z": [
+        1.02,
+        1.14
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Lyon-Saint-Exupéry 2014 · Jvillafruela · CC BY-SA 3.0"
+    },
+    {
+      "des": 39,
+      "photo": "aero-tarmac",
+      "pos": "47% 56%",
+      "z": [
+        1.02,
+        1.14
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Lyon-Saint-Exupéry 2018 · Benoît Prieur · CC0"
+    },
+    {
+      "des": 42,
+      "photo": "avion-volotea",
+      "pos": "65% 58%",
+      "z": [
+        1.14,
+        1.25
+      ],
+      "assombrir": 0.62,
+      "credit": "Illustration · Volotea à Tarbes-Lourdes · Hugo LUC · CC BY-SA 4.0"
+    },
+    {
+      "des": 45,
+      "photo": "collonges-mairie",
+      "pos": "52% 48%",
+      "z": [
+        1.02,
+        1.14
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Mairie de Collonges 2023 · Sebleouf · CC BY-SA 4.0"
+    },
+    {
+      "des": 49,
+      "photo": "collonges-entree",
+      "pos": "53% 43%",
+      "z": [
+        1.02,
+        1.14
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Mairie de Collonges 2023 · Sebleouf · CC BY-SA 4.0"
+    },
+    {
+      "des": 52,
+      "photo": "urne",
+      "pos": "50% 42%",
+      "z": [
+        1.15,
+        1.24
+      ],
+      "assombrir": 0.62,
+      "credit": "Illustration · Urne électorale · Jamain · CC BY 4.0"
+    },
+    {
+      "des": 56,
+      "photo": "collonges-rue",
+      "pos": "39% 49%",
+      "z": [
+        1.02,
+        1.14
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Rue de la Mairie, Collonges 2023 · Sebleouf · CC BY-SA 4.0"
+    },
+    {
+      "des": 59,
+      "photo": "collonges-mairie",
+      "pos": "63% 56%",
+      "z": [
+        1.12,
+        1.22
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Mairie de Collonges 2023 · Sebleouf · CC BY-SA 4.0"
+    },
+    {
+      "des": 61,
+      "photo": "stade-tifo",
+      "pos": "51% 48%",
+      "z": [
+        1.02,
+        1.14
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · OL–OM 2016 · Sebleouf · CC BY-SA 4.0"
+    },
+    {
+      "des": 65,
+      "photo": "stade-ext",
+      "pos": "61% 50%",
+      "z": [
+        1.02,
+        1.14
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Groupama Stadium · Noixdecoco99 · CC BY-SA 4.0"
+    },
+    {
+      "des": 68,
+      "photo": "stade-parvis",
+      "pos": "49% 48%",
+      "z": [
+        1.02,
+        1.14
+      ],
+      "assombrir": 0.62,
+      "credit": "Archives · Groupama Stadium 2016 · TeZeD17 · CC BY-SA 4.0"
+    }
+  ],
+  "motions": [
+    {
+      "type": "logo",
+      "de": 8,
+      "a": 12,
+      "texte": "On vous explique <em>tout !</em>",
+      "mot_t": 9
+    },
+    {
+      "type": "lieu",
+      "de": 12,
+      "a": 20,
+      "y": 430,
+      "date": "1/3",
+      "lieu": "Groupama Stadium"
+    },
+    {
+      "type": "tampon",
+      "de": 15,
+      "a": 20,
+      "texte": "ACCÈS INTERDIT",
+      "y": 1000,
+      "rot": -5,
+      "taille": 85
+    },
+    {
+      "type": "tampon",
+      "de": 20,
+      "a": 24,
+      "texte": "DIM. 13 DÉCEMBRE",
+      "y": 1000,
+      "rot": -5,
+      "taille": 82,
+      "style": "jaune"
+    },
+    {
+      "type": "lieu",
+      "de": 28,
+      "a": 36,
+      "y": 430,
+      "date": "2/3",
+      "lieu": "Lyon-Saint-Exupéry"
+    },
+    {
+      "type": "tampon",
+      "de": 42,
+      "a": 45,
+      "texte": "VOLS SUSPENDUS",
+      "y": 1000,
+      "rot": -5,
+      "taille": 86,
+      "style": "jaune"
+    },
+    {
+      "type": "lieu",
+      "de": 45,
+      "a": 52,
+      "y": 430,
+      "date": "3/3",
+      "lieu": "Collonges-au-Mont-d’Or"
+    },
+    {
+      "type": "tampon",
+      "de": 51,
+      "a": 56,
+      "texte": "SCRUTIN ANNULÉ",
+      "y": 1000,
+      "rot": -5,
+      "taille": 88
+    },
+    {
+      "type": "tampon",
+      "de": 60,
+      "a": 61,
+      "texte": "ON REVOTE",
+      "y": 1000,
+      "rot": -5,
+      "taille": 106,
+      "style": "jaune"
+    },
+    {
+      "type": "sondage",
+      "de": 61,
+      "a": null,
+      "q": "Fans OM interdits ?",
+      "A": "Je suis pour",
+      "B": "Je suis contre",
+      "cta": "Dis-le en commentaire",
+      "mot_a": 67,
+      "mot_b": 69,
+      "mot_c": 70
+    }
+  ],
+  "sfx": [
+    [
+      "bam",
+      0,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      3,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      7,
+      0.0,
+      0.27
+    ],
+    [
+      "bam",
+      8,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      12,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      15,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      20,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      28,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      34,
+      0.0,
+      0.27
+    ],
+    [
+      "bam",
+      42,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      45,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      49,
+      0.0,
+      0.27
+    ],
+    [
+      "bam",
+      51,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      53,
+      0.0,
+      0.27
+    ],
+    [
+      "bam",
+      60,
+      0.0,
+      0.4
+    ],
+    [
+      "whoosh",
+      8,
+      -0.2,
+      0.25
+    ]
+  ],
+  "flashs": [
+    [
+      0,
+      0.38
+    ],
+    [
+      3,
+      0.38
+    ],
+    [
+      7,
+      0.38
+    ],
+    [
+      8,
+      0.64
+    ],
+    [
+      12,
+      0.38
+    ],
+    [
+      15,
+      0.38
+    ],
+    [
+      20,
+      0.38
+    ],
+    [
+      28,
+      0.38
+    ],
+    [
+      34,
+      0.38
+    ],
+    [
+      42,
+      0.38
+    ],
+    [
+      45,
+      0.38
+    ],
+    [
+      49,
+      0.38
+    ],
+    [
+      51,
+      0.38
+    ],
+    [
+      53,
+      0.38
+    ],
+    [
+      60,
+      0.38
+    ]
+  ],
+  "secousses": [
+    [
+      0,
+      12
+    ],
+    [
+      3,
+      12
+    ],
+    [
+      7,
+      12
+    ],
+    [
+      8,
+      12
+    ],
+    [
+      12,
+      8
+    ],
+    [
+      28,
+      8
+    ],
+    [
+      45,
+      8
+    ],
+    [
+      61,
+      8
+    ]
+  ]
+}

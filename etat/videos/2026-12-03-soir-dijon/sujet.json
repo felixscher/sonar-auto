@@ -1,0 +1,722 @@
+{
+  "titre": "Sonar Dijon · Récap du 3 décembre · Fontaine d’Ouche, Téléthon, DFCO",
+  "gabarit": "gabarit-v4.html",
+  "couleur": "#F2C230",
+  "prise": "son/prise1",
+  "texte": "texte.txt",
+  "blanc_max": 0.2,
+  "blancs": {
+    "0": 0.08,
+    "7": 0.15,
+    "11": 0.15,
+    "12": 0.11,
+    "31": 0.11,
+    "52": 0.11
+  },
+  "fondu_boucle": 0.5,
+  "blocs": {
+    "hook": 0,
+    "logo": 8,
+    "info_1": 12,
+    "info_2": 31,
+    "info_3": 52,
+    "question": 70
+  },
+  "chip": "Récap du soir · Dijon",
+  "chip_de": 12,
+  "source": "France 3 Bourgogne · ICI Bourgogne · Le Bien Public",
+  "source_de": 12,
+  "source_a": 17,
+  "sans_st": [
+    [
+      0,
+      12
+    ],
+    [
+      17,
+      20
+    ],
+    [
+      24,
+      27
+    ],
+    [
+      28,
+      31
+    ],
+    [
+      44,
+      46
+    ],
+    [
+      70,
+      null
+    ]
+  ],
+  "affiche": [
+    [
+      44,
+      45,
+      "2 €."
+    ]
+  ],
+  "gyro": [
+    [
+      0,
+      8,
+      0.48
+    ],
+    [
+      20,
+      24,
+      0.35
+    ]
+  ],
+  "sfx": [
+    [
+      "bam",
+      0,
+      0.0,
+      0.32
+    ],
+    [
+      "bam",
+      3,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      6,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      8,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      12,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      17,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      24,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      31,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      38,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      40,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      44,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      52,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      57,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      62,
+      0.0,
+      0.4
+    ],
+    [
+      "bam",
+      69,
+      0.0,
+      0.4
+    ],
+    [
+      "whoosh",
+      8,
+      -0.2,
+      0.25
+    ]
+  ],
+  "flashs": [
+    [
+      0,
+      0.27
+    ],
+    [
+      3,
+      0.31
+    ],
+    [
+      6,
+      0.32
+    ],
+    [
+      8,
+      0.72
+    ],
+    [
+      12,
+      0.44
+    ],
+    [
+      17,
+      0.42
+    ],
+    [
+      24,
+      0.34
+    ],
+    [
+      31,
+      0.43
+    ],
+    [
+      38,
+      0.3
+    ],
+    [
+      40,
+      0.34
+    ],
+    [
+      44,
+      0.48
+    ],
+    [
+      52,
+      0.45
+    ],
+    [
+      57,
+      0.43
+    ],
+    [
+      62,
+      0.34
+    ],
+    [
+      69,
+      0.3
+    ]
+  ],
+  "secousses": [
+    [
+      0,
+      9
+    ],
+    [
+      3,
+      11
+    ],
+    [
+      6,
+      8
+    ],
+    [
+      8,
+      16
+    ],
+    [
+      12,
+      9
+    ],
+    [
+      17,
+      8
+    ],
+    [
+      24,
+      6
+    ],
+    [
+      31,
+      10
+    ],
+    [
+      44,
+      9
+    ],
+    [
+      52,
+      11
+    ],
+    [
+      57,
+      7
+    ],
+    [
+      62,
+      6
+    ]
+  ],
+  "kine": [
+    {
+      "de": 0,
+      "a": 3,
+      "top": 305,
+      "lignes": [
+        [
+          0,
+          "<style>#chip:is(:not([style]),[style=\"opacity: 0;\"])~#logo{visibility:hidden}.rec .vp{transform:none!important;margin:0!important}</style><em>STOP !</em>",
+          220
+        ],
+        [
+          1,
+          "Un homme",
+          153
+        ]
+      ]
+    },
+    {
+      "de": 3,
+      "a": 6,
+      "top": 340,
+      "lignes": [
+        [
+          3,
+          "<em>TUÉ</em>",
+          225
+        ]
+      ]
+    },
+    {
+      "de": 6,
+      "a": 8,
+      "top": 290,
+      "lignes": [
+        [
+          6,
+          "Fontaine",
+          160
+        ],
+        [
+          7,
+          "<em>d’Ouche.</em>",
+          170
+        ]
+      ]
+    }
+  ],
+  "plans": [
+    {
+      "des": 0,
+      "z": [
+        1.58,
+        1.66
+      ],
+      "assombrir": 0.98,
+      "seq": {
+        "dossier": "seq-gyro",
+        "n": 37,
+        "fps": 30,
+        "boucle": true
+      },
+      "credit": "Illustration · Police nationale, Paris · Vidéo Kevin.B · CC BY-SA 3.0",
+      "origine": "66% 100%"
+    },
+    {
+      "des": 1,
+      "z": [
+        1.08,
+        1.21
+      ],
+      "assombrir": 0.86,
+      "pos": "43% 50%",
+      "photo": "fontaine-panorama",
+      "credit": "Archives · Fontaine d’Ouche · Christophe.Finot · CC BY-SA 2.5"
+    },
+    {
+      "des": 3,
+      "z": [
+        1.6,
+        1.72
+      ],
+      "assombrir": 0.96,
+      "origine": "53% 100%",
+      "seq": {
+        "dossier": "seq-gyro",
+        "n": 37,
+        "fps": 30,
+        "boucle": true
+      },
+      "credit": "Illustration · Police nationale, Paris · Vidéo Kevin.B · CC BY-SA 3.0"
+    },
+    {
+      "des": 6,
+      "z": [
+        1.05,
+        1.18
+      ],
+      "assombrir": 0.86,
+      "pos": "63% 50%",
+      "photo": "fontaine-lac",
+      "credit": "Archives · Fontaine d’Ouche · Sébastien & Valérie Morey · CC BY-SA 3.0"
+    },
+    {
+      "des": 7,
+      "z": [
+        1.21,
+        1.31
+      ],
+      "assombrir": 0.86,
+      "pos": "32% 50%",
+      "photo": "fontaine-lac",
+      "credit": "Archives · Fontaine d’Ouche · Sébastien & Valérie Morey · CC BY-SA 3.0",
+      "sans_flash": true
+    },
+    {
+      "des": 8,
+      "z": [
+        1,
+        1
+      ],
+      "assombrir": 0.62
+    },
+    {
+      "des": 12,
+      "z": [
+        1.02,
+        1.18
+      ],
+      "assombrir": 0.73,
+      "pos": "58% 50%",
+      "photo": "fontaine-panorama",
+      "credit": "Archives · Fontaine d’Ouche · Christophe.Finot · CC BY-SA 2.5"
+    },
+    {
+      "des": 15,
+      "z": [
+        1,
+        1.13
+      ],
+      "assombrir": 0.67,
+      "pos": "53% 45%",
+      "photo": "justice",
+      "credit": "Illustration · Palais de justice de Dijon · Photo GO69 · CC BY-SA 4.0"
+    },
+    {
+      "des": 20,
+      "z": [
+        1.1,
+        1.21
+      ],
+      "assombrir": 0.74,
+      "origine": "56% 62%",
+      "seq": {
+        "dossier": "seq-gyro",
+        "n": 37,
+        "fps": 30,
+        "boucle": true
+      },
+      "credit": "Illustration · Police nationale, Paris · Vidéo Kevin.B · CC BY-SA 3.0"
+    },
+    {
+      "des": 24,
+      "z": [
+        1.18,
+        1.29
+      ],
+      "assombrir": 0.72,
+      "pos": "45% 50%",
+      "photo": "justice",
+      "credit": "Illustration · Palais de justice de Dijon · Photo GO69 · CC BY-SA 4.0"
+    },
+    {
+      "des": 28,
+      "z": [
+        1.16,
+        1.29
+      ],
+      "assombrir": 0.73,
+      "pos": "49% 50%",
+      "photo": "fontaine-lac",
+      "credit": "Archives · Fontaine d’Ouche · Sébastien & Valérie Morey · CC BY-SA 3.0"
+    },
+    {
+      "des": 31,
+      "z": [
+        1,
+        1.13
+      ],
+      "assombrir": 0.76,
+      "pos": "58% 50%",
+      "photo": "kir-31",
+      "credit": "Archives · Lac Kir · Christophe.Finot · CC BY-SA 3.0"
+    },
+    {
+      "des": 36,
+      "z": [
+        1.03,
+        1.17
+      ],
+      "assombrir": 0.77,
+      "pos": "39% 50%",
+      "photo": "kir-28",
+      "credit": "Archives · Lac Kir · Christophe.Finot · CC BY-SA 3.0"
+    },
+    {
+      "des": 40,
+      "z": [
+        1.07,
+        1.21
+      ],
+      "assombrir": 0.76,
+      "pos": "67% 50%",
+      "photo": "kir-20",
+      "credit": "Archives · Lac Kir · Christophe.Finot · CC BY-SA 3.0"
+    },
+    {
+      "des": 44,
+      "z": [
+        1.0,
+        1.16
+      ],
+      "assombrir": 0.73,
+      "pos": "26% 50%",
+      "photo": "kir-sud",
+      "credit": "Archives · Lac Kir · Erkethan · CC BY-SA 3.0"
+    },
+    {
+      "des": 48,
+      "z": [
+        1.09,
+        1.26
+      ],
+      "assombrir": 0.75,
+      "pos": "86% 50%",
+      "photo": "kir-20",
+      "credit": "Archives · Lac Kir · Christophe.Finot · CC BY-SA 3.0"
+    },
+    {
+      "des": 52,
+      "z": [
+        1.0,
+        1.16
+      ],
+      "assombrir": 0.75,
+      "pos": "49% 50%",
+      "photo": "stade-4",
+      "credit": "Archives · Stade Gaston-Gérard · Spiroued · CC BY-SA 4.0"
+    },
+    {
+      "des": 57,
+      "z": [
+        1.0,
+        1.18
+      ],
+      "assombrir": 0.73,
+      "pos": "51% 54%",
+      "photo": "chouette",
+      "credit": "Illustration · Chouette de Dijon · Benjamin Smith · CC BY-SA 4.0"
+    },
+    {
+      "des": 61,
+      "z": [
+        1.04,
+        1.17
+      ],
+      "assombrir": 0.69,
+      "pos": "48% 50%",
+      "photo": "stade-3",
+      "credit": "Archives · DFCO à Gaston-Gérard · Arnaud 25 · CC BY-SA 3.0"
+    },
+    {
+      "des": 65,
+      "z": [
+        1.13,
+        1.3
+      ],
+      "assombrir": 0.76,
+      "pos": "17% 50%",
+      "photo": "stade-4",
+      "credit": "Archives · Stade Gaston-Gérard · Spiroued · CC BY-SA 4.0"
+    },
+    {
+      "des": 70,
+      "z": [
+        1.03,
+        1.19
+      ],
+      "assombrir": 0.7,
+      "pos": "45% 50%",
+      "photo": "kir-28",
+      "credit": "Archives · Lac Kir · Christophe.Finot · CC BY-SA 3.0"
+    },
+    {
+      "des": 75,
+      "z": [
+        1.06,
+        1.2
+      ],
+      "assombrir": 0.69,
+      "pos": "31% 50%",
+      "photo": "kir-sud",
+      "credit": "Archives · Lac Kir · Erkethan · CC BY-SA 3.0"
+    },
+    {
+      "des": 79,
+      "z": [
+        1.02,
+        1.15
+      ],
+      "assombrir": 0.71,
+      "pos": "49% 50%",
+      "photo": "kir-31",
+      "credit": "Archives · Lac Kir · Christophe.Finot · CC BY-SA 3.0"
+    },
+    {
+      "des": 82,
+      "z": [
+        1.03,
+        1.17
+      ],
+      "assombrir": 0.72,
+      "pos": "56% 50%",
+      "photo": "kir-20",
+      "credit": "Archives · Lac Kir · Christophe.Finot · CC BY-SA 3.0"
+    }
+  ],
+  "motions": [
+    {
+      "type": "logo",
+      "de": 8,
+      "a": 12,
+      "texte": "On vous explique <em>tout !</em>",
+      "mot_t": 9
+    },
+    {
+      "type": "lieu",
+      "de": 12,
+      "a": 16,
+      "y": 422,
+      "date": "1/3",
+      "lieu": "Fontaine d’Ouche"
+    },
+    {
+      "type": "dossier",
+      "de": 14,
+      "a": 20,
+      "mot_ouvre": 15,
+      "mot_tampon": 17,
+      "etiquette": "PARQUET DE DIJON",
+      "tampon": "ENQUÊTE",
+      "sous": "POUR MEURTRE"
+    },
+    {
+      "type": "tampon",
+      "de": 24,
+      "a": 28,
+      "texte": "Garde à vue",
+      "y": 1000,
+      "taille": 98,
+      "style": "jaune",
+      "rot": -5
+    },
+    {
+      "type": "badge",
+      "de": 28,
+      "a": 31,
+      "y": 986,
+      "texte": "Présumé innocent"
+    },
+    {
+      "type": "lieu",
+      "de": 31,
+      "a": 40,
+      "y": 422,
+      "date": "2/3",
+      "lieu": "Lac Kir · Téléthon"
+    },
+    {
+      "type": "tampon",
+      "de": 40,
+      "a": 44,
+      "texte": "Samedi 5 décembre",
+      "y": 1000,
+      "taille": 75,
+      "style": "rouge",
+      "rot": -4
+    },
+    {
+      "type": "compteur",
+      "de": 44,
+      "a": 48,
+      "y": 840,
+      "n": 2,
+      "label": "euros par tour"
+    },
+    {
+      "type": "lieu",
+      "de": 52,
+      "a": 57,
+      "y": 422,
+      "date": "3/3",
+      "lieu": "Stade Gaston-Gérard"
+    },
+    {
+      "type": "tampon",
+      "de": 57,
+      "a": 62,
+      "texte": "Maillot turquoise",
+      "y": 1000,
+      "taille": 78,
+      "style": "jaune",
+      "rot": -5
+    },
+    {
+      "type": "tampon",
+      "de": 62,
+      "a": 65,
+      "texte": "Vendredi · Sochaux",
+      "y": 1000,
+      "taille": 74,
+      "style": "rouge",
+      "rot": -4
+    },
+    {
+      "type": "sondage",
+      "de": 70,
+      "a": null,
+      "q": "Plus de défis au Kir ?",
+      "A": "Oui, j’en veux",
+      "B": "Non, ça suffit",
+      "cta": "Dis-le en commentaire",
+      "mot_a": 74,
+      "mot_b": 79,
+      "mot_c": 81
+    }
+  ]
+}
