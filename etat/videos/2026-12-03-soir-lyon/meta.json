@@ -1,27 +1,28 @@
 {
- "hook_type": "alerte",
- "sujets": [
-  "OL–OM du 13 décembre : supporters marseillais interdits au Groupama Stadium",
-  "Volotea suspend des liaisons hivernales depuis Lyon-Saint-Exupéry",
-  "Municipales annulées à Collonges-au-Mont-d’Or : les électeurs vont revoter"
- ],
- "types_info": [
-  "sport",
-  "info pratique",
-  "politique"
- ],
- "liens": [
-  "https://www.lyonfoot.com/article/15028/ol-om-le-groupama-stadium-interdit-aux-supporters-marseillais",
-  "https://www.lyonmag.com/article/155239/en-pleine-tourmente-financiere-cette-compagnie-aerienne-supprime-plusieurs-liaisons-a-lyon",
-  "https://www.lyonmag.com/article/155241/a-collonges-au-mont-d-or-une-urne-defectueuse-fait-tomber-l-election-municipale"
- ],
- "photos": [
-  "seq-but"
- ],
- "resume": "OL–OM : les supporters marseillais interdits de stade le 13 décembre.\nVolotea suspend plusieurs liaisons cet hiver au départ de Lyon.\nCollonges-au-Mont-d’Or va revoter après l’annulation des municipales.",
- "commentaire": "Pour OL–OM, tu es pour ou contre l’interdiction d’accès au stade des supporters marseillais ? A : pour. B : contre.",
- "ville": "lyon",
- "date": "2026-12-03",
- "experience": null,
- "post_id": 21
+  "hook_type": "alerte",
+  "sujets": [
+    "OL–OM du 13 décembre : supporters marseillais interdits au Groupama Stadium",
+    "Volotea suspend des liaisons hivernales depuis Lyon-Saint-Exupéry",
+    "Municipales annulées à Collonges-au-Mont-d’Or : les électeurs vont revoter"
+  ],
+  "types_info": [
+    "sport",
+    "info pratique",
+    "politique"
+  ],
+  "liens": [
+    "https://www.lyonfoot.com/article/15028/ol-om-le-groupama-stadium-interdit-aux-supporters-marseillais",
+    "https://www.lyonmag.com/article/155239/en-pleine-tourmente-financiere-cette-compagnie-aerienne-supprime-plusieurs-liaisons-a-lyon",
+    "https://www.lyonmag.com/article/155241/a-collonges-au-mont-d-or-une-urne-defectueuse-fait-tomber-l-election-municipale"
+  ],
+  "photos": [
+    "seq-but"
+  ],
+  "resume": "OL–OM : les supporters marseillais interdits de stade le 13 décembre.\nVolotea suspend plusieurs liaisons cet hiver au départ de Lyon.\nCollonges-au-Mont-d’Or va revoter après l’annulation des municipales.",
+  "commentaire": "Pour OL–OM, tu es pour ou contre l’interdiction d’accès au stade des supporters marseillais ? A : pour. B : contre.",
+  "ville": "lyon",
+  "date": "2026-12-03",
+  "experience": null,
+  "post_id": 21,
+  "instagram_id": "17990890086121433"
 }

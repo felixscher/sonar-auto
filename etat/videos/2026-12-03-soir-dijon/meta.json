@@ -1,31 +1,32 @@
 {
- "hook_type": "choc",
- "sujets": [
-  "Homicide à la Fontaine d’Ouche : enquête et garde à vue",
-  "Téléthon : défi solidaire au lac Kir samedi",
-  "DFCO : maillot turquoise pour le derby contre Sochaux vendredi"
- ],
- "types_info": [
-  "faits divers",
-  "mobilisation",
-  "sport"
- ],
- "liens": [
-  "https://france3-regions.franceinfo.fr/bourgogne-franche-comte/cote-d-or/dijon/le-corps-sans-vie-d-un-homme-decouvert-dans-le-quartier-de-la-fontaine-d-ouche-a-dijon-3459917.html",
-  "https://www.ici.fr/bourgogne-franche-comte/cote-d-or-21/dijon/un-homme-tue-a-l-arme-blanche-quartier-fontaine-d-ouche-a-dijon-le-parquet-ouvre-une-enquete-pour-meurtre-6018076?at_medium=lien_RSS&at_locale=19",
-  "https://www.bienpublic.com/sante/2026/12/02/telethon-quatre-rendez-vous-ce-week-end-entre-defis-sportifs-et-concerts",
-  "https://www.ici.fr/bourgogne-franche-comte/cote-d-or-21/dijon/noctua-vision-le-maillot-collector-du-dfco-pour-le-derby-face-a-sochaux-4784690?at_medium=lien_RSS&at_locale=19"
- ],
- "photos": [
-  "seq-gyro",
-  "justice",
-  "stade-4",
-  "stade-3"
- ],
- "resume": "Un homme tué à la Fontaine d’Ouche. Une enquête est ouverte.\nTéléthon : chaque tour du lac Kir rapporte 2 € samedi.\nLe DFCO porte un maillot turquoise contre Sochaux vendredi.",
- "commentaire": "Plus de défis solidaires au lac Kir ? Tu es pour ou contre ?",
- "ville": "dijon",
- "date": "2026-12-03",
- "experience": null,
- "post_id": 20
+  "hook_type": "choc",
+  "sujets": [
+    "Homicide à la Fontaine d’Ouche : enquête et garde à vue",
+    "Téléthon : défi solidaire au lac Kir samedi",
+    "DFCO : maillot turquoise pour le derby contre Sochaux vendredi"
+  ],
+  "types_info": [
+    "faits divers",
+    "mobilisation",
+    "sport"
+  ],
+  "liens": [
+    "https://france3-regions.franceinfo.fr/bourgogne-franche-comte/cote-d-or/dijon/le-corps-sans-vie-d-un-homme-decouvert-dans-le-quartier-de-la-fontaine-d-ouche-a-dijon-3459917.html",
+    "https://www.ici.fr/bourgogne-franche-comte/cote-d-or-21/dijon/un-homme-tue-a-l-arme-blanche-quartier-fontaine-d-ouche-a-dijon-le-parquet-ouvre-une-enquete-pour-meurtre-6018076?at_medium=lien_RSS&at_locale=19",
+    "https://www.bienpublic.com/sante/2026/12/02/telethon-quatre-rendez-vous-ce-week-end-entre-defis-sportifs-et-concerts",
+    "https://www.ici.fr/bourgogne-franche-comte/cote-d-or-21/dijon/noctua-vision-le-maillot-collector-du-dfco-pour-le-derby-face-a-sochaux-4784690?at_medium=lien_RSS&at_locale=19"
+  ],
+  "photos": [
+    "seq-gyro",
+    "justice",
+    "stade-4",
+    "stade-3"
+  ],
+  "resume": "Un homme tué à la Fontaine d’Ouche. Une enquête est ouverte.\nTéléthon : chaque tour du lac Kir rapporte 2 € samedi.\nLe DFCO porte un maillot turquoise contre Sochaux vendredi.",
+  "commentaire": "Plus de défis solidaires au lac Kir ? Tu es pour ou contre ?",
+  "ville": "dijon",
+  "date": "2026-12-03",
+  "experience": null,
+  "post_id": 20,
+  "instagram_id": "18231130015338027"
 }
